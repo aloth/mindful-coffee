@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://aloth.github.io/mindful-coffee/</loc>
+    <loc>https://mindfulcoffee.alexloth.com/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://aloth.github.io/mindful-coffee/privacy.html</loc>
+    <loc>https://mindfulcoffee.alexloth.com/privacy.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>

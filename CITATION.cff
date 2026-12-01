@@ -8,7 +8,7 @@ authors:
 type: software
 version: "6.4"
 date-released: 2026-11-30
-url: "https://aloth.github.io/mindful-coffee/"
+url: "https://mindfulcoffee.alexloth.com/"
 repository-code: "https://github.com/aloth/mindful-coffee"
 abstract: >
   Mindful Coffee is an iOS caffeine tracker and brew journal with on-device

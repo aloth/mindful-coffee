@@ -10,7 +10,7 @@
   <img src="docs/assets/hero-devices.png" alt="Mindful Coffee: slimme cafeïnetracking met slaapvoorspelling en optimalisatie van het cortisolritme" width="760">
 </p>
 
-**[aloth.github.io/mindful-coffee](https://aloth.github.io/mindful-coffee/)** · **[Privacy Policy](https://aloth.github.io/mindful-coffee/privacy.html)**
+**[mindfulcoffee.alexloth.com](https://mindfulcoffee.alexloth.com/)** · **[Privacy Policy](https://mindfulcoffee.alexloth.com/privacy.html)**
 
 **Beter brouwen. Slimmer slapen.**
 

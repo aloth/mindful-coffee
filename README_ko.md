@@ -10,7 +10,7 @@
   <img src="docs/assets/hero-devices.png" alt="Mindful Coffee - 수면 예측과 코르티솔 리듬 최적화를 갖춘 스마트한 카페인 추적" width="760">
 </p>
 
-**[aloth.github.io/mindful-coffee](https://aloth.github.io/mindful-coffee/)** · **[Privacy Policy](https://aloth.github.io/mindful-coffee/privacy.html)**
+**[mindfulcoffee.alexloth.com](https://mindfulcoffee.alexloth.com/)** · **[Privacy Policy](https://mindfulcoffee.alexloth.com/privacy.html)**
 
 **더 맛있게 내리고, 더 똑똑하게 잠드세요.**
 

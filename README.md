@@ -10,7 +10,7 @@
   <img src="docs/assets/hero-devices.png" alt="Mindful Coffee - smart caffeine tracking with sleep prediction and cortisol rhythm optimization" width="760">
 </p>
 
-**[aloth.github.io/mindful-coffee](https://aloth.github.io/mindful-coffee/)** · **[Privacy Policy](https://aloth.github.io/mindful-coffee/privacy.html)**
+**[mindfulcoffee.alexloth.com](https://mindfulcoffee.alexloth.com/)** · **[Privacy Policy](https://mindfulcoffee.alexloth.com/privacy.html)**
 
 **Brew better. Sleep smarter.**
 
