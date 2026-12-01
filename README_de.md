@@ -1,14 +1,16 @@
 🇺🇸 [English](README.md) | 🇩🇪 **Deutsch** | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇧🇷 [Português](README_pt-BR.md) | 🇳🇱 [Nederlands](README_nl.md) | 🇸🇪 [Svenska](README_sv.md) | 🇯🇵 [日本語](README_ja.md) | 🇰🇷 [한국어](README_ko.md) | 🇨🇳 [简体中文](README_zh-Hans.md) | 🇹🇼 [繁體中文](README_zh-Hant.md)
 
-# Mindful Coffee — Koffein-Tracker & Brüh-Tagebuch für iPhone, iPad & Mac
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Mindful Coffee - Koffein-Tracker & Brüh-Tagebuch für iPhone, iPad & Mac
 
 [![App Store](https://img.shields.io/badge/App_Store-Laden-blue?logo=apple&logoColor=white)](https://apps.apple.com/de/app/mindful-coffee-tracks-caffeine/id6742878005)
 [![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
 [![Plattform](https://img.shields.io/badge/Plattform-iOS_17+-lightgrey?logo=apple)](https://developer.apple.com/ios/)
 
 <p align="center">
-  <img src="assets/images/mindful-coffee-caffeine-tracker-sleep-optimization-hero.png" alt="Mindful Coffee — smartes Koffein-Tracking mit Schlafvorhersage und Cortisol-Rhythmus-Optimierung" width="700">
+  <img src="docs/assets/hero-devices.png" alt="Mindful Coffee - smartes Koffein-Tracking mit Schlafvorhersage und Cortisol-Rhythmus-Optimierung" width="760">
 </p>
+
+**[aloth.github.io/mindful-coffee](https://aloth.github.io/mindful-coffee/)** · **[Privacy Policy](https://aloth.github.io/mindful-coffee/privacy.html)**
 
 **Besser brühen. Besser schlafen.**
 
@@ -98,11 +100,11 @@ Vollständige [Datenschutzerklärung lesen](https://github.com/aloth/mindful-cof
 
 ## Ressourcen
 
-- 📖 [**FAQ**](./FAQ_de.md) — Koffein-Wissenschaft, App-Funktionen, Fehlerbehebung · auch in [English](./FAQ.md) · [Español](./FAQ_es.md) · [Français](./FAQ_fr.md) · [Italiano](./FAQ_it.md) · [Português](./FAQ_pt-BR.md) · [Nederlands](./FAQ_nl.md) · [Svenska](./FAQ_sv.md) · [日本語](./FAQ_ja.md) · [한국어](./FAQ_ko.md) · [简体中文](./FAQ_zh-Hans.md) · [繁體中文](./FAQ_zh-Hant.md)
-- 🔬 [**Wissenschaftlicher Hintergrund**](./RESEARCH_BACKGROUND.md) — die Forschung hinter dem Cortisol-Modell
-- 🌍 **Sprachen** — vollständig lokalisiert in Englisch, Deutsch, Spanisch, Französisch, Italienisch, Portugiesisch (Brasilien), Niederländisch, Schwedisch, Japanisch, Koreanisch, vereinfachtem und traditionellem Chinesisch
+- 📖 [**FAQ**](./FAQ_de.md) - Koffein-Wissenschaft, App-Funktionen, Fehlerbehebung · auch in [English](./FAQ.md) · [Español](./FAQ_es.md) · [Français](./FAQ_fr.md) · [Italiano](./FAQ_it.md) · [Português](./FAQ_pt-BR.md) · [Nederlands](./FAQ_nl.md) · [Svenska](./FAQ_sv.md) · [日本語](./FAQ_ja.md) · [한국어](./FAQ_ko.md) · [简体中文](./FAQ_zh-Hans.md) · [繁體中文](./FAQ_zh-Hant.md)
+- 🔬 [**Wissenschaftlicher Hintergrund**](./RESEARCH_BACKGROUND.md) - die Forschung hinter dem Cortisol-Modell
+- 🌍 **Sprachen** - vollständig lokalisiert in Englisch, Deutsch, Spanisch, Französisch, Italienisch, Portugiesisch (Brasilien), Niederländisch, Schwedisch, Japanisch, Koreanisch, vereinfachtem und traditionellem Chinesisch
 - 🌐 [**Offizielle Website**](http://mindfulcoffee.alexloth.com)
-- 🧘 **Verwandt** — [Mindful Body](https://github.com/aloth/mindful-body) · [Trackless Links](https://github.com/aloth/trackless-links)
+- 🧘 **Verwandt** - [Mindful Body](https://github.com/aloth/mindful-body) · [Trackless Links](https://github.com/aloth/trackless-links)
 
 ## Forschungs-Kooperation
 

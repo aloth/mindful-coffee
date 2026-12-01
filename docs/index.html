@@ -3,209 +3,380 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mindful Coffee — Caffeine Tracker & Brew Journal for iPhone, iPad & Mac</title>
-<meta name="description" content="Mindful Coffee is the iOS caffeine tracker with a built-in Brew Journal, Apple Watch complications, Hey Siri quick-log, and Resting Heart Rate correlation. Log espresso, V60, AeroPress, Chemex, French press, cold brew, matcha and tea. Dial in your perfect cup, model your cortisol rhythm, predict sleep, and get Apple Intelligence insights — 100% on-device.">
-<meta name="keywords" content="caffeine tracker, brew journal, brew log, espresso recipe app, V60 recipe, AeroPress, pour over, Chemex, cold brew, matcha tracker, tea tracker, brewing analytics, coffee recipe app, cortisol rhythm, sleep prediction, sleep correlation, resting heart rate, heart rate correlation, caffeine half life, iOS, iPhone, iPad, Mac, Apple Watch, watchOS complications, Hey Siri coffee, HealthKit, Apple Intelligence, Mindful Body">
-<meta property="og:title" content="Mindful Coffee — Caffeine Tracker & Brew Journal for iOS">
-<meta property="og:description" content="Log espresso, V60, AeroPress, cold brew, matcha and tea. Dial in your perfect cup, track caffeine, predict sleep — all on-device on iPhone, iPad and Mac.">
-<meta property="twitter:card" content="summary_large_image">
-<meta property="twitter:title" content="Mindful Coffee — Caffeine Tracker & Brew Journal for iOS">
-<meta property="twitter:description" content="Log espresso, V60, AeroPress, cold brew, matcha and tea. Dial in your perfect cup, track caffeine, predict sleep — all on-device.">
-<meta property="twitter:image" content="https://raw.githubusercontent.com/aloth/mindful-coffee/main/assets/images/mindful-coffee-caffeine-tracker-sleep-optimization-hero.png">
-<meta property="og:image" content="https://raw.githubusercontent.com/aloth/mindful-coffee/main/assets/images/mindful-coffee-caffeine-tracker-sleep-optimization-hero.png">
-<meta property="og:url" content="https://aloth.github.io/mindful-coffee/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--warm:#E8D5B7;--teal:#4ECDC4;--dark:#1a1a2e;--accent:#D4A574;--text:#2d2d2d;--muted:#6b7280}
-body{font-family:'Inter',system-ui,-apple-system,sans-serif;color:var(--text);overflow-x:hidden;-webkit-font-smoothing:antialiased}
-
-/* Hero */
-.hero{background:linear-gradient(135deg,#f5ebe0 0%,#d5c4a1 50%,#c9b896 100%);min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px 24px 40px;position:relative;overflow:hidden}
-.hero::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle at 30% 50%,rgba(78,205,196,0.08) 0%,transparent 50%);pointer-events:none}
-.hero-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,0.7);backdrop-filter:blur(10px);border-radius:20px;padding:6px 16px;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:24px;border:1px solid rgba(255,255,255,0.5)}
-.hero h1{font-size:clamp(2rem,6vw,3.5rem);font-weight:800;line-height:1.1;margin-bottom:16px;letter-spacing:-0.02em}
-.hero h1 span{background:linear-gradient(135deg,var(--teal),#2d9c95);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{font-size:clamp(1rem,2.5vw,1.25rem);color:var(--muted);max-width:540px;line-height:1.6;margin-bottom:32px}
-.hero-image{max-width:min(700px,90vw);width:100%;border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,0.15);margin-top:20px}
-.app-store-btn{display:inline-block;transition:transform 0.2s}
-.app-store-btn:hover{transform:scale(1.05)}
-.app-store-btn img{height:54px}
-
-/* Features */
-.features{padding:80px 24px;background:#fff}
-.features h2{text-align:center;font-size:clamp(1.5rem,4vw,2.2rem);font-weight:800;margin-bottom:12px}
-.features .subtitle{text-align:center;color:var(--muted);font-size:1.05rem;margin-bottom:56px;max-width:500px;margin-left:auto;margin-right:auto}
-.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:960px;margin:0 auto}
-.feature-card{background:#f9fafb;border-radius:16px;padding:32px 24px;text-align:center;transition:transform 0.2s,box-shadow 0.2s;position:relative}
-.feature-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,0.08)}
-.feature-card.featured{background:linear-gradient(135deg,#fff 0%,#f5ebe0 100%);border:1px solid rgba(78,205,196,0.3)}
-.feature-badge{position:absolute;top:16px;right:16px;background:var(--teal);color:#fff;font-size:11px;font-weight:700;padding:4px 10px;border-radius:12px;letter-spacing:0.5px}
-.feature-icon{font-size:40px;margin-bottom:16px}
-.feature-card h3{font-size:1.1rem;font-weight:700;margin-bottom:8px}
-.feature-card p{color:var(--muted);font-size:0.95rem;line-height:1.5}
-
-/* Screenshots */
-.screenshots{padding:80px 24px;background:linear-gradient(180deg,#f9fafb,#fff)}
-.screenshots h2{text-align:center;font-size:clamp(1.5rem,4vw,2.2rem);font-weight:800;margin-bottom:48px}
-.screenshot-scroll{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:0 24px 24px;max-width:1100px;margin:0 auto}
-.screenshot-scroll::-webkit-scrollbar{display:none}
-.screenshot-scroll img{flex:0 0 auto;width:260px;border-radius:20px;box-shadow:0 8px 30px rgba(0,0,0,0.12);scroll-snap-align:center}
-
-/* CTA */
-.cta{padding:80px 24px;background:var(--dark);text-align:center;color:#fff}
-.cta h2{font-size:clamp(1.5rem,4vw,2.2rem);font-weight:800;margin-bottom:12px}
-.cta p{color:rgba(255,255,255,0.6);font-size:1.05rem;margin-bottom:32px}
-.cta .github-link{display:inline-flex;align-items:center;gap:8px;color:rgba(255,255,255,0.5);font-size:0.9rem;margin-top:24px;text-decoration:none;transition:color 0.2s}
-.cta .github-link:hover{color:rgba(255,255,255,0.8)}
-.cta .github-link svg{width:20px;height:20px;fill:currentColor}
-
-footer{background:var(--dark);border-top:1px solid rgba(255,255,255,0.08);padding:24px;text-align:center;color:rgba(255,255,255,0.3);font-size:0.85rem}
-footer a{color:rgba(255,255,255,0.5);text-decoration:none}
-</style>
+<title>Mindful Coffee - Caffeine Tracker &amp; Brew Journal for iOS</title>
+<meta name="description" content="Log espresso, V60, AeroPress, matcha, and tea with a brew journal, cortisol-rhythm caffeine model, Apple Health sleep insights, and 45 custom illustrations. Zero ads.">
+<meta name="author" content="Alexander Loth">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://aloth.github.io/mindful-coffee/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mindful Coffee">
+<meta property="og:url" content="https://aloth.github.io/mindful-coffee/">
+<meta property="og:title" content="Mindful Coffee - Caffeine Tracker &amp; Brew Journal for iOS">
+<meta property="og:description" content="Dial in espresso and pour-over recipes, track active caffeine, and see how coffee affects your sleep with Apple Health. On-device and ad-free.">
+<meta property="og:image" content="https://aloth.github.io/mindful-coffee/assets/social-preview.jpg">
+<meta property="og:image:alt" content="Mindful Coffee on iPhone: brew journal, caffeine dashboard, and Apple Health sleep correlation">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mindful Coffee - Caffeine Tracker &amp; Brew Journal for iOS">
+<meta name="twitter:description" content="Brew journal + personal caffeine half-life model + Apple Health sleep &amp; heart rate insights for iPhone, iPad &amp; Apple Watch.">
+<meta name="twitter:image" content="https://aloth.github.io/mindful-coffee/assets/social-preview.jpg">
+<meta name="twitter:creator" content="@xlth">
+<meta name="theme-color" content="#140e0b">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Mindful Coffee — Caffeine Tracker & Brew Journal for iPhone, iPad & Mac",
-  "operatingSystem": "iOS, macOS",
-  "applicationCategory": "https://schema.org/UtilitiesApplication",
-  "author": { "@type": "Person", "name": "Alexander Loth", "url": "https://alexloth.com/" },
-  "image": "https://raw.githubusercontent.com/aloth/mindful-coffee/main/assets/images/mindful-coffee-caffeine-tracker-sleep-optimization-hero.png",
-  "description": "Mindful Coffee is the iOS caffeine tracker with a built-in Brew Journal, Apple Watch complications, Hey Siri quick-log, and Resting Heart Rate correlation. Log espresso, V60, AeroPress, Chemex, French press, cold brew, matcha and tea. Dial in your perfect cup, model your cortisol rhythm, predict sleep, and get Apple Intelligence insights — 100% on-device.",
+  "name": "Mindful Coffee",
+  "alternateName": "Mindful Coffee: Caffeine Log & Brew Journal",
+  "description": "Caffeine tracker and brew journal for iPhone, iPad, and Apple Watch with personal caffeine half-life modeling, cortisol rhythm timing, Apple Health sleep and heart rate correlations, and on-device AI insights.",
+  "applicationCategory": "https://schema.org/HealthApplication",
+  "operatingSystem": "iOS 17+, iPadOS 17+, watchOS 10+",
   "url": "https://aloth.github.io/mindful-coffee/",
-  "installUrl": "https://apps.apple.com/app/id6742878005",
-  "offers": { "@type": "Offer", "category": "freemium" }
+  "installUrl": "https://apps.apple.com/us/app/mindful-coffee-tracks-caffeine/id6742878005",
+  "image": "https://aloth.github.io/mindful-coffee/assets/social-preview.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Alexander Loth",
+    "url": "https://alexloth.com/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "description": "Free to download with optional Pro subscription or lifetime purchase."
+  },
+  "sameAs": "https://github.com/aloth/mindful-coffee",
+  "featureList": [
+    "Full Brew Journal for espresso, V60, AeroPress, Chemex, French press, moka, cold brew, matcha, and tea",
+    "45 custom vector drink, brew-method, and equipment illustrations",
+    "Personal caffeine half-life model and bedtime readiness prediction",
+    "Cortisol rhythm curve and automatic wake-time detection from Apple Health",
+    "Apple Health sleep duration and resting heart rate correlation analysis",
+    "Lock Screen Live Activity, Home Screen widgets, Control Center, Siri, and Apple Watch app",
+    "On-device Apple Intelligence insights with zero ads and optional private iCloud sync",
+    "12 languages including English, German, Spanish, French, Italian, Japanese, Korean, and Chinese"
+  ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does Mindful Coffee predict when caffeine clears before bedtime?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mindful Coffee runs an exponential caffeine decay model calibrated to your personal half-life and target sleep threshold, showing active caffeine in real time and when you drop below your bedtime cutoff."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What brewing methods does the Brew Journal support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Espresso, V60, AeroPress, Chemex, French press, moka pot, cold brew, matcha, Gong Fu, and loose-leaf tea. Dose, ratio, and yield calculate automatically, and the stopwatch tracks bloom time while you scroll."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Mindful Coffee require an account or send my caffeine log to servers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. There is no account, no advertising, and no third-party analytics. Your caffeine log, brew journal, and Apple Health data stay on your device or in your own private iCloud database if you enable sync."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Mindful Coffee work on Apple Watch and iPad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Mindful Coffee includes a native Apple Watch app with Caffeine Now and Bedtime Prognosis complications, Lock Screen Live Activities, Siri shortcuts, and runs natively on iPhone, iPad, and Apple Watch."
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#140e0b;
+  --surface:#1f1611;
+  --surface-2:#291d16;
+  --border:#3a291f;
+  --text:#fbf5ef;
+  --muted:#cfbda9;
+  --dim:#917b68;
+  --accent:#e08e3d;
+  --accent-bright:#f3b56c;
+  --espresso:#8c5324;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--accent-bright)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+/* Hero */
+.hero{position:relative;text-align:center;padding:42px 24px 36px;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-160px;left:50%;transform:translateX(-50%);width:min(960px,100%);height:520px;background:radial-gradient(ellipse,rgba(224,142,61,0.20) 0%,rgba(140,83,36,0.10) 45%,transparent 72%);pointer-events:none}
+.hero-inner{position:relative;max-width:860px;margin:0 auto}
+.brand-lockup{display:inline-flex;align-items:center;gap:12px;margin-bottom:14px}
+.hero-icon{width:56px;height:56px;border-radius:14px;box-shadow:0 12px 30px rgba(140,83,36,0.45)}
+.brand-name{font-size:20px;font-weight:700;letter-spacing:-0.015em;color:#fff}
+.hero-pill{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:5px 14px;font-size:12.5px;font-weight:600;color:var(--muted);margin-bottom:16px}
+.hero-pill .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(30px,5.2vw,48px);font-weight:800;line-height:1.09;letter-spacing:-0.025em;margin:0 auto 14px;max-width:740px}
+h1 span{background:linear-gradient(135deg,#fde6c4,var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.lead{font-size:clamp(15.5px,2.1vw,18.5px);color:var(--muted);max-width:610px;margin:0 auto 24px;line-height:1.55}
+.hero-cta{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.app-store-btn{display:inline-flex;align-items:center}
+.app-store-btn img{height:50px;display:block}
+.btn-ghost{display:inline-flex;align-items:center;gap:8px;height:50px;padding:0 20px;border-radius:10px;background:var(--surface);color:var(--text);border:1px solid var(--border);font-weight:600;font-size:15px;text-decoration:none;transition:border-color .15s,transform .15s}
+.btn-ghost:hover{border-color:var(--accent);transform:translateY(-1px)}
+.hero-devices{display:block;max-width:min(760px,100%);width:100%;height:auto;margin:0 auto}
+
+/* Stats Strip */
+.stats-strip{border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--surface);padding:24px 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center}
+.stat-val{font-size:clamp(22px,3vw,28px);font-weight:800;color:var(--accent-bright);line-height:1.1}
+.stat-lbl{font-size:12.5px;color:var(--muted);margin-top:4px;letter-spacing:0.02em}
+
+/* Sections */
+section.block{padding:64px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 40px}
+.sec-head h2{font-size:clamp(26px,4vw,34px);font-weight:800;letter-spacing:-0.02em;margin-bottom:10px}
+.sec-head p{color:var(--muted);font-size:16px}
+
+/* Features */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px;transition:border-color .2s}
+.card:hover{border-color:rgba(224,142,61,0.5)}
+.card-tag{display:inline-block;font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent);margin-bottom:10px}
+.card h3{font-size:18px;font-weight:700;margin-bottom:8px;color:#fff}
+.card p{font-size:14.5px;color:var(--muted);line-height:1.55}
+
+/* Gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.shot-card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:22px 18px 18px;text-align:center}
+.shot-card img{width:100%;max-width:240px;height:auto;display:block;margin:0 auto 14px}
+.shot-card h3{font-size:16px;font-weight:700;color:#fff;margin-bottom:4px}
+.shot-card p{font-size:13.5px;color:var(--muted)}
+
+/* Privacy strip */
+.privacy-box{background:linear-gradient(135deg,var(--surface) 0%,var(--surface-2) 100%);border:1px solid var(--border);border-radius:20px;padding:36px 32px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
+.privacy-box h2{font-size:clamp(24px,3.5vw,30px);font-weight:800;margin-bottom:10px;letter-spacing:-0.02em}
+.privacy-box p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
+.privacy-list{list-style:none;display:grid;gap:10px}
+.privacy-list li{background:rgba(20,14,11,0.55);border:1px solid var(--border);border-radius:10px;padding:11px 14px;font-size:14px;color:var(--text)}
+.privacy-list li span{color:var(--accent);font-weight:700;margin-right:8px}
+
+/* FAQ */
+.faq-list{max-width:760px;margin:0 auto;display:grid;gap:10px}
+.faq-list details{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 20px}
+.faq-list summary{font-weight:600;cursor:pointer;color:#fff;font-size:15.5px}
+.faq-list details p{color:var(--muted);font-size:14.5px;margin-top:10px}
+
+/* Bottom CTA */
+.bottom-cta{text-align:center;padding:56px 24px 64px;border-top:1px solid var(--border)}
+.bottom-cta h2{font-size:clamp(26px,4vw,34px);font-weight:800;margin-bottom:10px;letter-spacing:-0.02em}
+.bottom-cta p{color:var(--muted);max-width:520px;margin:0 auto 24px;font-size:16px}
+
+footer{border-top:1px solid var(--border);padding:28px 24px;text-align:center;font-size:14px;color:var(--muted)}
+footer a{color:var(--accent-bright);text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+@media(max-width:860px){
+  .feature-grid,.gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .privacy-box{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .hero{padding:28px 16px 24px}
+  .hero-icon{width:46px;height:46px;border-radius:11px}
+  .brand-name{font-size:18px}
+  .hero-pill{font-size:12px;margin-bottom:12px}
+  .lead{margin-bottom:18px}
+  .hero-cta{gap:10px;margin-bottom:20px}
+  .app-store-btn img{height:46px}
+  .btn-ghost{height:46px;padding:0 16px;font-size:14px}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:14px}
+  .feature-grid,.gallery-grid{grid-template-columns:1fr}
+  section.block{padding:44px 0}
+  .privacy-box{padding:24px 20px}
+}
+</style>
 </head>
 <body>
 
-<section class="hero">
-  <h1>Brew better.<br><span>Sleep smarter.</span></h1>
-  <p>The iOS caffeine tracker with a built-in Brew Journal. Log espresso, V60, AeroPress, Chemex, cold brew, matcha and tea — dial in your perfect cup, model your cortisol rhythm, and predict your sleep. 100% on-device.</p>
-  <a href="https://apps.apple.com/us/app/mindful-coffee-tracks-caffeine/id6742878005" class="app-store-btn">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
-  </a>
-  <img src="https://raw.githubusercontent.com/aloth/mindful-coffee/main/assets/images/mindful-coffee-caffeine-tracker-sleep-optimization-hero.png" alt="Mindful Coffee app showing caffeine tracking and cortisol rhythm" class="hero-image" loading="eager">
-</section>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand-lockup">
+      <img src="assets/app-icon.png" alt="Mindful Coffee app icon" class="hero-icon" width="56" height="56">
+      <span class="brand-name">Mindful Coffee</span>
+    </div>
+    <div>
+      <span class="hero-pill"><span class="dot"></span> iPhone, iPad &amp; Apple Watch &middot; Zero Ads</span>
+    </div>
+    <h1>Brew better.<br><span>Sleep smarter.</span></h1>
+    <p class="lead">Dial in espresso, V60, AeroPress, and matcha recipes in a full Brew Journal while tracking active caffeine, cortisol rhythm, and Apple Health sleep insights - 100% on-device.</p>
+    <div class="hero-cta">
+      <a href="https://apps.apple.com/us/app/mindful-coffee-tracks-caffeine/id6742878005" class="app-store-btn">
+        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download Mindful Coffee on the App Store">
+      </a>
+      <a href="#features" class="btn-ghost">Explore Features</a>
+    </div>
+    <img src="assets/hero-devices.png" alt="Mindful Coffee on iPhone: Brew Journal recipe logging, caffeine curve dashboard, and Apple Health sleep correlation" class="hero-devices" width="1160" height="850" loading="eager">
+  </div>
+</header>
 
-<section class="features">
-  <h2>Brew craft meets sleep science</h2>
-  <p class="subtitle">A full Brew Journal and a personal caffeine model — the only iOS app that does both.</p>
-  <div class="feature-grid">
-    <div class="feature-card featured">
-      <div class="feature-icon">❤️</div>
-      <h3>Resting HR Correlation (Pro)</h3>
-      <p>Cross-reference your daily caffeine with resting heart rate from Apple Health. See whether more coffee actually nudges your cardiovascular baseline — with your data, on your device.</p>
+<div class="stats-strip">
+  <div class="wrap stats-grid">
+    <div><div class="stat-val">45</div><div class="stat-lbl">Custom Drink &amp; Brew Icons</div></div>
+    <div><div class="stat-val">12</div><div class="stat-lbl">Shipped Languages</div></div>
+    <div><div class="stat-val">4.9 &#9733;</div><div class="stat-lbl">App Store Rating</div></div>
+    <div><div class="stat-val">100%</div><div class="stat-lbl">On-Device &amp; Ad-Free</div></div>
+  </div>
+</div>
+
+<section class="block" id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Home-barista craft meets sleep science</h2>
+      <p>Track every cup in one tap or dial in grind, dose, yield, and bloom time - without accounts, ads, or cloud lock-in.</p>
     </div>
-    <div class="feature-card featured">
-      <div class="feature-icon">🧬</div>
-      <h3>Unified Body Tab</h3>
-      <p>Sleep correlation and Resting HR correlation in one place. Single timeframe picker (7D / 1M / 3M / 1Y), smarter empty states, clearer guidance when data is missing.</p>
-    </div>
-    <div class="feature-card featured">
-      <div class="feature-icon">⌚️</div>
-      <h3>Apple Watch Complications</h3>
-      <p>Caffeine Now and Bedtime Prognosis on every modern face. Tap a complication to log your default drink — fine-tune mg with the Digital Crown.</p>
-    </div>
-    <div class="feature-card featured">
-      <div class="feature-icon">🎙️</div>
-      <h3>"Hey Siri, log a coffee"</h3>
-      <p>Instantly log your default drink without opening the app. Perfect for driving, workouts, or already mid-sip. On iOS 18 and later, the Log Coffee control in Control Center logs it with one tap as well and opens Mindful Coffee to save the entry.</p>
-    </div>
-    <div class="feature-card featured">
-      <div class="feature-icon">🔔</div>
-      <h3>Cortisol-Window Alerts</h3>
-      <p>A gentle nudge when cortisol drops and caffeine helps most. Quiet hours respected, max 2/day, smart-skipped if you just had one.</p>
-    </div>
-    <div class="feature-card featured">
-      <div class="feature-icon">🧘</div>
-      <h3>Mindful Body Companion</h3>
-      <p>Caffeine syncs via Apple Health to view alongside body composition and goals in <a href="https://github.com/aloth/mindful-body">Mindful Body</a>.</p>
-    </div>
-    <div class="feature-card featured">
-      <div class="feature-icon">📓</div>
-      <h3>Brew Journal (Pro)</h3>
-      <p>Log every espresso, V60, AeroPress, Chemex, French press, moka and cold brew. Capture grind, dose, ratio, time, temperature and rating in one elegant flow. A new brew starts from your last brew of the same method, dose, ratio and water calculate each other, and the stopwatch keeps running while you scroll and saves the bloom time with one tap.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">📖</div>
-      <h3>Brew Guide & Smart Suggestions</h3>
-      <p>Built-in recipes for every method. Tap to start, save your own, and let smart suggestions tweak grind, time and temperature based on your past brews.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">🍵</div>
-      <h3>Tea & Matcha Support</h3>
-      <p>Steeped tea, matcha and Gong Fu sessions, with smart caffeine estimates per leaf and method — green, black, oolong, white, herbal, matcha.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">🧬</div>
-      <h3>Cortisol Rhythm Modeling</h3>
-      <p>Personalized caffeine metabolism based on your circadian rhythm. Know exactly when to drink and when to stop.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">😴</div>
-      <h3>Sleep Prediction</h3>
-      <p>See how today's caffeine affects tonight's sleep before you take that late afternoon coffee.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">⚡</div>
-      <h3>Quick Log Widget</h3>
-      <p>Log your coffee in one tap from your Home Screen or Lock Screen. No app launch needed. Logged the wrong drink in the app? Undo it right away, or tap it in History to change drink, caffeine or time.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">🤖</div>
-      <h3>AI Insights</h3>
-      <p>Apple Intelligence-powered tips based on your personal caffeine patterns and habits.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">❤️</div>
-      <h3>HealthKit Integration</h3>
-      <p>Syncs with Apple Health for a complete picture of your caffeine, sleep, and activity data.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">🌍</div>
-      <h3>12 Languages</h3>
-      <p>Fully localized in English, German, Spanish, French, Italian, Portuguese, Dutch, Swedish, Japanese, Korean, and Simplified and Traditional Chinese.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">🔒</div>
-      <h3>Private by Design</h3>
-      <p>All calculations run on your device. No account, no ads, no tracking, no third-party analytics. Optional iCloud sync uses your own private iCloud, and purchases are processed by Apple and RevenueCat.</p>
+    <div class="feature-grid">
+      <div class="card">
+        <span class="card-tag">Brew Journal</span>
+        <h3>Espresso, Pour-Over &amp; Tea</h3>
+        <p>Log espresso, V60, AeroPress, Chemex, French press, moka, cold brew, matcha, and Gong Fu. Auto-linked dose/ratio/yield math, bloom stopwatch, and brew analytics.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">Timing</span>
+        <h3>Cortisol &amp; Caffeine Model</h3>
+        <p>Personal half-life modeling predicts when caffeine clears before bedtime, paired with a cortisol curve derived automatically from your Apple Health wake times.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">Apple Health</span>
+        <h3>Sleep &amp; Heart Rate Insights</h3>
+        <p>See how different daily caffeine levels correlate with your actual sleep duration and resting heart rate - computed privately on your iPhone.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">Everywhere</span>
+        <h3>Watch, Widgets &amp; Live Activity</h3>
+        <p>Monitor active caffeine on your Lock Screen, log your default drink in one tap from Apple Watch complications, Control Center, or Siri.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">Design</span>
+        <h3>45 Custom Illustrations &amp; Mascots</h3>
+        <p>Crisp vector icons for every drink and brew method, plus six selectable companion mascots that reflect your current energy and caffeine balance.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">Intelligence</span>
+        <h3>On-Device AI Commentary</h3>
+        <p>Apple Intelligence generates calm, context-aware daily feedback locally on supported devices - your caffeine log never leaves your iPhone.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="screenshots">
-  <h2>See it in action</h2>
-  <div class="screenshot-scroll">
-    <img src="https://raw.githubusercontent.com/aloth/mindful-coffee/main/assets/social-media/mindful-coffee_mindful-coffee-caffeine-tracker-cortisol-rhythm-chart_on_mindful-coffee-app-background-warm-latte-gradient.jpg" alt="Cortisol rhythm chart" loading="lazy">
-    <img src="https://raw.githubusercontent.com/aloth/mindful-coffee/main/assets/social-media/mindful-coffee_coffee-tea-caffeine-logging-interface-smart-predictions_on_mindful-coffee-app-background-calm-teal-mint-focus.jpg" alt="Caffeine logging interface" loading="lazy">
-    <img src="https://raw.githubusercontent.com/aloth/mindful-coffee/main/assets/social-media/mindful-coffee_caffeine-sleep-correlation-analysis-ios-app_on_mindful-coffee-app-background-warm-latte-gradient.jpg" alt="Sleep correlation analysis" loading="lazy">
-    <img src="https://raw.githubusercontent.com/aloth/mindful-coffee/main/assets/social-media/mindful-coffee_caffeine-consumption-history-timeline-tracker_on_mindful-coffee-app-background-calm-teal-mint-focus.jpg" alt="Consumption history timeline" loading="lazy">
-    <img src="https://raw.githubusercontent.com/aloth/mindful-coffee/main/assets/social-media/mindful-coffee_ai-insights-apple-intelligence-personalized-tips_on_mindful-coffee-app-background-warm-latte-gradient.jpg" alt="AI-powered insights" loading="lazy">
-    <img src="https://raw.githubusercontent.com/aloth/mindful-coffee/main/assets/social-media/mindful-coffee_cortisol-rhythm-settings-personal-metabolism-assistant_on_mindful-coffee-app-background-dark-mode-espresso-premium.jpg" alt="Cortisol rhythm settings" loading="lazy">
+<section class="block" id="screenshots">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Inside Mindful Coffee</h2>
+      <p>Warm dark-roast aesthetic built for quick logging at the espresso bar and clear evening check-ins.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="shot-card">
+        <img src="assets/gallery/01-dashboard.png" alt="Today dashboard with caffeine curve and bedtime readiness" width="420" height="880" loading="lazy">
+        <h3>Caffeine &amp; Bedtime</h3>
+        <p>Active caffeine, daily total, and clear-by bedtime forecast.</p>
+      </div>
+      <div class="shot-card">
+        <img src="assets/gallery/02-brew-log.png" alt="Brew Journal with dose, yield, ratio, and bean details" width="420" height="880" loading="lazy">
+        <h3>Brew Journal</h3>
+        <p>Dose, yield, ratio, grind size, roast, and bloom timer.</p>
+      </div>
+      <div class="shot-card">
+        <img src="assets/gallery/03-quick-log.png" alt="One-tap quick log with custom drink illustrations" width="420" height="880" loading="lazy">
+        <h3>One-Tap Logging</h3>
+        <p>Custom drinks, presets, and caffeine-free day streaks.</p>
+      </div>
+      <div class="shot-card">
+        <img src="assets/gallery/04-sleep.png" alt="Caffeine and Sleep duration correlation from Apple Health" width="420" height="880" loading="lazy">
+        <h3>Sleep Correlation</h3>
+        <p>Compare nightly sleep duration across caffeine intake tiers.</p>
+      </div>
+      <div class="shot-card">
+        <img src="assets/gallery/05-analytics.png" alt="Brew analytics showing top roasters and brew ratio sweet spot" width="420" height="880" loading="lazy">
+        <h3>Brew Analytics</h3>
+        <p>Average ratings by method, top roasters, and ratio sweet spot.</p>
+      </div>
+      <div class="shot-card">
+        <img src="assets/gallery/06-live-activity.png" alt="Lock Screen Live Activity showing active caffeine" width="420" height="880" loading="lazy">
+        <h3>Lock Screen Live Activity</h3>
+        <p>Live active caffeine gauge and sleep-ready time at a glance.</p>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="cta">
-  <h2>Brew better. Sleep smarter.</h2>
-  <p>Start your Brew Journal, master your caffeine. Free download, no account required, all on-device.</p>
+<section class="block" id="privacy">
+  <div class="wrap">
+    <div class="privacy-box">
+      <div>
+        <h2>Private by design</h2>
+        <p>Your caffeine log, brew recipes, and Apple Health data stay on your device or in your own private iCloud database. No accounts, no ads, no third-party analytics, and zero website cookies.</p>
+        <p><a href="privacy.html">Read the full Privacy Policy &rarr;</a></p>
+      </div>
+      <ul class="privacy-list">
+        <li><span>&#10003;</span> SwiftData local storage with optional private iCloud sync (off by default)</li>
+        <li><span>&#10003;</span> Apple Health sleep, heart rate, and caffeine data processed strictly on-device</li>
+        <li><span>&#10003;</span> CSV export and full data control anytime, with direct developer support</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>How does the bedtime caffeine prediction work?</summary>
+        <p>Mindful Coffee models caffeine clearance with your personal half-life and sleep threshold, updating your live active caffeine level and estimated clear-by time after every drink.</p>
+      </details>
+      <details>
+        <summary>Which devices are supported?</summary>
+        <p>iPhone, iPad, and Apple Watch - including Home Screen widgets, Lock Screen Live Activities, Control Center quick-log, and Siri.</p>
+      </details>
+      <details>
+        <summary>Does it sync with Apple Health?</summary>
+        <p>Yes. With your permission, Mindful Coffee reads sleep, resting heart rate, workouts, and dietary caffeine, and can write logged caffeine samples back to Apple Health.</p>
+      </details>
+      <details>
+        <summary>How is Mindful Coffee priced?</summary>
+        <p>Mindful Coffee is free to download on the App Store with optional Pro monthly, annual, or one-time lifetime plans. See current local pricing directly on the App Store.</p>
+      </details>
+      <details>
+        <summary>Need help or want to suggest a feature?</summary>
+        <p>Email <a href="mailto:support@alexloth.com">support@alexloth.com</a> or open an issue on <a href="https://github.com/aloth/mindful-coffee/issues">GitHub</a>. You can also read the <a href="https://github.com/aloth/mindful-coffee/blob/main/FAQ.md">full FAQ on GitHub</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="bottom-cta">
+  <h2>Enjoy great coffee and great sleep</h2>
+  <p>Available for iPhone, iPad, and Apple Watch in 12 languages.</p>
   <a href="https://apps.apple.com/us/app/mindful-coffee-tracks-caffeine/id6742878005" class="app-store-btn">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
-  </a>
-  <br>
-  <a href="https://github.com/aloth/mindful-coffee" class="github-link">
-    <svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-    View on GitHub ⭐
+    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download Mindful Coffee on the App Store">
   </a>
 </section>
 
 <footer>
-  <p>Made by <a href="https://alexloth.com">Alexander Loth</a></p>
+  <p>Mindful Coffee by <a href="https://alexloth.com/">Alexander Loth</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="mailto:support@alexloth.com">Support</a> &middot; <a href="https://github.com/aloth/mindful-coffee">GitHub</a> &middot; <a href="https://aloth.github.io/mindful-body/">Mindful Body</a></p>
 </footer>
 
 </body>

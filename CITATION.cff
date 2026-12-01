@@ -6,9 +6,9 @@ authors:
     given-names: Alexander
     orcid: "https://orcid.org/0009-0003-9327-6865"
 type: software
-version: "6.1.2"
-date-released: 2026-09-03
-url: "https://apps.apple.com/us/app/mindful-coffee-tracks-caffeine/id6742878005"
+version: "6.4"
+date-released: 2026-11-30
+url: "https://aloth.github.io/mindful-coffee/"
 repository-code: "https://github.com/aloth/mindful-coffee"
 abstract: >
   Mindful Coffee is an iOS caffeine tracker and brew journal with on-device

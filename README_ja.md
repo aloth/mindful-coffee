@@ -1,14 +1,16 @@
 🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇧🇷 [Português](README_pt-BR.md) | 🇳🇱 [Nederlands](README_nl.md) | 🇸🇪 [Svenska](README_sv.md) | 🇯🇵 **日本語** | 🇰🇷 [한국어](README_ko.md) | 🇨🇳 [简体中文](README_zh-Hans.md) | 🇹🇼 [繁體中文](README_zh-Hant.md)
 
-# Mindful Coffee — iPhone・iPad・Mac 用カフェイントラッカー & 抽出ジャーナル
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Mindful Coffee - iPhone・iPad・Mac 用カフェイントラッカー & 抽出ジャーナル
 
 [![App Store](https://img.shields.io/badge/App_Store-ダウンロード-blue?logo=apple&logoColor=white)](https://apps.apple.com/jp/app/mindful-coffee-tracks-caffeine/id6742878005)
 [![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
 [![プラットフォーム](https://img.shields.io/badge/プラットフォーム-iOS_17+-lightgrey?logo=apple)](https://developer.apple.com/ios/)
 
 <p align="center">
-  <img src="assets/images/mindful-coffee-caffeine-tracker-sleep-optimization-hero.png" alt="Mindful Coffee — 睡眠予測とコルチゾールリズム最適化を備えたスマートなカフェイン管理" width="700">
+  <img src="docs/assets/hero-devices.png" alt="Mindful Coffee - 睡眠予測とコルチゾールリズム最適化を備えたスマートなカフェイン管理" width="760">
 </p>
+
+**[aloth.github.io/mindful-coffee](https://aloth.github.io/mindful-coffee/)** · **[Privacy Policy](https://aloth.github.io/mindful-coffee/privacy.html)**
 
 **おいしく淹れて、ぐっすり眠る。**
 
@@ -98,11 +100,11 @@ HealthKit でカフェインを Apple ヘルスケアに書き込み、睡眠と
 
 ## リソース
 
-- 📖 [**FAQ**](./FAQ_ja.md) — カフェインの科学、アプリの機能、トラブルシューティング · ほかに [English](./FAQ.md) · [Deutsch](./FAQ_de.md) · [Español](./FAQ_es.md) · [Français](./FAQ_fr.md) · [Italiano](./FAQ_it.md) · [Português](./FAQ_pt-BR.md) · [Nederlands](./FAQ_nl.md) · [Svenska](./FAQ_sv.md) · [한국어](./FAQ_ko.md) · [简体中文](./FAQ_zh-Hans.md) · [繁體中文](./FAQ_zh-Hant.md)
-- 🔬 [**研究の背景**](./RESEARCH_BACKGROUND.md) — コルチゾールモデルの科学
-- 🌍 **対応言語** — 英語・ドイツ語・スペイン語・フランス語・イタリア語・ポルトガル語（ブラジル）・オランダ語・スウェーデン語・日本語・韓国語・簡体中国語・繁体中国語に完全ローカライズ
+- 📖 [**FAQ**](./FAQ_ja.md) - カフェインの科学、アプリの機能、トラブルシューティング · ほかに [English](./FAQ.md) · [Deutsch](./FAQ_de.md) · [Español](./FAQ_es.md) · [Français](./FAQ_fr.md) · [Italiano](./FAQ_it.md) · [Português](./FAQ_pt-BR.md) · [Nederlands](./FAQ_nl.md) · [Svenska](./FAQ_sv.md) · [한국어](./FAQ_ko.md) · [简体中文](./FAQ_zh-Hans.md) · [繁體中文](./FAQ_zh-Hant.md)
+- 🔬 [**研究の背景**](./RESEARCH_BACKGROUND.md) - コルチゾールモデルの科学
+- 🌍 **対応言語** - 英語・ドイツ語・スペイン語・フランス語・イタリア語・ポルトガル語（ブラジル）・オランダ語・スウェーデン語・日本語・韓国語・簡体中国語・繁体中国語に完全ローカライズ
 - 🌐 [**公式サイト**](http://mindfulcoffee.alexloth.com)
-- 🧘 **関連アプリ** — [Mindful Body](https://github.com/aloth/mindful-body) · [Trackless Links](https://github.com/aloth/trackless-links)
+- 🧘 **関連アプリ** - [Mindful Body](https://github.com/aloth/mindful-body) · [Trackless Links](https://github.com/aloth/trackless-links)
 
 ## 研究コラボレーション
 

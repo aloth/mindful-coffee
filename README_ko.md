@@ -1,14 +1,16 @@
 🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇧🇷 [Português](README_pt-BR.md) | 🇳🇱 [Nederlands](README_nl.md) | 🇸🇪 [Svenska](README_sv.md) | 🇯🇵 [日本語](README_ja.md) | 🇰🇷 **한국어** | 🇨🇳 [简体中文](README_zh-Hans.md) | 🇹🇼 [繁體中文](README_zh-Hant.md)
 
-# Mindful Coffee - iPhone, iPad, Mac용 카페인 트래커 & 추출 일지
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Mindful Coffee - iPhone, iPad, Mac용 카페인 트래커 & 추출 일지
 
 [![App Store](https://img.shields.io/badge/App_Store-다운로드-blue?logo=apple&logoColor=white)](https://apps.apple.com/kr/app/mindful-coffee-tracks-caffeine/id6742878005)
 [![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
 [![플랫폼](https://img.shields.io/badge/플랫폼-iOS_17+-lightgrey?logo=apple)](https://developer.apple.com/ios/)
 
 <p align="center">
-  <img src="assets/images/mindful-coffee-caffeine-tracker-sleep-optimization-hero.png" alt="Mindful Coffee - 수면 예측과 코르티솔 리듬 최적화를 갖춘 스마트한 카페인 추적" width="700">
+  <img src="docs/assets/hero-devices.png" alt="Mindful Coffee - 수면 예측과 코르티솔 리듬 최적화를 갖춘 스마트한 카페인 추적" width="760">
 </p>
+
+**[aloth.github.io/mindful-coffee](https://aloth.github.io/mindful-coffee/)** · **[Privacy Policy](https://aloth.github.io/mindful-coffee/privacy.html)**
 
 **더 맛있게 내리고, 더 똑똑하게 잠드세요.**
 

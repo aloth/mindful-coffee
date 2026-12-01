@@ -1,14 +1,16 @@
 🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇧🇷 [Português](README_pt-BR.md) | 🇳🇱 [Nederlands](README_nl.md) | 🇸🇪 [Svenska](README_sv.md) | 🇯🇵 [日本語](README_ja.md) | 🇰🇷 [한국어](README_ko.md) | 🇨🇳 [简体中文](README_zh-Hans.md) | 🇹🇼 **繁體中文**
 
-# Mindful Coffee - 適用於 iPhone、iPad 與 Mac 的咖啡因追蹤器與沖煮日誌
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Mindful Coffee - 適用於 iPhone、iPad 與 Mac 的咖啡因追蹤器與沖煮日誌
 
 [![App Store](https://img.shields.io/badge/App_Store-下載-blue?logo=apple&logoColor=white)](https://apps.apple.com/tw/app/mindful-coffee-tracks-caffeine/id6742878005)
 [![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
 [![平台](https://img.shields.io/badge/平台-iOS_17+-lightgrey?logo=apple)](https://developer.apple.com/ios/)
 
 <p align="center">
-  <img src="assets/images/mindful-coffee-caffeine-tracker-sleep-optimization-hero.png" alt="Mindful Coffee：智慧咖啡因追蹤，結合睡眠預測與皮質醇節律最佳化" width="700">
+  <img src="docs/assets/hero-devices.png" alt="Mindful Coffee：智慧咖啡因追蹤，結合睡眠預測與皮質醇節律最佳化" width="760">
 </p>
+
+**[aloth.github.io/mindful-coffee](https://aloth.github.io/mindful-coffee/)** · **[Privacy Policy](https://aloth.github.io/mindful-coffee/privacy.html)**
 
 **沖得更好。睡得更聰明。**
 

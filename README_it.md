@@ -1,14 +1,16 @@
 🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 **Italiano** | 🇧🇷 [Português](README_pt-BR.md) | 🇳🇱 [Nederlands](README_nl.md) | 🇸🇪 [Svenska](README_sv.md) | 🇯🇵 [日本語](README_ja.md) | 🇰🇷 [한국어](README_ko.md) | 🇨🇳 [简体中文](README_zh-Hans.md) | 🇹🇼 [繁體中文](README_zh-Hant.md)
 
-# Mindful Coffee - Tracker della caffeina e diario di preparazione per iPhone, iPad e Mac
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Mindful Coffee - Tracker della caffeina e diario di preparazione per iPhone, iPad e Mac
 
 [![App Store](https://img.shields.io/badge/App_Store-Scarica-blue?logo=apple&logoColor=white)](https://apps.apple.com/it/app/mindful-coffee-tracks-caffeine/id6742878005)
 [![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
 [![Piattaforma](https://img.shields.io/badge/Piattaforma-iOS_17+-lightgrey?logo=apple)](https://developer.apple.com/ios/)
 
 <p align="center">
-  <img src="assets/images/mindful-coffee-caffeine-tracker-sleep-optimization-hero.png" alt="Mindful Coffee - monitoraggio intelligente della caffeina con previsione del sonno e ottimizzazione del ritmo del cortisolo" width="700">
+  <img src="docs/assets/hero-devices.png" alt="Mindful Coffee - monitoraggio intelligente della caffeina con previsione del sonno e ottimizzazione del ritmo del cortisolo" width="760">
 </p>
+
+**[aloth.github.io/mindful-coffee](https://aloth.github.io/mindful-coffee/)** · **[Privacy Policy](https://aloth.github.io/mindful-coffee/privacy.html)**
 
 **Prepara meglio. Dormi meglio.**
 

@@ -1,14 +1,16 @@
 🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇧🇷 [Português](README_pt-BR.md) | 🇳🇱 [Nederlands](README_nl.md) | 🇸🇪 [Svenska](README_sv.md) | 🇯🇵 [日本語](README_ja.md) | 🇰🇷 [한국어](README_ko.md) | 🇨🇳 **简体中文** | 🇹🇼 [繁體中文](README_zh-Hant.md)
 
-# Mindful Coffee — 适用于 iPhone、iPad 和 Mac 的咖啡因追踪 & 冲煮日志
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Mindful Coffee - 适用于 iPhone、iPad 和 Mac 的咖啡因追踪 & 冲煮日志
 
 [![App Store](https://img.shields.io/badge/App_Store-下载-blue?logo=apple&logoColor=white)](https://apps.apple.com/cn/app/mindful-coffee-tracks-caffeine/id6742878005)
 [![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
 [![平台](https://img.shields.io/badge/平台-iOS_17+-lightgrey?logo=apple)](https://developer.apple.com/ios/)
 
 <p align="center">
-  <img src="assets/images/mindful-coffee-caffeine-tracker-sleep-optimization-hero.png" alt="Mindful Coffee — 智能咖啡因追踪，配合睡眠预测与皮质醇节律优化" width="700">
+  <img src="docs/assets/hero-devices.png" alt="Mindful Coffee - 智能咖啡因追踪，配合睡眠预测与皮质醇节律优化" width="760">
 </p>
+
+**[aloth.github.io/mindful-coffee](https://aloth.github.io/mindful-coffee/)** · **[Privacy Policy](https://aloth.github.io/mindful-coffee/privacy.html)**
 
 **冲得更好。睡得更香。**
 
@@ -98,11 +100,11 @@ HealthKit 将咖啡因写入「健康」应用，并读取睡眠和静息心率�
 
 ## 资源
 
-- 📖 [**常见问题**](./FAQ_zh-Hans.md) — 咖啡因科学、应用功能、问题排查 · 也有 [English](./FAQ.md) · [Deutsch](./FAQ_de.md) · [Español](./FAQ_es.md) · [Français](./FAQ_fr.md) · [Italiano](./FAQ_it.md) · [Português](./FAQ_pt-BR.md) · [Nederlands](./FAQ_nl.md) · [Svenska](./FAQ_sv.md) · [日本語](./FAQ_ja.md) · [한국어](./FAQ_ko.md) · [繁體中文](./FAQ_zh-Hant.md)
-- 🔬 [**研究背景**](./RESEARCH_BACKGROUND.md) — 皮质醇模型背后的科学
-- 🌍 **支持语言** — 完整本地化为英语、德语、西班牙语、法语、意大利语、葡萄牙语（巴西）、荷兰语、瑞典语、日语、韩语、简体中文和繁体中文
+- 📖 [**常见问题**](./FAQ_zh-Hans.md) - 咖啡因科学、应用功能、问题排查 · 也有 [English](./FAQ.md) · [Deutsch](./FAQ_de.md) · [Español](./FAQ_es.md) · [Français](./FAQ_fr.md) · [Italiano](./FAQ_it.md) · [Português](./FAQ_pt-BR.md) · [Nederlands](./FAQ_nl.md) · [Svenska](./FAQ_sv.md) · [日本語](./FAQ_ja.md) · [한국어](./FAQ_ko.md) · [繁體中文](./FAQ_zh-Hant.md)
+- 🔬 [**研究背景**](./RESEARCH_BACKGROUND.md) - 皮质醇模型背后的科学
+- 🌍 **支持语言** - 完整本地化为英语、德语、西班牙语、法语、意大利语、葡萄牙语（巴西）、荷兰语、瑞典语、日语、韩语、简体中文和繁体中文
 - 🌐 [**官方网站**](http://mindfulcoffee.alexloth.com)
-- 🧘 **相关应用** — [Mindful Body](https://github.com/aloth/mindful-body) · [Trackless Links](https://github.com/aloth/trackless-links)
+- 🧘 **相关应用** - [Mindful Body](https://github.com/aloth/mindful-body) · [Trackless Links](https://github.com/aloth/trackless-links)
 
 ## 研究合作
 
