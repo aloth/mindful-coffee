@@ -35,6 +35,9 @@ Komplikationen für „Koffein jetzt“ und Schlafprognose auf allen modernen Zi
 ### 🤖 KI-Insights, vollständig on-device
 Apple Intelligence liefert personalisierte Koffein-Kommentare, die sich an dein Energieniveau, die Tageszeit und deine Schlafmuster anpassen. Die Forschungsgrundlage ist das [JudgeGPT-Projekt](https://github.com/aloth/JudgeGPT). Nichts verlässt dein Gerät.
 
+### 🖥️ Adaptive Bento-Layouts für iPhone Duo, iPad & Mac
+Mehrspaltige Bento-Dashboards für iPhone Duo, iPad und Apple Silicon Mac in Heute, Körper, Log, Brüh-Tagebuch, Verlauf und Einstellungen. Auf breiten Displays ergänzt Heute die Koffein-Kurve um Schlaf-Einfluss und eine 7-Tage-Konsistenz-Karte, während Körper & Schlaf die Schlaf-Korrelation neben dem Ruhepuls im Split-View zeigt.
+
 ### 🔒 Apple-Integration & Datenschutz
 HealthKit-Sync schreibt Koffein in Apple Health und liest Schlaf- und Ruheherzfrequenz-Daten. Optionaler iCloud-Sync zwischen iPhone, iPad und Mac über deine eigene iCloud. CSV-Export für volle Datenhoheit. Alle Berechnungen und KI laufen lokal. Kein Konto, keine Werbung, kein Tracking, keine Analyse-Tools von Drittanbietern; Käufe wickeln Apple und RevenueCat ab.
 
@@ -87,6 +90,24 @@ Trage Kaffee, Tee oder Energy-Drinks sofort ein. Sieh in Echtzeit, wie jedes Get
 Stelle Empfindlichkeit, Halbwertszeit, Schlafschwellen und Cortisol-Parameter so ein, dass das Tracking zu deinem Körper passt.
 
 <img src="screenshots/cortisol-rhythm-settings-personal-metabolism-assistant.png" alt="Persönlicher Stoffwechsel-Assistent und Cortisol-Rhythmus-Einstellungen" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### iPhone Duo Adaptives Dashboard
+Mehrspaltige Heute-Ansicht mit Live-Koffein-Kurve, Schnell-Log und den heutigen Getränken nebeneinander.
+
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Coffee 6.5 auf iPhone Duo mit mehrspaltigem Heute-Dashboard" width="400"/>
+
+</td>
+<td width="50%">
+
+### iPad 13" & Mac Bento-Dashboard
+Erweiterte Heute-Ansicht mit Schlaf-Einfluss und 7-Tage-Konsistenz direkt unter der Koffein-Kurve.
+
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 6.5 auf iPad 13 Zoll mit erweitertem Bento-Dashboard" width="400"/>
 
 </td>
 </tr>

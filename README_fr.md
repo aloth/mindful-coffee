@@ -35,6 +35,9 @@ Complications "Caféine actuelle" et "Prévision de sommeil" sur tous les cadran
 ### 🤖 IA, 100 % sur l'appareil
 Apple Intelligence génère des commentaires personnalisés sur votre caféine, adaptés à votre énergie, à l'heure et à vos rythmes de sommeil. Les fondations de recherche viennent du [projet JudgeGPT](https://github.com/aloth/JudgeGPT). Rien ne quitte votre appareil.
 
+### 🖥️ Mises en page Bento adaptatives pour iPhone Duo, iPad et Mac
+Tableaux de bord Bento multi-colonnes conçus pour iPhone Duo, iPad et Mac Apple Silicon dans Aujourd'hui, Corps, Journal, Journal d'infusion, Historique et Réglages. Sur grand écran, Aujourd'hui affiche l'impact sur le sommeil et la régularité sur 7 jours sous la courbe, tandis que Corps et Sommeil associe la corrélation du sommeil à la fréquence cardiaque au repos en vue partagée.
+
 ### 🔒 Intégration Apple et confidentialité
 HealthKit écrit la caféine dans Apple Santé et lit le sommeil et la fréquence cardiaque au repos. Synchronisation iCloud facultative entre iPhone, iPad et Mac via votre propre iCloud. Export CSV pour garder la pleine maîtrise de vos données. Tous les calculs et l'IA tournent en local. Pas de compte, pas de publicité, pas de pistage, pas d'outils d'analyse tiers ; les achats sont traités par Apple et RevenueCat.
 
@@ -87,6 +90,24 @@ Enregistrez café, thé ou boisson énergisante en un instant. Voyez en temps r�
 Réglez la sensibilité, la demi-vie, les seuils de sommeil et les paramètres de cortisol pour un suivi adapté à votre corps.
 
 <img src="screenshots/cortisol-rhythm-settings-personal-metabolism-assistant.png" alt="Assistant personnel de métabolisme et réglages du rythme du cortisol" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### Tableau de bord adaptatif sur iPhone Duo
+Vue Aujourd'hui multi-colonnes réunissant la courbe de caféine en direct, l'ajout rapide et les boissons du jour.
+
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Coffee 6.5 sur iPhone Duo affichant le tableau de bord multi-colonnes" width="400"/>
+
+</td>
+<td width="50%">
+
+### Tableau de bord Bento sur iPad 13" et Mac
+Vue Aujourd'hui étendue avec les cartes Impact sur le sommeil et Régularité 7 jours sous la courbe.
+
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 6.5 sur iPad 13 pouces affichant le tableau de bord Bento étendu" width="400"/>
 
 </td>
 </tr>

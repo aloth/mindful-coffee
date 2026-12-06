@@ -35,6 +35,9 @@ Caffeine Now and Bedtime Prognosis complications on every modern watch face. Tap
 ### 🤖 AI Insights, Fully On-Device
 Apple Intelligence powers personalized caffeine commentary that adapts to your energy levels, time of day, and sleep patterns. The AI research foundation is the [JudgeGPT project](https://github.com/aloth/JudgeGPT). Nothing leaves your device.
 
+### 🖥️ Adaptive Bento Layouts for iPhone Duo, iPad & Mac
+Multi-column Bento dashboards designed for iPhone Duo, iPad, and Apple Silicon Mac across Today, Body, Log, Brew Journal, History, and Settings. Wide Today layouts expand with a Sleep Impact snapshot and a 7-day caffeine consistency chart right below your decay curve, while Body & Sleep pairs monthly sleep correlation with a companion Resting Heart Rate split view.
+
 ### 🔒 Apple Integration & Privacy
 HealthKit sync writes caffeine to Apple Health and reads sleep and resting heart rate. Optional iCloud sync across iPhone, iPad and Mac through your own private iCloud. CSV export for full data ownership. All calculations and AI run locally. No account, no ads, no tracking, no third-party analytics; purchases are processed by Apple and RevenueCat.
 
@@ -87,6 +90,24 @@ Log coffee, tea or energy drinks instantly. See real-time predictions of how eac
 Tune sensitivity, half-life, sleep thresholds and cortisol parameters for tracking that matches your body.
 
 <img src="screenshots/cortisol-rhythm-settings-personal-metabolism-assistant.png" alt="Personal metabolism assistant and cortisol rhythm customization settings for precise caffeine tracking" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### iPhone Duo Adaptive Dashboard
+Multi-column Today view pairing the live caffeine decay curve with quick logging and recent drinks.
+
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Coffee 6.5 on iPhone Duo showing the multi-column Today caffeine dashboard" width="400"/>
+
+</td>
+<td width="50%">
+
+### iPad 13" & Mac Bento Dashboard
+Expanded Today view with Sleep Impact and 7-Day Consistency cards below your caffeine curve.
+
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 6.5 on iPad 13-inch showing expanded Today Bento cards with Sleep Impact and 7-Day Consistency" width="400"/>
 
 </td>
 </tr>

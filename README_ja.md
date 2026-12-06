@@ -35,6 +35,9 @@ Mindful Coffee は、本格的な**抽出ジャーナル**と、自分の代謝�
 ### 🤖 完全オンデバイスの AI インサイト
 Apple Intelligence が、エネルギーレベル、時間帯、睡眠パターンに合わせたパーソナライズされたカフェイン解説を生成します。研究基盤は [JudgeGPT プロジェクト](https://github.com/aloth/JudgeGPT)。データはあなたのデバイスから一切外に出ません。
 
+### 🖥️ iPhone Duo・iPad・Mac向けアダプティブBentoレイアウト
+iPhone Duo、iPad、Apple Silicon Mac向けに、今日、ボディ、記録、抽出ログ、履歴、設定をマルチカラムBentoレイアウトで最適化。ワイド画面の「今日」には睡眠への影響カードと7日間の継続チャートが加わり、ボディ＆睡眠では睡眠相関と安静時心拍数を分割ビューで並べて確認できます。
+
 ### 🔒 Apple との連携とプライバシー
 HealthKit でカフェインを Apple ヘルスケアに書き込み、睡眠と安静時心拍数を読み取ります。オプションの iCloud 同期で、あなた自身の iCloud を通じて iPhone・iPad・Mac 間を同期。CSV エクスポートでデータの完全な所有権を保てます。すべての計算と AI はローカルで動作します。アカウント不要、広告なし、トラッキングなし、サードパーティの分析ツールなし。購入の処理は Apple と RevenueCat が行います。
 
@@ -87,6 +90,24 @@ HealthKit でカフェインを Apple ヘルスケアに書き込み、睡眠と
 感受性、半減期、睡眠閾値、コルチゾールパラメータを調整して、あなたの体に合ったトラッキングへ。
 
 <img src="screenshots/cortisol-rhythm-settings-personal-metabolism-assistant.png" alt="代謝アシスタントとコルチゾールリズム設定" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### iPhone Duo アダプティブダッシュボード
+ライブカフェイン曲線と今日のドリンク・クイック記録を並べて表示するマルチカラム「今日」画面。
+
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Coffee 6.5 iPhone Duo マルチカラム今日ダッシュボード" width="400"/>
+
+</td>
+<td width="50%">
+
+### iPad 13" & Mac Bentoダッシュボード
+カフェイン曲線の下に睡眠への影響と7日間の継続カードを備えた拡張「今日」ダッシュボード。
+
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 6.5 iPad 13インチ 拡張Bentoダッシュボード" width="400"/>
 
 </td>
 </tr>

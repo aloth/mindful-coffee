@@ -6,8 +6,8 @@ authors:
     given-names: Alexander
     orcid: "https://orcid.org/0009-0003-9327-6865"
 type: software
-version: "6.4"
-date-released: 2026-11-30
+version: "6.5"
+date-released: "2026-12-06"
 url: "https://mindfulcoffee.alexloth.com/"
 repository-code: "https://github.com/aloth/mindful-coffee"
 abstract: >

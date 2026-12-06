@@ -35,6 +35,9 @@ Espresso、V60、爱乐压、Chemex、法压、摩卡壶、冷萃，以及茶、
 ### 🤖 完全本地的 AI 洞察
 Apple Intelligence 提供个性化的咖啡因点评，根据你的精力水平、时段与睡眠模式自动调整。AI 研究基础来自 [JudgeGPT 项目](https://github.com/aloth/JudgeGPT)。所有数据都不会离开你的设备。
 
+### 🖥️ 适配 iPhone Duo、iPad 与 Mac 的自适应 Bento 布局
+专为 iPhone Duo、iPad 和 Apple Silicon Mac 打造的多栏 Bento 面板，覆盖今日、身体、记录、冲煮日志、历史和设置。宽屏今日页在代谢曲线下方扩展了睡眠影响卡片与 7 天一致性图表，身体与睡眠页面则以分栏视图并排展示睡眠相关性与静息心率。
+
 ### 🔒 Apple 生态整合与隐私
 HealthKit 将咖啡因写入「健康」应用，并读取睡眠和静息心率数据。可选的 iCloud 同步通过你自己的 iCloud 在 iPhone、iPad 与 Mac 之间同步。CSV 导出让数据完全归你所有。所有计算与 AI 都在本地运行。无需账号，没有广告，没有追踪，没有第三方分析；购买由 Apple 和 RevenueCat 处理。
 
@@ -87,6 +90,24 @@ HealthKit 将咖啡因写入「健康」应用，并读取睡眠和静息心率�
 调节敏感度、半衰期、睡眠阈值和皮质醇参数，让追踪贴合你的身体。
 
 <img src="screenshots/cortisol-rhythm-settings-personal-metabolism-assistant.png" alt="个人代谢助手与皮质醇节律设置" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### iPhone Duo 自适应仪表盘
+多栏今日视图，将实时咖啡因代谢曲线与快速记录及今日饮品并排呈现。
+
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Coffee 6.5 在 iPhone Duo 上的多栏今日仪表盘" width="400"/>
+
+</td>
+<td width="50%">
+
+### iPad 13" 与 Mac Bento 仪表盘
+扩展的今日视图在咖啡因曲线下方新增睡眠影响与 7 天一致性卡片。
+
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 6.5 在 13 英寸 iPad 上的扩展 Bento 仪表盘" width="400"/>
 
 </td>
 </tr>

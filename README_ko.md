@@ -35,6 +35,9 @@ Mindful Coffee는 본격적인 **추출 일지**에 개인 대사 맞춤형 카�
 ### 🤖 완전히 기기 내에서 작동하는 AI 인사이트
 Apple Intelligence가 에너지 수준, 시간대, 수면 패턴에 맞춘 개인화된 카페인 코멘트를 만들어 줘요. AI 연구의 기반은 [JudgeGPT 프로젝트](https://github.com/aloth/JudgeGPT)예요. 어떤 데이터도 기기 밖으로 나가지 않아요.
 
+### 🖥️ iPhone Duo, iPad 및 Mac용 적응형 Bento 레이아웃
+iPhone Duo, iPad 및 Apple Silicon Mac에 맞춘 다중 열 Bento 대시보드를 오늘, 신체, 기록, 브루잉 저널, 기록 내역, 설정 전반에 제공합니다. 넓은 화면의 오늘 탭에는 수면 영향 요약과 7일 일관성 차트가 추가되며, 신체 및 수면 화면에서는 수면 상관관계와 안정시 심박수를 분할 보기로 나란히 확인할 수 있습니다.
+
 ### 🔒 Apple 연동 & 개인정보 보호
 HealthKit 동기화로 카페인을 Apple 건강에 기록하고, 수면과 안정 시 심박수를 읽어 와요. 선택 사항인 iCloud 동기화로 내 iCloud를 통해 iPhone, iPad, Mac 사이에서 동기화돼요. CSV 내보내기로 데이터를 온전히 소유할 수 있어요. 모든 계산과 AI는 로컬에서 실행돼요. 계정, 광고, 추적, 타사 분석 도구가 없으며, 구입은 Apple과 RevenueCat이 처리해요.
 
@@ -87,6 +90,24 @@ HealthKit 동기화로 카페인을 Apple 건강에 기록하고, 수면과 안�
 민감도, 반감기, 수면 임계값, 코르티솔 매개변수를 조정해 내 몸에 꼭 맞게 추적할 수 있어요.
 
 <img src="screenshots/cortisol-rhythm-settings-personal-metabolism-assistant.png" alt="정밀한 카페인 추적을 위한 개인 맞춤 대사 도우미와 코르티솔 리듬 사용자 설정 화면" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### iPhone Duo 적응형 대시보드
+실시간 카페인 감소 곡선과 빠른 기록, 오늘의 음료를 나란히 보여주는 다중 열 오늘 화면입니다.
+
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Coffee 6.5 iPhone Duo 다중 열 오늘 대시보드" width="400"/>
+
+</td>
+<td width="50%">
+
+### iPad 13" 및 Mac Bento 대시보드
+카페인 곡선 아래에 수면 영향과 7일 일관성 카드가 확장된 오늘 대시보드입니다.
+
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 6.5 iPad 13인치 확장 Bento 대시보드" width="400"/>
 
 </td>
 </tr>

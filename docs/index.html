@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mindful Coffee - Caffeine Tracker &amp; Brew Journal for iOS</title>
-<meta name="description" content="Log espresso, V60, AeroPress, matcha, and tea with a brew journal, cortisol-rhythm caffeine model, Apple Health sleep insights, and 45 custom illustrations. Zero ads.">
+<meta name="description" content="Log espresso, V60, AeroPress, matcha, and tea with a brew journal, cortisol-rhythm caffeine model, Apple Health sleep insights, and adaptive Bento layouts for iPhone, iPhone Duo, iPad, and Mac. Zero ads.">
 <meta name="author" content="Alexander Loth">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://mindfulcoffee.alexloth.com/">
@@ -19,7 +19,7 @@
 <meta property="og:image:alt" content="Mindful Coffee on iPhone: brew journal, caffeine dashboard, and Apple Health sleep correlation">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Mindful Coffee - Caffeine Tracker &amp; Brew Journal for iOS">
-<meta name="twitter:description" content="Brew journal + personal caffeine half-life model + Apple Health sleep &amp; heart rate insights for iPhone, iPad &amp; Apple Watch.">
+<meta name="twitter:description" content="Brew journal + personal caffeine half-life model + Apple Health sleep &amp; resting HR insights + adaptive Bento layouts for iPhone, iPhone Duo, iPad, Apple Watch &amp; Mac.">
 <meta name="twitter:image" content="https://mindfulcoffee.alexloth.com/assets/social-preview.jpg">
 <meta name="twitter:creator" content="@xlth">
 <meta name="theme-color" content="#140e0b">
@@ -29,9 +29,9 @@
   "@type": "MobileApplication",
   "name": "Mindful Coffee",
   "alternateName": "Mindful Coffee: Caffeine Log & Brew Journal",
-  "description": "Caffeine tracker and brew journal for iPhone, iPad, and Apple Watch with personal caffeine half-life modeling, cortisol rhythm timing, Apple Health sleep and heart rate correlations, and on-device AI insights.",
+  "description": "Caffeine tracker and brew journal for iPhone, iPhone Duo, iPad, Apple Watch, and Apple Silicon Mac with adaptive multi-column Bento layouts, personal caffeine half-life modeling, cortisol rhythm timing, Apple Health sleep and resting heart rate correlations, and on-device AI insights.",
   "applicationCategory": "https://schema.org/HealthApplication",
-  "operatingSystem": "iOS 17+, iPadOS 17+, watchOS 10+",
+  "operatingSystem": "iOS 17+, iPadOS 17+, watchOS 10+, macOS (Apple Silicon)",
   "url": "https://mindfulcoffee.alexloth.com/",
   "installUrl": "https://apps.apple.com/us/app/mindful-coffee-tracks-caffeine/id6742878005",
   "image": "https://mindfulcoffee.alexloth.com/assets/social-preview.jpg",
@@ -90,10 +90,10 @@
     },
     {
       "@type": "Question",
-      "name": "Does Mindful Coffee work on Apple Watch and iPad?",
+      "name": "Does Mindful Coffee work on Apple Watch, iPad, and Mac?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Mindful Coffee includes a native Apple Watch app with Caffeine Now and Bedtime Prognosis complications, Lock Screen Live Activities, Siri shortcuts, and runs natively on iPhone, iPad, and Apple Watch."
+        "text": "Yes. Mindful Coffee includes adaptive multi-column Bento layouts for iPhone Duo, iPad, and Apple Silicon Mac, plus a native Apple Watch app with Caffeine Now and Bedtime Prognosis complications, Lock Screen Live Activities, and Siri shortcuts."
       }
     }
   ]
@@ -162,6 +162,11 @@ section.block{padding:64px 0}
 .shot-card img{width:100%;max-width:240px;height:auto;display:block;margin:0 auto 14px}
 .shot-card h3{font-size:16px;font-weight:700;color:#fff;margin-bottom:4px}
 .shot-card p{font-size:13.5px;color:var(--muted)}
+.wide-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;margin-top:24px}
+.wide-card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:22px 18px 18px;text-align:center}
+.wide-card img{width:100%;height:auto;border-radius:12px;display:block;margin:0 auto 14px}
+.wide-card h3{font-size:16px;font-weight:700;color:#fff;margin-bottom:4px}
+.wide-card p{font-size:13.5px;color:var(--muted)}
 
 /* Privacy strip */
 .privacy-box{background:linear-gradient(135deg,var(--surface) 0%,var(--surface-2) 100%);border:1px solid var(--border);border-radius:20px;padding:36px 32px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
@@ -188,6 +193,7 @@ footer a:hover{text-decoration:underline}
 
 @media(max-width:860px){
   .feature-grid,.gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .wide-grid{grid-template-columns:1fr}
   .privacy-box{grid-template-columns:1fr}
 }
 @media(max-width:600px){
@@ -215,7 +221,7 @@ footer a:hover{text-decoration:underline}
       <span class="brand-name">Mindful Coffee</span>
     </div>
     <div>
-      <span class="hero-pill"><span class="dot"></span> iPhone, iPad &amp; Apple Watch &middot; Zero Ads</span>
+      <span class="hero-pill"><span class="dot"></span> iPhone, iPhone Duo, iPad, Watch &amp; Mac &middot; Zero Ads</span>
     </div>
     <h1>Brew better.<br><span>Sleep smarter.</span></h1>
     <p class="lead">Dial in espresso, V60, AeroPress, and matcha recipes in a full Brew Journal while tracking active caffeine, cortisol rhythm, and Apple Health sleep insights - 100% on-device.</p>
@@ -257,13 +263,13 @@ footer a:hover{text-decoration:underline}
       </div>
       <div class="card">
         <span class="card-tag">Apple Health</span>
-        <h3>Sleep &amp; Heart Rate Insights</h3>
-        <p>See how different daily caffeine levels correlate with your actual sleep duration and resting heart rate - computed privately on your iPhone.</p>
+        <h3>Body &amp; Sleep + Resting HR Split</h3>
+        <p>See how daily caffeine correlates with sleep duration alongside a companion Resting Heart Rate split view on wide screens - computed privately on-device.</p>
       </div>
       <div class="card">
-        <span class="card-tag">Everywhere</span>
-        <h3>Watch, Widgets &amp; Live Activity</h3>
-        <p>Monitor active caffeine on your Lock Screen, log your default drink in one tap from Apple Watch complications, Control Center, or Siri.</p>
+        <span class="card-tag">iPhone Duo, iPad &amp; Mac</span>
+        <h3>Adaptive Bento Dashboards</h3>
+        <p>Multi-column Bento layouts expand Today with Sleep Impact and 7-Day Consistency cards right below your live decay curve, plus Apple Watch, Widgets, and Live Activities.</p>
       </div>
       <div class="card">
         <span class="card-tag">Design</span>
@@ -317,6 +323,18 @@ footer a:hover{text-decoration:underline}
         <p>Live active caffeine gauge and sleep-ready time at a glance.</p>
       </div>
     </div>
+    <div class="wide-grid">
+      <div class="wide-card">
+        <img src="assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Coffee 6.5 on iPhone Duo with multi-column Today caffeine dashboard" width="1100" height="774" loading="lazy">
+        <h3>iPhone Duo Adaptive Dashboard</h3>
+        <p>Live caffeine curve, bedtime status, and today's drinks side by side.</p>
+      </div>
+      <div class="wide-card">
+        <img src="assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 6.5 on iPad 13-inch with expanded Today Bento layout showing Sleep Impact and 7-Day Consistency" width="900" height="1200" loading="lazy">
+        <h3>iPad 13&quot; &amp; Mac Bento View</h3>
+        <p>Expanded Today dashboard with Sleep Impact and 7-Day Consistency right below your curve.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -349,7 +367,7 @@ footer a:hover{text-decoration:underline}
       </details>
       <details>
         <summary>Which devices are supported?</summary>
-        <p>iPhone, iPad, and Apple Watch - including Home Screen widgets, Lock Screen Live Activities, Control Center quick-log, and Siri.</p>
+        <p>iPhone, iPhone Duo, iPad, Apple Watch, and Apple Silicon Mac - with adaptive multi-column Bento layouts on wide displays, Home Screen widgets, Lock Screen Live Activities, Control Center quick-log, and Siri.</p>
       </details>
       <details>
         <summary>Does it sync with Apple Health?</summary>
@@ -369,7 +387,7 @@ footer a:hover{text-decoration:underline}
 
 <section class="bottom-cta">
   <h2>Enjoy great coffee and great sleep</h2>
-  <p>Available for iPhone, iPad, and Apple Watch in 12 languages.</p>
+  <p>Available for iPhone, iPhone Duo, iPad, Apple Watch, and Mac in 12 languages.</p>
   <a href="https://apps.apple.com/us/app/mindful-coffee-tracks-caffeine/id6742878005" class="app-store-btn">
     <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download Mindful Coffee on the App Store">
   </a>

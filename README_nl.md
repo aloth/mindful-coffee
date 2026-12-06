@@ -35,6 +35,9 @@ Complicaties voor Cafeïne nu en Bedtijdprognose op elke moderne wijzerplaat. Ti
 ### 🤖 AI-inzichten, volledig op je apparaat
 Apple Intelligence levert persoonlijk commentaar op je cafeïnegebruik dat zich aanpast aan je energieniveau, het tijdstip van de dag en je slaappatroon. De onderzoeksbasis voor de AI is het [JudgeGPT-project](https://github.com/aloth/JudgeGPT). Niets verlaat je apparaat.
 
+### 🖥️ Adaptieve Bento-indelingen voor iPhone Duo, iPad en Mac
+Meerkoloms Bento-dashboards voor iPhone Duo, iPad en Apple Silicon Mac in Vandaag, Lichaam, Log, Zetschrift, Geschiedenis en Instellingen. Op brede schermen voegt Vandaag een Slaapimpact-overzicht en een 7-daagse consistentiegrafiek toe onder de curve, terwijl Lichaam & Slaap de slaapcorrelatie naast de rusthartslag in gesplitste weergave toont.
+
 ### 🔒 Apple-integratie en privacy
 De HealthKit-synchronisatie schrijft cafeïne naar Apple Gezondheid en leest je slaap en rusthartslag uit. Optionele iCloud-synchronisatie tussen iPhone, iPad en Mac via je eigen iCloud. CSV-export, zodat je gegevens volledig van jou blijven. Alle berekeningen en AI draaien lokaal. Geen account, geen advertenties, geen tracking en geen analysetools van derden; aankopen worden verwerkt door Apple en RevenueCat.
 
@@ -87,6 +90,24 @@ Log koffie, thee of energiedrankjes in een handomdraai. Zie in realtime hoe elk 
 Stem gevoeligheid, halfwaardetijd, slaapdrempels en cortisolparameters af, zodat de tracking bij je lichaam past.
 
 <img src="screenshots/cortisol-rhythm-settings-personal-metabolism-assistant.png" alt="Persoonlijke metabolisme-assistent en instellingen voor het cortisolritme voor nauwkeurige cafeïnetracking" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### iPhone Duo Adaptief Dashboard
+Meerkoloms Vandaag-weergave met de live cafeïnecurve naast snel loggen en de drankjes van vandaag.
+
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Coffee 6.5 op iPhone Duo met meerkoloms Vandaag-dashboard" width="400"/>
+
+</td>
+<td width="50%">
+
+### iPad 13" & Mac Bento-dashboard
+Uitgebreide Vandaag-weergave met Slaapimpact- en 7-daagse consistentiekaarten onder je cafeïnecurve.
+
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 6.5 op iPad 13 inch met uitgebreid Bento-dashboard" width="400"/>
 
 </td>
 </tr>

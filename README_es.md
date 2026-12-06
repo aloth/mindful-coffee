@@ -35,6 +35,9 @@ Complicaciones "Cafeína ahora" y "Pronóstico de sueño" en cualquier esfera mo
 ### 🤖 IA totalmente en el dispositivo
 Apple Intelligence genera comentarios personalizados sobre tu cafeína que se adaptan a tu nivel de energía, hora del día y patrones de sueño. La base de investigación es el [proyecto JudgeGPT](https://github.com/aloth/JudgeGPT). Nada sale de tu dispositivo.
 
+### 🖥️ Diseños Bento adaptables para iPhone Duo, iPad y Mac
+Paneles Bento multicolumna para iPhone Duo, iPad y Mac con Apple Silicon en Hoy, Cuerpo, Registro, Diario de preparación, Historial y Ajustes. En pantallas amplias, Hoy añade un resumen de impacto en el sueño y una gráfica de constancia de 7 días, mientras que Cuerpo y Sueño combina la correlación del sueño con la frecuencia cardíaca en reposo en vista dividida.
+
 ### 🔒 Integración con Apple y privacidad
 HealthKit escribe la cafeína en Apple Health y lee los datos de sueño y de frecuencia cardíaca en reposo. Sincronización opcional con iCloud entre iPhone, iPad y Mac a través de tu propio iCloud. Exportación a CSV para que tus datos sigan siendo tuyos. Todos los cálculos y la IA se ejecutan localmente. Sin cuenta, sin anuncios, sin rastreo y sin analítica de terceros; las compras las procesan Apple y RevenueCat.
 
@@ -87,6 +90,24 @@ Registra café, té o bebidas energéticas al instante. Comprueba en tiempo real
 Ajusta sensibilidad, vida media, umbrales de sueño y parámetros de cortisol para que el seguimiento se adapte a tu cuerpo.
 
 <img src="screenshots/cortisol-rhythm-settings-personal-metabolism-assistant.png" alt="Asistente personal de metabolismo y ajustes del ritmo de cortisol" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### Panel adaptable en iPhone Duo
+Vista Hoy en varias columnas con la curva de cafeína en vivo junto al registro rápido y las bebidas del día.
+
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Coffee 6.5 en iPhone Duo mostrando el panel Hoy multicolumna" width="400"/>
+
+</td>
+<td width="50%">
+
+### Panel Bento en iPad 13" y Mac
+Vista Hoy ampliada con tarjetas de Impacto en el sueño y Constancia de 7 días debajo de la curva.
+
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 6.5 en iPad de 13 pulgadas mostrando el panel Bento ampliado" width="400"/>
 
 </td>
 </tr>

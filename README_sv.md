@@ -35,6 +35,9 @@ Komplikationerna Koffein nu och Läggtidsprognos på alla moderna urtavlor. Tryc
 ### 🤖 AI-insikter, helt på enheten
 Apple Intelligence står bakom personliga koffeinkommentarer som anpassas efter din energinivå, tid på dygnet och dina sömnmönster. Den AI-forskning som ligger till grund är [JudgeGPT-projektet](https://github.com/aloth/JudgeGPT). Ingenting lämnar din enhet.
 
+### 🖥️ Adaptiva Bento-layouter för iPhone Duo, iPad och Mac
+Flerspaltiga Bento-paneler för iPhone Duo, iPad och Apple Silicon Mac i Idag, Kropp, Logg, Bryggjournal, Historik och Inställningar. På breda skärmar lägger Idag till en Sömnpåverkan-översikt och ett 7-dagars konsekvensdiagram under kurvan, medan Kropp & Sömn visar sömnkorrelation och vilopuls sida vid sida i delad vy.
+
 ### 🔒 Apple-integration och integritet
 HealthKit-synk skriver koffein till Apple Hälsa och läser sömn och vilopuls. Valfri iCloud-synk mellan iPhone, iPad och Mac via ditt eget iCloud. CSV-export så att du äger all din data. Alla beräkningar och all AI körs lokalt. Inget konto, inga annonser, ingen spårning och ingen analys från tredje part; köp hanteras av Apple och RevenueCat.
 
@@ -87,6 +90,24 @@ Logga kaffe, te eller energidrycker direkt. Se i realtid hur varje dryck kommer 
 Finjustera känslighet, halveringstid, sömntrösklar och kortisolparametrar, så att spårningen stämmer med din kropp.
 
 <img src="screenshots/cortisol-rhythm-settings-personal-metabolism-assistant.png" alt="Personlig metabolism-assistent och inställningar för kortisolrytmen för exakt koffeinspårning" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### iPhone Duo Adaptiv översikt
+Flerspaltig Idag-vy med live-koffeinkurva, snabbloggning och dagens drycker sida vid sida.
+
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Coffee 6.5 på iPhone Duo med flerspaltig Idag-översikt" width="400"/>
+
+</td>
+<td width="50%">
+
+### iPad 13" & Mac Bento-panel
+Utökad Idag-vy med kort för Sömnpåverkan och 7-dagars konsekvens direkt under koffeinkurvan.
+
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 6.5 på iPad 13 tum med utökad Bento-panel" width="400"/>
 
 </td>
 </tr>

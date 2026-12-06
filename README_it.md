@@ -35,6 +35,9 @@ Complicazioni «Caffeina ora» e «Previsione sonno» su tutti i quadranti moder
 ### 🤖 Insight AI, interamente sul dispositivo
 Apple Intelligence genera commenti personalizzati sulla caffeina che si adattano ai tuoi livelli di energia, al momento della giornata e alle tue abitudini di sonno. La base di ricerca sull'AI è il [progetto JudgeGPT](https://github.com/aloth/JudgeGPT). Nulla lascia il tuo dispositivo.
 
+### 🖥️ Layout Bento adattivi per iPhone Duo, iPad e Mac
+Dashboard Bento multi-colonna per iPhone Duo, iPad e Mac Apple Silicon in Oggi, Corpo, Registro, Diario di estrazione, Cronologia e Impostazioni. Su schermi ampi, Oggi aggiunge l'impatto sul sonno e la costanza degli ultimi 7 giorni sotto la curva, mentre Corpo e Sonno affianca la correlazione del sonno alla frequenza cardiaca a riposo in vista divisa.
+
 ### 🔒 Integrazione con Apple e privacy
 La sincronizzazione con HealthKit scrive la caffeina in Apple Salute e legge i dati sul sonno e sulla frequenza cardiaca a riposo. Sincronizzazione iCloud facoltativa tra iPhone, iPad e Mac tramite il tuo iCloud personale. Esportazione CSV per avere il pieno controllo dei tuoi dati. Tutti i calcoli e l'AI vengono eseguiti in locale. Niente account, niente pubblicità, niente tracciamento, niente analisi di terze parti; gli acquisti sono gestiti da Apple e RevenueCat.
 
@@ -87,6 +90,24 @@ Registra all'istante caffè, tè o energy drink. Visualizza in tempo reale come 
 Regola sensibilità, emivita, soglie del sonno e parametri del cortisolo per un monitoraggio su misura per il tuo corpo.
 
 <img src="screenshots/cortisol-rhythm-settings-personal-metabolism-assistant.png" alt="Assistente personale del metabolismo e impostazioni di personalizzazione del ritmo del cortisolo per un monitoraggio preciso della caffeina" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### Dashboard adattiva su iPhone Duo
+Vista Oggi su più colonne con curva della caffeina dal vivo, registrazione rapida e bevande del giorno.
+
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Coffee 6.5 su iPhone Duo con dashboard Oggi multi-colonna" width="400"/>
+
+</td>
+<td width="50%">
+
+### Dashboard Bento su iPad 13" e Mac
+Vista Oggi espansa con le schede Impatto sul sonno e Costanza 7 giorni sotto la curva della caffeina.
+
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 6.5 su iPad 13 pollici con dashboard Bento espansa" width="400"/>
 
 </td>
 </tr>
