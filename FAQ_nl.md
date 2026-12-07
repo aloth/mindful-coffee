@@ -65,7 +65,7 @@ Het Brouwjournaal, de Brouwgids, Slimme suggesties en Brouwanalyse zijn **Pro-fu
 
 ### Hoe stel ik de complicaties op de Apple Watch in?
 
-Mindful Coffee heeft twee **WidgetKit-complicaties** voor watchOS:
+Mindful Coffee heeft twee **Apple Watch-complicaties** voor watchOS:
 
 - **Cafeïne nu**: je huidige cafeïneniveau in één oogopslag.
 - **Bedtijdprognose**: wanneer je klaar bent om te slapen op basis van je huidige inname.
@@ -296,6 +296,10 @@ Beginnen kost maar een paar seconden:
 **Dat is alles!** De app berekent meteen je cafeïneniveau, werkt je afbraakcurve bij en voorspelt wanneer je klaar bent om te slapen.
 
 **Pro-tip:** de app leert van je gewoontes. Drankjes worden automatisch gesorteerd op "Laatst gebruikt" of "Meest gebruikt", zodat je favorieten na verloop van tijd bovenaan komen te staan.
+
+### Kan ik cafeïne berekenen op basis van grammen koffiebonen of losse thee?
+
+Ja. Open tijdens het loggen van een drankje of het maken van een eigen drankje de cafeïnecalculator op basis van grammen, kies **Koffiebonen** of **Losse thee**, selecteer het type en de zetmethode en vul het gewicht in grammen in. Mindful Coffee schat de cafeïne en past het met één tik toe.
 
 ### Welke bedtijd moet ik instellen?
 
@@ -556,6 +560,10 @@ Je cafeïnemetabolisme ligt niet vast. Doorloop de assistent opnieuw als:
 
 **De wetenschap:** je metabolisme wordt vooral bepaald door het enzym CYP1A2 in je lever. Genetische varianten van dit enzym zorgen voor "snelle metaboliseerders" (halfwaardetijd van 3-4 uur) en "trage metaboliseerders" (6-7 uur of langer). De assistent helpt je te ontdekken welke van de twee jij bent.
 
+### Houdt de stofwisselingskalibratie rekening met nicotine en geeft die een advies voor je dagelijkse limiet? (Pro)
+
+Ja. De Persoonlijke metabolisme-assistent bevat een optionele rook-/nicotinefactor - omdat roken de afbraak van cafeïne versnelt - en berekent een persoonlijk advies voor je dagelijkse cafeïnelimiet (binnen de algemene richtlijn tot 400 mg/dag) dat je met één tik toepast.
+
 ### Wat is de functie Modellering cortisolritme? (Pro)
 
 In 2007 ontdekte onderzoeker Steven Miller van de Uniformed Services University in Bethesda iets wat tegen de intuïtie ingaat: koffie drinken als eerste ding in de ochtend is misschien zonde van je cafeïne.
@@ -777,9 +785,9 @@ Je hartslag tijdens activiteit schiet om honderd redenen omhoog (training, trapp
 
 **Pro-functie:** de correlatieanalyse van je rusthartslag is een Pro-functie. Slaapcorrelatie is voor iedereen beschikbaar.
 
-### Hoe werkt de HealthKit-integratie? (Pro)
+### Hoe werkt de integratie met Apple Gezondheid? (Pro)
 
-Apples HealthKit is het centrale zenuwstelsel van gezondheidsgegevens op de iPhone. Mindful Coffee maakt er verbinding mee voor een gegevensstroom in twee richtingen.
+Apple Gezondheid brengt al je gezondheidsgegevens samen op je iPhone. Mindful Coffee maakt er in twee richtingen verbinding mee.
 
 **Elke manier van loggen voedt hetzelfde beeld.** Drankjes die je logt in de app, via het Brouwlogboek of op de Apple Watch, die je importeert uit Apple Gezondheid of die je via CSV binnenhaalt, komen allemaal in één gegevensset terecht. Je grafieken, widgets, complicaties en correlaties lezen uit die ene bron, dus het maakt niet uit waar je iets hebt gelogd.
 
@@ -805,7 +813,7 @@ Elk drankje dat je logt, maakt een item met tijdstempel aan in Apple Gezondheid.
 
 **De kracht van het ecosysteem:**
 
-Omdat Mindful Coffee naar HealthKit schrijft, kun je:
+Omdat Mindful Coffee naar Apple Gezondheid schrijft, kun je:
 - Cafeïne zien in de complicaties op je Apple Watch
 - Cafeïne in de Gezondheid-app bekijken naast andere waarden
 - Exporteren via de ingebouwde exportfunctie van Apple Gezondheid
@@ -813,7 +821,11 @@ Omdat Mindful Coffee naar HealthKit schrijft, kun je:
 
 **Privacy-architectuur:**
 
-HealthKit-gegevens blijven in Apples versleutelde, afgeschermde opslag op je apparaat. Mindful Coffee heeft alleen toegang tot wat jij uitdrukkelijk toestaat, en Apple bewaakt die grenzen op het niveau van het besturingssysteem. Ook als we zouden willen, konden we je hartslag niet uitlezen: daar heb je geen toestemming voor gegeven.
+Gegevens van Apple Gezondheid blijven in Apples versleutelde opslag op je apparaat. Mindful Coffee heeft alleen toegang tot wat jij uitdrukkelijk toestaat, en Apple bewaakt die grenzen op het niveau van het besturingssysteem. Ook als we zouden willen, konden we je hartslag niet uitlezen: daar heb je geen toestemming voor gegeven.
+
+### Kan ik een stemmingscheck-in toevoegen aan drankjes uit Apple Gezondheid?
+
+Ja. Open een drankje dat uit Apple Gezondheid is geïmporteerd - direct vanuit **Vandaag** of **Geschiedenis** - en voeg een snelle stemmingscheck-in toe om bij te houden hoe het je liet voelen.
 
 ### Hoe werken CSV-import en -export? (Pro)
 
@@ -911,7 +923,7 @@ De curve is een visualisatie van exponentieel verval. Ziet hij er verkeerd uit, 
 **Startniveau van cafeïne lijkt veel te hoog:**
 - Je hebt misschien dubbele items (hetzelfde drankje twee keer gelogd)
 - Controleer Geschiedenis op dubbele tijdstempels
-- Of: HealthKit heeft dubbele items geïmporteerd: controleer de geïmporteerde items
+- Of: Apple Gezondheid heeft dubbele items geïmporteerd: controleer de geïmporteerde items
 
 **Curve komt niet overeen met wat je hebt gedronken:**
 - De cafeïnehoeveelheden van je aangepaste dranken kloppen misschien niet
@@ -1201,6 +1213,10 @@ Voeg je eigen dranken toe met nauwkeurige cafeïnewaarden. De app wordt geleverd
 
 Open het tabblad **Ik** en tik in het eerste gedeelte, onder **Organisatie-abonnement koppelen**, op **Aankopen herstellen**. De app vraagt de App Store naar eerdere aankopen van je Apple-account en toont daarna **Aankopen hersteld**, **Niets om te herstellen** of **Herstellen mislukt**. Zorg dat je bent ingelogd met de Apple-account waarmee je de aankoop hebt gedaan.
 
+### Hoe werkt Organisatietoegang?
+
+Als je bedrijf, universiteit of team Organisatietoegang aanbiedt, open je het tabblad **Ik** en kies je **Organisatietoegang**. Vul de ontvangen organisatiecode in (en optioneel de organisatienaam) om Pro op je apparaat te ontgrendelen - zonder persoonlijk account en zonder SDK's van derden.
+
 ### Hoe respecteert deze app mijn privacy?
 
 In een tijdperk van surveillancekapitalisme hebben wij voor een andere weg gekozen.
@@ -1213,7 +1229,7 @@ Mindful Coffee is zo ontworpen dat het verzamelen van je gegevens niet alleen te
 |-----------|----------------|----------------|
 | Je consumptielogs | Op je apparaat, of in je eigen iCloud als je synchronisatie aanzet (standaard uit) | Alleen jij |
 | Je instellingen | Alleen op je apparaat | Alleen jij |
-| HealthKit-gegevens | Apples versleutelde, afgeschermde opslag | Apps die jij toestemming geeft |
+| Gegevens van Apple Gezondheid | Apples versleutelde opslag | Apps die jij toestemming geeft |
 | Analysegegevens | Bestaan niet | Niemand |
 | Gebruikersaccounts | Bestaan niet | n.v.t. |
 
@@ -1224,9 +1240,9 @@ Mindful Coffee is zo ontworpen dat het verzamelen van je gegevens niet alleen te
 - Een datalek kan niets blootleggen wat nooit is verzameld
 - Je kunt alles wissen door de app te verwijderen
 
-**Details over HealthKit:**
+**Details over Apple Gezondheid:**
 
-Als je toegang geeft tot HealthKit, geef je toegang tot Apples versleutelde gezondheidsdatabase op je apparaat. Deze gegevens worden door iOS op systeemniveau beschermd: gescheiden van gewone app-gegevens, versleuteld opgeslagen en onder jouw controle.
+Als je toegang geeft tot Apple Gezondheid, geef je toegang tot Apples versleutelde gezondheidsdatabase op je apparaat. Deze gegevens worden door iOS op systeemniveau beschermd: gescheiden van gewone app-gegevens, versleuteld opgeslagen en onder jouw controle.
 
 **Exporteren = eigendom:**
 
@@ -1234,7 +1250,7 @@ Je kunt al je gegevens op elk moment naar CSV exporteren. Het zijn JOUW gegevens
 
 **Nooit advertenties:**
 
-Apps die op advertenties draaien, hebben er belang bij je te volgen (meer gegevens = gerichtere advertenties). Wij kiezen in plaats daarvan voor een eenvoudig premiummodel. Jij betaalt voor Pro-functies, wij leveren ze. Aankopen worden verwerkt door Apple en RevenueCat; RevenueCat ontvangt nooit je cafeïnelog of gezondheidsgegevens.
+Apps die op advertenties draaien, hebben er belang bij je te volgen (meer gegevens = gerichtere advertenties). Wij kiezen in plaats daarvan voor een eenvoudig premiummodel. Jij betaalt voor Pro-functies, wij leveren ze. Alle aankopen verlopen rechtstreeks via Apple in de App Store, zonder SDK's van derden.
 
 **Onze privacybelofte:**
 

@@ -12,22 +12,22 @@
 
 **[mindfulcoffee.alexloth.com](https://mindfulcoffee.alexloth.com/)** · **[Privacy Policy](https://mindfulcoffee.alexloth.com/privacy.html)**
 
-**沖得更好。睡得更聰明。**
+**細細品味每一杯，今晚安穩入眠。**
 
-Mindful Coffee 是唯一一款將完整的**沖煮日誌**、個人代謝咖啡因模型與裝置端睡眠預測結合在一起的 iOS App。記錄每一杯濃縮咖啡、V60、AeroPress、Chemex、冷萃、抹茶或茶，精準掌握咖啡因何時會從體內代謝完畢，並了解身體自然的皮質醇節律。採用 Apple 的 **Liquid Glass** 設計語言打造，是 **Mindful Apps** 系列的一員，與 [Mindful Body](https://github.com/aloth/mindful-body) 並列。
+Mindful Coffee 將完整的**沖煮日誌**、個人代謝咖啡因模型與裝置端睡眠預測融於一款沉靜清爽的 App 之中。記錄濃縮咖啡、V60、AeroPress、Chemex、冷萃、抹茶或茶，清楚掌握睡前咖啡因何時回落，並了解身體自然的皮質醇節律。專為 iPhone、iPad、Apple Watch 與 Mac 細緻打造，與 [Mindful Body](https://github.com/aloth/mindful-body) 並列。
 
 [![在 App Store 下載](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/tw/app/mindful-coffee-tracks-caffeine/id6742878005?platform=iphone)
 
 ## 重點特色
 
 ### ☕ 沖煮日誌
-濃縮咖啡、V60、AeroPress、Chemex、法壓壺、摩卡壺、冷萃，還有茶、抹茶與功夫茶。研磨粗細、劑量、比例、時間、溫度與評分，在一個優雅的流程中全部記下。內建配方、幫你更快調整到位的智慧建議，以及協助你找出最佳一杯的沖煮分析。新的沖煮會沿用同一方式上一次沖煮的參數，劑量、比例與水量（或萃取量）會互相換算，碼錶在捲動畫面時也會持續計時，並可一鍵儲存悶蒸或預浸時間。
+支援濃縮咖啡、V60、AeroPress、Chemex、法壓壺、摩卡壺、冷萃，以及茶、抹茶與功夫茶。在簡潔流暢的流程中記下研磨粗細、劑量、比例、時間、溫度與評分，也能在記錄飲品時直接以克數秤量咖啡豆或散葉茶估算咖啡因。內建配方、依過往沖煮產生的智慧建議、自動粉水比換算，以及可一鍵儲存悶蒸時間的即時碼錶。
 
 ### 🧬 皮質醇與咖啡因模型
-個人化的半衰期模型會預測咖啡因何時從體內代謝完畢，以及身體何時準備好入睡。皮質醇節律檢視會呈現你天然的能量曲線，讓你把咖啡安排在真正有幫助的時段。你平常的起床時間會根據「健康」App 的睡眠資料自動推算：取最多 14 個夜晚的中位數，而不是單一一個早晨，因此不需任何設定，時機建議就能貼合你真實的作息節律。
+個人化半衰期模型預測咖啡因何時代謝完畢以及身體何時適合入眠。代謝校準支援選用的尼古丁因素，並提供可一鍵套用的個人化每日咖啡因上限建議。平常的起床時間會由 Apple 健康睡眠資料自動推算（取最多 14 晚中位數），免設定即能貼合你真實的作息。
 
 ### ❤️ Body Insights（來自「健康」App）
-將你的咖啡因攝取量與身體的實際反應交叉比對。睡眠關聯會顯示不同每日攝取量對睡眠時長的影響。靜止心率關聯（Pro）則會揭示多喝咖啡是否會推高你的心血管基準值。
+將咖啡因習慣與身體的真實感受和休息狀態交叉比對。睡眠關聯顯示攝取量對睡眠時長的影響，靜止心率關聯（Pro）追蹤心血管基準值，而情緒打卡讓你記錄每杯飲品帶來的感受，包含從 Apple 健康匯入的項目。
 
 ### ⌚ Apple Watch、Siri 與控制中心
 所有新款錶面都能使用「目前咖啡因」與「就寢預測」複雜功能。點一下複雜功能，就能在單一畫面中記錄你的預設飲品。「嘿 Siri, log a coffee」不必開啟 App 也能使用。皮質醇時段提醒會在恰當的時刻提醒你。在 iOS 18 以上版本，控制中心的「記錄咖啡」控制項目可一鍵記錄預設飲品。
@@ -35,11 +35,11 @@ Mindful Coffee 是唯一一款將完整的**沖煮日誌**、個人代謝咖啡�
 ### 🤖 AI 洞察，完全在裝置端執行
 Apple Intelligence 會產生個人化的咖啡因評論，並依你的精力狀態、一天中的時段與睡眠模式調整內容。AI 研究基礎來自 [JudgeGPT 專案](https://github.com/aloth/JudgeGPT)。任何資料都不會離開你的裝置。
 
-### 🖥️ 專為 iPhone Duo、iPad 與 Mac 打造的自適應 Bento 版面
-為 iPhone Duo、iPad 與 Apple Silicon Mac 設計的多欄 Bento 儀表板，涵蓋今日、身體、記錄、沖煮日誌、歷史與設定。寬螢幕今日頁在曲線下方擴充睡眠影響卡片與 7 天一致性圖表，身體與睡眠頁面則以分割檢視並列呈現睡眠相關性與靜息心率。
+### 🖥️ 專為 iPhone Duo、iPad 與 Mac 打造的自適應版面
+為 iPhone Duo、iPad 與 Apple Silicon Mac 細緻設計的多欄儀表板，涵蓋今日、身體、記錄、沖煮日誌、歷史與設定。寬螢幕今日頁在曲線下方擴充睡眠影響卡片與 7 天一致性圖表，身體與睡眠頁面則以分割檢視並列呈現睡眠相關性與靜息心率。
 
 ### 🔒 Apple 整合與隱私
-HealthKit 同步會將咖啡因寫入「健康」App，並讀取睡眠與靜止心率資料。選用的 iCloud 同步會透過你自己的 iCloud 在 iPhone、iPad 與 Mac 之間同步。CSV 匯出讓你完全擁有自己的資料。所有運算與 AI 都在本機執行。沒有帳號、沒有廣告、沒有追蹤，也沒有第三方分析；購買由 Apple 與 RevenueCat 處理。
+Apple 健康同步會將咖啡因寫入 Apple 健康並讀取睡眠與靜止心率資料。選用的 iCloud 同步透過你的個人 iCloud 在 iPhone、iPad 與 Mac 間順暢同步，CSV 匯出讓你完全掌握資料。所有運算與 AI 都在本機執行。無須帳號、沒有廣告、沒有追蹤、零第三方 SDK；所有購買皆由 Apple 直接處理，機構存取權限只需輸入機構代碼即可啟用 Pro。
 
 ## Pro 功能
 
@@ -49,7 +49,7 @@ HealthKit 同步會將咖啡因寫入「健康」App，並讀取睡眠與靜止�
 | 靜止心率關聯分析 | Pro |
 | AI 洞察（Apple Intelligence） | Pro |
 | 小工具自訂 | Pro |
-| HealthKit 雙向同步與 CSV 匯入/匯出 | Pro |
+| Apple 健康雙向同步、情緒打卡與 CSV 匯入/匯出 | Pro |
 | 咖啡因與皮質醇追蹤、睡眠預測、睡眠關聯、小工具、Apple Watch 複雜功能、Siri | 免費 |
 
 *AI 洞察需要 iPhone 15 Pro 或 16 系列、搭載 M1 以上晶片的 iPad Air/Pro、搭載 A17 Pro 的 iPad mini，或搭載 Apple 晶片的 Mac，並執行 iOS 18.1+ / iPadOS 18.1+ / macOS 15.1+。*
@@ -79,7 +79,7 @@ HealthKit 同步會將咖啡因寫入「健康」App，並讀取睡眠與靜止�
 <td width="50%">
 
 ### 快速記錄與智慧預測
-立即記錄咖啡、茶或能量飲料。即時查看每一杯飲品將如何影響你的睡眠。在歷史紀錄中點一下項目即可編輯，剛記錄完也能立即還原。
+輕點一下即可記錄咖啡、茶或能量飲料，也能以克數秤量咖啡豆與散葉茶快速估算咖啡因。即時查看對今晚睡眠的影響，在歷史紀錄中隨時編輯或立即還原。
 
 <img src="screenshots/coffee-tea-caffeine-logging-interface-smart-predictions.png" alt="快速記錄咖啡因的介面，包含飲品圖示、咖啡因含量與睡眠影響智慧預測" width="400"/>
 
@@ -87,7 +87,7 @@ HealthKit 同步會將咖啡因寫入「健康」App，並讀取睡眠與靜止�
 <td width="50%">
 
 ### 個人代謝校準
-調整敏感度、半衰期、睡眠閾值與皮質醇參數，讓追蹤結果符合你的身體。
+依自身節奏調整敏感度、半衰期、選用尼古丁因素、每日上限建議、睡眠閾值與皮質醇參數，讓追蹤更符合你的身體。
 
 <img src="screenshots/cortisol-rhythm-settings-personal-metabolism-assistant.png" alt="個人代謝助理與皮質醇節律自訂設定，實現精準的咖啡因追蹤" width="400"/>
 
@@ -104,10 +104,10 @@ HealthKit 同步會將咖啡因寫入「健康」App，並讀取睡眠與靜止�
 </td>
 <td width="50%">
 
-### iPad 13" 與 Mac Bento 儀表板
+### iPad 13" 與 Mac 儀表板
 擴充的今日檢視在咖啡因曲線下方加入睡眠影響與 7 天一致性卡片。
 
-<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 6.5 在 13 吋 iPad 上的擴充 Bento 儀表板" width="400"/>
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 在 13 吋 iPad 上的擴充今日儀表板" width="400"/>
 
 </td>
 </tr>
@@ -115,7 +115,7 @@ HealthKit 同步會將咖啡因寫入「健康」App，並讀取睡眠與靜止�
 
 ## 隱私優先
 
-你的資料會留在你的裝置上，或透過你個人的 iCloud 安全同步。所有攝取資料都以 SwiftData 儲存在本機，存取 HealthKit 需要你明確授權，而且**所有運算、分析與 AI 洞察都完全在裝置端執行**。你的咖啡因記錄與健康資料絕不會傳送給我們或任何第三方。
+你的資料會留在你的裝置上，或透過你的個人 iCloud 安全同步。所有紀錄皆儲存在裝置本機，存取 Apple 健康需要你明確授權，不含任何第三方 SDK，且**所有運算、分析與 AI 洞察都完全在裝置端執行**。你的咖啡因記錄與健康資料絕不會傳送給我們或任何第三方。
 
 閱讀完整的[隱私權政策](https://github.com/aloth/mindful-coffee/blob/main/privacy_policy.md)。
 

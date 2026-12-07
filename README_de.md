@@ -12,22 +12,22 @@
 
 **[mindfulcoffee.alexloth.com](https://mindfulcoffee.alexloth.com/)** · **[Privacy Policy](https://mindfulcoffee.alexloth.com/privacy.html)**
 
-**Besser brühen. Besser schlafen.**
+**Genieße jede Tasse. Schlaf heute Nacht tief und ruhig.**
 
-Mindful Coffee ist die einzige iOS-App, die ein vollwertiges **Brüh-Tagebuch** mit einem persönlichen Koffein-Stoffwechselmodell und Schlafvorhersage on-device verbindet. Logge jeden Espresso, V60, AeroPress, Chemex, Cold Brew, Matcha oder Tee, sieh genau wann das Koffein aus deinem System ist und verstehe den natürlichen Cortisol-Rhythmus deines Körpers. Gebaut mit Apples **Liquid Glass**-Designsprache. Teil der **Mindful Apps**-Familie, neben [Mindful Body](https://github.com/aloth/mindful-body).
+Mindful Coffee verbindet ein vollwertiges **Brüh-Tagebuch** mit persönlicher Koffein-Modellierung und Schlafvorhersage direkt auf deinem Gerät. Logge Espresso, V60, AeroPress, Chemex, Cold Brew, Matcha oder Tee, sieh wann Koffein vor dem Schlafengehen abgebaut ist und verstehe den natürlichen Cortisol-Rhythmus deines Körpers. Entwickelt für iPhone, iPad, Apple Watch und Mac, neben [Mindful Body](https://github.com/aloth/mindful-body).
 
 [![Im App Store laden](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/de/app/mindful-coffee-tracks-caffeine/id6742878005?platform=iphone)
 
 ## Highlights
 
 ### ☕ Brüh-Tagebuch
-Espresso, V60, AeroPress, Chemex, French Press, Mokkakanne, Cold Brew, dazu Tee, Matcha und Gong Fu. Mahlgrad, Dosis, Ratio, Zeit, Temperatur und Bewertung in einem eleganten Flow festhalten. Eingebaute Rezepte, smarte Vorschläge zum schnelleren Einstellen, Brüh-Analytics für deine beste Tasse. Ein neuer Brew startet mit den Werten deines letzten Brews derselben Methode, Dosis, Ratio und Wassermenge (bzw. Ausbeute) berechnen sich gegenseitig, und die Stoppuhr läuft beim Scrollen weiter und speichert die Bloom- oder Pre-Infusion-Zeit mit einem Tipp.
+Espresso, V60, AeroPress, Chemex, French Press, Mokkakanne, Cold Brew, dazu Tee, Matcha und Gong Fu. Halte Mahlgrad, Dosis, Ratio, Zeit, Temperatur und Bewertung fest oder wiege Kaffeebohnen und losen Tee direkt beim Eintragen in Gramm ab, um den Koffeingehalt zu berechnen. Eingebaute Rezepte, smarte Vorschläge aus deinen bisherigen Brühungen, automatische Dosis-/Ratio-Berechnung und eine Live-Stoppuhr, die Bloom- oder Pre-Infusion-Zeiten mit einem Tipp speichert.
 
 ### 🧬 Cortisol- & Koffein-Modell
-Ein persönliches Halbwertszeit-Modell sagt vorher, wann das Koffein aus deinem System ist und wann dein Körper bereit für Schlaf ist. Die Cortisol-Rhythmus-Ansicht zeigt deine natürliche Energiekurve, damit du Kaffee in den Fenstern timen kannst, in denen er wirklich hilft. Deine typische Weckzeit ermittelt die App automatisch aus den Schlafdaten in Apple Health - als Median über bis zu 14 Nächte, nicht aus einem einzelnen Morgen. So passen die Timing-Empfehlungen ohne Einrichtungsaufwand zu deinem echten Rhythmus.
+Ein persönliches Halbwertszeit-Modell sagt vorher, wann Koffein abgebaut ist und wann dein Körper bereit für erholsamen Schlaf ist. Die Stoffwechsel-Kalibrierung unterstützt einen optionalen Nikotin-Faktor sowie eine persönliche Tageslimit-Empfehlung, die du mit einem Tipp übernimmst. Deine typische Weckzeit wird automatisch aus Apple Health ermittelt - als Median über bis zu 14 Nächte - damit Timing-Empfehlungen ohne Einrichtungsaufwand zu deinem echten Rhythmus passen.
 
 ### ❤️ Body Insights aus Apple Health
-Verknüpfe deinen Koffeinkonsum damit, wie dein Körper tatsächlich reagiert. Schlaf-Korrelation zeigt den Einfluss verschiedener täglicher Mengen auf die Schlafdauer. Ruheherzfrequenz-Korrelation (Pro) zeigt, ob mehr Kaffee deine kardiovaskuläre Baseline beeinflusst.
+Verknüpfe deinen Koffeinkonsum damit, wie sich dein Körper tatsächlich fühlt und erholt. Schlaf-Korrelation zeigt den Zusammenhang mit deiner Schlafdauer, Ruheherzfrequenz-Korrelation (Pro) behält deine Baseline im Blick, und Stimmungs-Check-ins halten fest, wie Getränke wirken - auch für Einträge aus Apple Health.
 
 ### ⌚ Apple Watch, Siri & Kontrollzentrum
 Komplikationen für „Koffein jetzt“ und Schlafprognose auf allen modernen Zifferblättern. Tippe eine Komplikation an, um dein Standardgetränk in einem Bildschirm einzutragen. „Hey Siri, log a coffee“ funktioniert ohne die App zu öffnen. Cortisol-Fenster-Hinweise stupsen dich zur richtigen Zeit. Ab iOS 18 trägt die Steuerung „Kaffee eintragen“ im Kontrollzentrum dein Standardgetränk mit einem Tipp ein.
@@ -35,11 +35,11 @@ Komplikationen für „Koffein jetzt“ und Schlafprognose auf allen modernen Zi
 ### 🤖 KI-Insights, vollständig on-device
 Apple Intelligence liefert personalisierte Koffein-Kommentare, die sich an dein Energieniveau, die Tageszeit und deine Schlafmuster anpassen. Die Forschungsgrundlage ist das [JudgeGPT-Projekt](https://github.com/aloth/JudgeGPT). Nichts verlässt dein Gerät.
 
-### 🖥️ Adaptive Bento-Layouts für iPhone Duo, iPad & Mac
-Mehrspaltige Bento-Dashboards für iPhone Duo, iPad und Apple Silicon Mac in Heute, Körper, Log, Brüh-Tagebuch, Verlauf und Einstellungen. Auf breiten Displays ergänzt Heute die Koffein-Kurve um Schlaf-Einfluss und eine 7-Tage-Konsistenz-Karte, während Körper & Schlaf die Schlaf-Korrelation neben dem Ruhepuls im Split-View zeigt.
+### 🖥️ Adaptive Layouts für iPhone Duo, iPad & Mac
+Sorgfältig abgestimmte mehrspaltige Dashboards für iPhone Duo, iPad und Apple Silicon Mac in Heute, Körper, Log, Brüh-Tagebuch, Verlauf und Einstellungen. Auf breiten Displays ergänzt Heute die Koffein-Kurve um Schlaf-Einfluss und eine 7-Tage-Konsistenz-Karte, während Körper & Schlaf die Schlaf-Korrelation neben dem Ruhepuls im Split-View zeigt.
 
 ### 🔒 Apple-Integration & Datenschutz
-HealthKit-Sync schreibt Koffein in Apple Health und liest Schlaf- und Ruheherzfrequenz-Daten. Optionaler iCloud-Sync zwischen iPhone, iPad und Mac über deine eigene iCloud. CSV-Export für volle Datenhoheit. Alle Berechnungen und KI laufen lokal. Kein Konto, keine Werbung, kein Tracking, keine Analyse-Tools von Drittanbietern; Käufe wickeln Apple und RevenueCat ab.
+Apple Health-Sync schreibt Koffein in Apple Health und liest Schlaf- und Ruheherzfrequenz-Daten. Optionaler iCloud-Sync hält iPhone, iPad und Mac über deine persönliche iCloud synchron, und CSV-Export sichert deine Datenhoheit. Alle Berechnungen und KI laufen lokal. Kein Konto, keine Werbung, kein Tracking und keine Drittanbieter-SDKs - alle Käufe laufen direkt über Apple, und der Organisationszugang schaltet Pro mit einem einfachen Code frei.
 
 ## Pro-Funktionen
 
@@ -49,7 +49,7 @@ HealthKit-Sync schreibt Koffein in Apple Health und liest Schlaf- und Ruheherzfr
 | Ruheherzfrequenz-Korrelation | Pro |
 | KI-Insights (Apple Intelligence) | Pro |
 | Widget-Anpassung | Pro |
-| HealthKit-Zwei-Wege-Sync & CSV-Import/Export | Pro |
+| Apple Health-Zwei-Wege-Sync, Stimmungs-Check-ins & CSV-Import/Export | Pro |
 | Koffein- & Cortisol-Tracking, Schlafvorhersage, Schlaf-Korrelation, Widgets, Watch-Komplikationen, Siri | Kostenlos |
 
 *KI-Insights benötigen iPhone 15 Pro oder 16er-Serie, iPad Air/Pro mit M1+, iPad mini mit A17 Pro oder Mac mit Apple Silicon, mit iOS 18.1+ / iPadOS 18.1+ / macOS 15.1+.*
@@ -79,7 +79,7 @@ Sieh wie dein Koffeinkonsum mit Schlafdauer und Ruheherzfrequenz aus Apple Healt
 <td width="50%">
 
 ### Schnelles Loggen mit smarten Prognosen
-Trage Kaffee, Tee oder Energy-Drinks sofort ein. Sieh in Echtzeit, wie jedes Getränk deinen Schlaf beeinflussen wird. Tippe im Verlauf auf einen Eintrag, um ihn zu bearbeiten, oder widerrufe einen Eintrag direkt danach.
+Trage Kaffee, Tee oder Energy-Drinks mit einem Tipp ein oder wiege Bohnen und losen Tee in Gramm für eine schnelle Schätzung. Sieh in Echtzeit, wie sich jedes Getränk auf deinen Schlaf auswirkt, bearbeite Einträge im Verlauf oder mache sie sofort rückgängig.
 
 <img src="screenshots/coffee-tea-caffeine-logging-interface-smart-predictions.png" alt="Schnelles Koffein-Logging mit Getränke-Icons, Mengen und smarten Schlafprognosen" width="400"/>
 
@@ -87,7 +87,7 @@ Trage Kaffee, Tee oder Energy-Drinks sofort ein. Sieh in Echtzeit, wie jedes Get
 <td width="50%">
 
 ### Persönliche Stoffwechsel-Kalibrierung
-Stelle Empfindlichkeit, Halbwertszeit, Schlafschwellen und Cortisol-Parameter so ein, dass das Tracking zu deinem Körper passt.
+Passe Empfindlichkeit, Halbwertszeit, optionalen Nikotin-Faktor, Tageslimit-Empfehlung, Schlafschwellen und Cortisol-Parameter an deinen Körper an.
 
 <img src="screenshots/cortisol-rhythm-settings-personal-metabolism-assistant.png" alt="Persönlicher Stoffwechsel-Assistent und Cortisol-Rhythmus-Einstellungen" width="400"/>
 
@@ -104,10 +104,10 @@ Mehrspaltige Heute-Ansicht mit Live-Koffein-Kurve, Schnell-Log und den heutigen 
 </td>
 <td width="50%">
 
-### iPad 13" & Mac Bento-Dashboard
+### iPad 13" & Mac Dashboard
 Erweiterte Heute-Ansicht mit Schlaf-Einfluss und 7-Tage-Konsistenz direkt unter der Koffein-Kurve.
 
-<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 6.5 auf iPad 13 Zoll mit erweitertem Bento-Dashboard" width="400"/>
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee auf iPad 13 Zoll mit erweitertem Heute-Dashboard" width="400"/>
 
 </td>
 </tr>
@@ -115,7 +115,7 @@ Erweiterte Heute-Ansicht mit Schlaf-Einfluss und 7-Tage-Konsistenz direkt unter 
 
 ## Datenschutz zuerst
 
-Deine Daten bleiben auf deinem Gerät oder synchronisieren sicher über deine persönliche iCloud. Alle Konsumdaten werden lokal mit SwiftData gespeichert, HealthKit-Zugriff erfordert deine ausdrückliche Erlaubnis, und **alle Berechnungen, Analysen und KI-Insights laufen vollständig on-device**. Dein Koffein-Log und deine Gesundheitsdaten werden nie an uns oder an Dritte gesendet.
+Deine Daten bleiben auf deinem Gerät oder synchronisieren sicher über deine persönliche iCloud. Alle Konsumdaten werden lokal auf deinem Gerät gespeichert, der Zugriff auf Apple Health erfordert deine ausdrückliche Erlaubnis, und **alle Berechnungen, Analysen und KI-Insights laufen vollständig on-device** ganz ohne Drittanbieter-SDKs. Dein Koffein-Log und deine Gesundheitsdaten werden nie an uns oder an Dritte gesendet.
 
 Vollständige [Datenschutzerklärung lesen](https://github.com/aloth/mindful-coffee/blob/main/privacy_policy.md).
 

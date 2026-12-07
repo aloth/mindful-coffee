@@ -10,7 +10,7 @@ Willkommen! Diese FAQ hilft dir, die faszinierende Wissenschaft hinter Koffein z
 
 ### Was ist das Brüh-Tagebuch?
 
-Das **Brüh-Tagebuch** ist ein Pro-Feature, mit dem du jeden Brew zuhause oder unterwegs loggst: Espresso, V60, AeroPress, Chemex, French Press, Mokkakanne, Cold Brew, plus Tee, Matcha und Gong Fu. Pro Brew erfasst du **Mahlgrad, Dosis, Wasserverhältnis, Zeit, Temperatur, Druck, Pre-Infusion, Bloom-Wasser, TDS und eine 1-5-Bewertung**. Mit der Zeit baust du dir eine durchsuchbare Historie auf — die besten Tassen wiederholen, die schlechten überspringen. Ein neuer Brew startet mit den Werten deines letzten Brews derselben Methode, Dosis, Ratio und Wassermenge (bzw. Ausbeute) berechnen sich gegenseitig, und die Stoppuhr läuft beim Scrollen weiter und speichert die Bloom- oder Pre-Infusion-Zeit mit einem Tipp.
+Das **Brüh-Tagebuch** ist ein Pro-Feature, mit dem du jeden Brew zuhause oder unterwegs loggst: Espresso, V60, AeroPress, Chemex, French Press, Mokkakanne, Cold Brew, plus Tee, Matcha und Gong Fu. Pro Brew erfasst du **Mahlgrad, Dosis, Wasserverhältnis, Zeit, Temperatur, Druck, Pre-Infusion, Bloom-Wasser, TDS und eine 1-5-Bewertung**. Mit der Zeit baust du dir eine durchsuchbare Historie auf - die besten Tassen wiederholen, die schlechten überspringen. Ein neuer Brew startet mit den Werten deines letzten Brews derselben Methode, Dosis, Ratio und Wassermenge (bzw. Ausbeute) berechnen sich gegenseitig, und die Stoppuhr läuft beim Scrollen weiter und speichert die Bloom- oder Pre-Infusion-Zeit mit einem Tipp.
 
 ### Welche Brühmethoden werden unterstützt?
 
@@ -28,15 +28,15 @@ Mindful Coffee unterstützt nativ:
 - **Matcha**
 - **Gong Fu Cha**
 
-Jede Methode zeigt nur die Parameter, die wirklich Sinn ergeben — keine überflüssigen Felder.
+Jede Methode zeigt nur die Parameter, die wirklich Sinn ergeben - keine überflüssigen Felder.
 
 ### Was ist die Brüh-Anleitung?
 
-Die **Brüh-Anleitung** ist eine eingebaute Bibliothek mit Startrezepten für jede Methode. Tippe ein Rezept an, um den Brew-Log vorauszufüllen, und passe es dann an. Über die Zeit erscheinen deine eigenen Rezepte unter **Meine Rezepte** direkt neben der Anleitung — Lieblinge sind immer einen Tap entfernt.
+Die **Brüh-Anleitung** ist eine eingebaute Bibliothek mit Startrezepten für jede Methode. Tippe ein Rezept an, um den Brew-Log vorauszufüllen, und passe es dann an. Über die Zeit erscheinen deine eigenen Rezepte unter **Meine Rezepte** direkt neben der Anleitung - Lieblinge sind immer einen Tap entfernt.
 
 ### Was sind Smarte Vorschläge?
 
-Nach ein paar Brews derselben Methode analysiert Mindful Coffee deine bisherigen Versuche und schlägt Anpassungen für **Mahlgrad, Brühzeit und Wassertemperatur** vor — basierend darauf, welche Brews du am höchsten bewertet hast. Je mehr du loggst, desto schlauer werden die Vorschläge.
+Nach ein paar Brews derselben Methode analysiert Mindful Coffee deine bisherigen Versuche und schlägt Anpassungen für **Mahlgrad, Brühzeit und Wassertemperatur** vor - basierend darauf, welche Brews du am höchsten bewertet hast. Je mehr du loggst, desto schlauer werden die Vorschläge.
 
 ### Wie genau ist die Koffein-Schätzung für Tee und Matcha?
 
@@ -47,11 +47,11 @@ Die App schätzt Koffein pro Tasse anhand von:
 - **Ziehzeit** (länger = mehr extrahiert)
 - **Methode** (Gong Fu nutzt mehr Blatt mit kürzeren Aufgüssen; Matcha trinkt das ganze Blatt mit)
 
-Matcha ist besonders, weil du das ganze Blatt konsumierst — 1g Matcha kann es mit einem kleinen Espresso aufnehmen. Die App rechnet das automatisch ein.
+Matcha ist besonders, weil du das ganze Blatt konsumierst - 1g Matcha kann es mit einem kleinen Espresso aufnehmen. Die App rechnet das automatisch ein.
 
 ### Synct das Brüh-Tagebuch über meine Geräte?
 
-Ja — Brew-Einträge und gespeicherte Rezepte syncen via **iCloud** zusammen mit deinem Koffein-Log. Auf dem iPhone starten, auf dem iPad fertig eintragen, auf dem Mac analysieren.
+Ja - Brew-Einträge und gespeicherte Rezepte syncen via **iCloud** zusammen mit deinem Koffein-Log. Auf dem iPhone starten, auf dem iPad fertig eintragen, auf dem Mac analysieren.
 
 ### Ist das Brüh-Tagebuch kostenlos?
 
@@ -63,25 +63,25 @@ Brüh-Tagebuch, Brüh-Anleitung, Smarte Vorschläge und Brüh-Analyse sind **Pro
 
 ### Wie richte ich die Apple Watch Komplikationen ein?
 
-Mindful Coffee bringt zwei **WidgetKit-Komplikationen** für watchOS:
+Mindful Coffee bietet zwei **Apple Watch-Komplikationen** für watchOS:
 
-- **Koffein jetzt** — dein aktueller Koffeinspiegel auf einen Blick.
-- **Schlafprognose** — wann du basierend auf deinem aktuellen Konsum schlafbereit bist.
+- **Koffein jetzt** - dein aktueller Koffeinspiegel auf einen Blick.
+- **Schlafprognose** - wann du basierend auf deinem aktuellen Konsum schlafbereit bist.
 
 So fügst du sie hinzu:
 
-1. Stelle sicher, dass die **Mindful Coffee Watch-App installiert ist** — öffne die **Watch-App auf deinem iPhone** → scrolle zu **Mindful Coffee** → tippe auf **Installieren**. Bei verbundenen Geräten sollte die Watch-App automatisch installiert werden.
+1. Stelle sicher, dass die **Mindful Coffee Watch-App installiert ist** - öffne die **Watch-App auf deinem iPhone** → scrolle zu **Mindful Coffee** → tippe auf **Installieren**. Bei verbundenen Geräten sollte die Watch-App automatisch installiert werden.
 2. Auf deiner Apple Watch **lange auf das Zifferblatt drücken**, das du anpassen möchtest → **Bearbeiten** antippen → zu **Komplikationen** wischen.
 3. Tippe auf einen leeren Komplikationsplatz, scrolle zu **Mindful Coffee** und wähle entweder **Koffein jetzt** oder **Schlafprognose**.
 4. Digital Crown drücken zum Speichern.
 
-Unterstützte Familien: `.accessoryCircular`, `.accessoryRectangular`, `.accessoryInline`, `.accessoryCorner` — sie funktionieren auf Modular, Infograph und im Smart Stack.
+Unterstützte Familien: `.accessoryCircular`, `.accessoryRectangular`, `.accessoryInline`, `.accessoryCorner` - sie funktionieren auf Modular, Infograph und im Smart Stack.
 
 ### Wie trage ich ein Getränk schnell von der Apple Watch ein?
 
 Einfach **auf die Komplikation tippen**. Eine einseitige Eintragsansicht öffnet sich mit deinem **Standardgetränk** vorausgefüllt. Drehe die **Digital Crown**, um die mg-Menge feinzujustieren, und tippe dann auf **Eintragen**. Fertig.
 
-Wenn du lieber ein anderes Getränk wählst, funktioniert die normale Mindful Coffee Watch-App weiterhin — das Tippen auf die Komplikation ist der Express-Weg für deinen Standard.
+Wenn du lieber ein anderes Getränk wählst, funktioniert die normale Mindful Coffee Watch-App weiterhin - das Tippen auf die Komplikation ist der Express-Weg für deinen Standard.
 
 ### Erscheinen meine eigenen Getränke auf der Apple Watch?
 
@@ -107,7 +107,7 @@ Mindful Coffee meldet einen **App Shortcut** beim ersten Start an Siri (iOS 18+)
 - *„Hey Siri, log coffee with Mindful Coffee“*
 - *„Hey Siri, add coffee to Mindful Coffee“*
 
-Siri trägt sofort dein **Standardgetränk** ein, ohne die App zu öffnen — perfekt beim Autofahren, beim Sport oder mitten im Schluck.
+Siri trägt sofort dein **Standardgetränk** ein, ohne die App zu öffnen - perfekt beim Autofahren, beim Sport oder mitten im Schluck.
 
 Du kannst den Shortcut auch der **Action-Taste** (iPhone 15 Pro und neuer) oder einem Home-Bildschirm-Widget über die Kurzbefehle-App zuweisen.
 
@@ -122,7 +122,7 @@ Ein Tipp auf die Steuerung trägt dein **Standardgetränk** ein (ohne Auswahl ei
 Zwei Möglichkeiten:
 
 1. **Tippe auf das Cortisol-Diagramm** auf dem Heute-Bildschirm. Ein Sheet öffnet sich mit allen **Besten**, **OK**- und **Vermeiden**-Fenstern für heute mit genauen Startzeiten. Tippe auf die Pfeile, um jeden Bereich auszuklappen. Der Schalter unten zeigt oder verbirgt die Legende im Diagramm.
-2. Schaue auf die **☆-Markierungen unter den Koffeinbalken** im Diagramm — das sind die Startzeiten der heutigen besten Koffein-Fenster.
+2. Schaue auf die **☆-Markierungen unter den Koffeinbalken** im Diagramm - das sind die Startzeiten der heutigen besten Koffein-Fenster.
 
 ### Was sind Cortisol-Fenster-Hinweise und wie aktiviere ich sie?
 
@@ -135,28 +135,28 @@ So aktivierst du sie:
 
 Eingebaute Schutzmechanismen:
 
-- **Ruhezeiten respektiert** — nichts während deiner konfigurierten Schlafens-/Aufstehzeit.
-- **Max. 2 pro Tag** — du wirst auch an langen Tagen nicht zugespammt.
-- **Smarte Unterdrückung** — wenn du in der letzten Stunde ein Getränk eingetragen hast, wird der nächste Hinweis automatisch übersprungen.
+- **Ruhezeiten respektiert** - nichts während deiner konfigurierten Schlafens-/Aufstehzeit.
+- **Max. 2 pro Tag** - du wirst auch an langen Tagen nicht zugespammt.
+- **Smarte Unterdrückung** - wenn du in der letzten Stunde ein Getränk eingetragen hast, wird der nächste Hinweis automatisch übersprungen.
 
 ### Was ist die Smart-Stack-Relevanz?
 
 Auf dem iPhone (Sperrbildschirm, StandBy, Smart Stack auf dem Home-Bildschirm) und auf der Apple Watch gibt das Mindful Coffee Widget iOS jetzt Hinweise, wann es **automatisch eingeblendet** werden soll:
 
-- **Morgens im besten Fenster** — hohe Relevanz kurz vor deinem ersten besten Koffein-Fenster des Tages.
-- **Kurz vor dem Schlafen + noch hoher Koffeinspiegel** — maximale Relevanz, damit du die Warnung siehst.
-- **~90 Minuten vor Schlafbereitschaft** — mittlere Relevanz als Vorab-Hinweis.
+- **Morgens im besten Fenster** - hohe Relevanz kurz vor deinem ersten besten Koffein-Fenster des Tages.
+- **Kurz vor dem Schlafen + noch hoher Koffeinspiegel** - maximale Relevanz, damit du die Warnung siehst.
+- **~90 Minuten vor Schlafbereitschaft** - mittlere Relevanz als Vorab-Hinweis.
 
-Du musst nichts konfigurieren — iOS übernimmt die Einblendung automatisch, sobald das Widget in deinem Smart Stack ist.
+Du musst nichts konfigurieren - iOS übernimmt die Einblendung automatisch, sobald das Widget in deinem Smart Stack ist.
 
 ### Wie funktioniert die Mindful Body Integration?
 
 [Mindful Body](https://github.com/aloth/mindful-body) ist die Companion-App für Körperzusammensetzung, Ziele und Fortschrittsfotos. Mindful Coffee ergänzt eine **Companion-App**-Karte in den Einstellungen:
 
-- Wenn Mindful Body installiert ist, zeigt die Karte **ÖFFNEN** — tippe, um sie zu starten.
-- Wenn nicht, zeigt die Karte **LADEN** — tippe, um den App Store zu öffnen.
+- Wenn Mindful Body installiert ist, zeigt die Karte **ÖFFNEN** - tippe, um sie zu starten.
+- Wenn nicht, zeigt die Karte **LADEN** - tippe, um den App Store zu öffnen.
 
-Koffein-Daten fließen automatisch über **Apple Health**: Mindful Coffee schreibt deinen Koffeinkonsum in Health, und Mindful Body liest ihn von dort. Kein manueller Export nötig. Zur Überprüfung: trage ein Getränk in Mindful Coffee ein, dann öffne die **Health-App → Suchen → Ernährung → Koffein** — dein Eintrag sollte mit „Mindful Coffee“ als Quelle erscheinen.
+Koffein-Daten fließen automatisch über **Apple Health**: Mindful Coffee schreibt deinen Koffeinkonsum in Health, und Mindful Body liest ihn von dort. Kein manueller Export nötig. Zur Überprüfung: trage ein Getränk in Mindful Coffee ein, dann öffne die **Health-App → Suchen → Ernährung → Koffein** - dein Eintrag sollte mit „Mindful Coffee“ als Quelle erscheinen.
 
 ---
 
@@ -293,6 +293,10 @@ Der Einstieg dauert nur ein paar Sekunden:
 **Das war’s.** Die App berechnet sofort deinen aktuellen Koffeinspiegel, aktualisiert die Abbaukurve und schätzt, wann du voraussichtlich schlaffertig bist.
 
 **Tipp:** Die App lernt mit. Häufig genutzte Getränke rutschen automatisch nach oben – sortiert nach „Zuletzt verwendet“ oder „Am häufigsten verwendet“.
+
+### Kann ich Koffein anhand von Gramm Kaffeebohnen oder losem Tee berechnen?
+
+Ja. Öffne beim Eintragen eines Getränks oder beim Anlegen eines eigenen Getränks den Gramm-Koffeinrechner, wähle **Kaffeebohnen** oder **Loser Tee**, stelle Bohnen- oder Teesorte und Brühmethode ein und gib das Gewicht in Gramm ein. Mindful Coffee schätzt den Koffeingehalt und übernimmt ihn mit einem Tipp.
 
 ### Welche Uhrzeit soll ich als Schlafenszeit einstellen?
 
@@ -544,6 +548,10 @@ Auf Basis deiner Antworten schlägt er vor:
 **Kurz zur Biologie dahinter:**  
 Ein zentrales Element ist das Enzym **CYP1A2** in deiner Leber. Genetische Varianten dieses Enzyms entscheiden, ob du eher „Schnellverbrenner“ (3–4 Stunden Halbwertszeit) oder „Langsamverbrenner“ (6–7+ Stunden) bist. Der Assistant hilft dir, dein Profil zu erkennen – ohne Bluttest.
 
+### Berücksichtigt die Stoffwechsel-Kalibrierung Nikotin und empfiehlt ein Tageslimit? (Pro)
+
+Ja. Der Personal Metabolism Assistant enthält einen optionalen Rauch-/Nikotin-Faktor - da Tabakrauch den Koffeinabbau beschleunigt - und berechnet eine persönliche Tageslimit-Empfehlung (im Rahmen allgemeiner Wellness-Richtwerte bis 400 mg/Tag), die du mit einem Tipp übernimmst.
+
 ### Was ist Cortisol-Rhythmus-Modellierung? (Pro)
 
 2007 zeigte der Forscher Steven Miller, dass „Kaffee direkt nach dem Aufstehen“ für viele Menschen suboptimal ist. Der Grund: **Cortisol**, dein körpereigenes Wach-Hormon.
@@ -752,9 +760,9 @@ Der aktive Puls springt aus hundert Gründen (Sport, Treppe, Stress). Die Ruhehe
 
 **Pro-Funktion:** Die Resting-HR-Korrelation ist eine Pro-Funktion. Die Sleep-Correlation ist für alle dabei.
 
-### Wie funktioniert die HealthKit-Integration? (Pro)
+### Wie funktioniert die Apple Health-Integration? (Pro)
 
-Apple HealthKit ist das zentrale Nervensystem für Gesundheitsdaten auf dem iPhone. Mindful Coffee dockt direkt daran an.
+Apple Health bündelt deine Gesundheitsdaten zentral auf dem iPhone. Mindful Coffee verbindet sich in beide Richtungen damit.
 
 **Alle Erfassungswege laufen im selben Bild zusammen.** Getränke aus der App, aus dem Brew Log, von der Apple Watch, importiert aus Apple Health oder per CSV eingelesen landen alle in einem Datensatz. Diagramme, Widgets, Komplikationen und Korrelationen lesen aus dieser einen Quelle - wo du etwas erfasst hast, spielt also keine Rolle.
 
@@ -781,7 +789,11 @@ Jeder Eintrag in Mindful Coffee erzeugt einen passenden Datensatz in Apple Healt
 - Du kannst Health-Daten als Gesamtpaket exportieren.
 
 **Datenschutzarchitektur:**  
-HealthKit-Daten liegen verschlüsselt auf deinem Gerät in einem eigenen, von iOS geschützten Bereich. Mindful Coffee sieht nur, wozu du explizit Zugriff erlaubst – und selbst dann bleiben die Daten lokal.
+Apple Health-Daten liegen verschlüsselt auf deinem Gerät in einem eigenen, von iOS geschützten Bereich. Mindful Coffee sieht nur, wozu du explizit Zugriff erlaubst – und selbst dann bleiben die Daten lokal.
+
+### Kann ich für Getränke aus Apple Health einen Stimmungs-Check-in ergänzen?
+
+Ja. Öffne ein aus Apple Health importiertes Getränk - direkt in **Heute** oder im **Verlauf** - und füge einen kurzen Stimmungs-Check-in hinzu, um festzuhalten, wie es gewirkt hat.
 
 ### Wie funktionieren CSV-Import und -Export? (Pro)
 
@@ -1116,6 +1128,10 @@ Natürlich kannst du deine persönliche Getränkeliste in der App anpassen. Die 
 
 Öffne den Tab **Ich** und tippe im ersten Abschnitt unter **Organisations-Abo verknüpfen** auf **Käufe wiederherstellen**. Die App fragt beim App Store nach früheren Käufen deines Apple Accounts und zeigt danach **Käufe wiederhergestellt**, **Nichts wiederherzustellen** oder **Wiederherstellen fehlgeschlagen** an. Achte darauf, dass du mit dem Apple Account angemeldet bist, mit dem du gekauft hast.
 
+### Wie funktioniert der Organisationszugang?
+
+Wenn dein Unternehmen, deine Universität oder dein Team einen Organisationszugang anbietet, öffne den Tab **Ich** und wähle **Organisationszugang**. Gib deinen Organisationscode (und optional den Namen der Organisation) ein, um Pro-Funktionen auf deinem Gerät freizuschalten - ganz ohne persönliches Konto und ohne Drittanbieter-SDKs.
+
 ### Wie schützt die App meine Privatsphäre?
 
 Wir leben in einer Zeit, in der viele Apps aus Daten Geld machen. Mindful Coffee geht bewusst den anderen Weg.
@@ -1128,7 +1144,7 @@ Mindful Coffee ist so gebaut, dass wir deine Daten technisch gar nicht erst samm
 |---------|-------------|---------|
 | Konsumhistorie | auf deinem Gerät oder, wenn du die Synchronisierung einschaltest (standardmäßig aus), in deiner eigenen iCloud | nur du |
 | Einstellungen | nur lokal auf deinem Gerät | nur du |
-| HealthKit-Daten | verschlüsselter HealthKit-Speicher | nur Apps, denen du explizit Zugriff gibst |
+| Apple Health-Daten | verschlüsselter Apple Health-Speicher | nur Apps, denen du explizit Zugriff gibst |
 | Analytics/Tracking | existiert nicht | niemand |
 | Benutzerkonten | existieren nicht | entfällt |
 
@@ -1139,9 +1155,9 @@ Mindful Coffee ist so gebaut, dass wir deine Daten technisch gar nicht erst samm
 - Ein etwaiger Server-Hack könnte deine Koffeindaten nicht kompromittieren – sie liegen gar nicht auf einem Server.
 - Du kannst deine kompletten Daten löschen, indem du die App entfernst.
 
-**HealthKit im Detail:**
+**Apple Health im Detail:**
 
-Wenn du Mindful Coffee Zugriff auf HealthKit gibst, erlaubst du damit den Zugriff auf einen *von iOS geschützten, verschlüsselten Bereich* auf deinem Gerät. Diese Daten sind getrennt von anderen App-Daten und zusätzlich abgesichert.
+Wenn du Mindful Coffee Zugriff auf Apple Health gibst, erlaubst du damit den Zugriff auf einen *von iOS geschützten, verschlüsselten Bereich* auf deinem Gerät. Diese Daten sind getrennt von anderen App-Daten und zusätzlich abgesichert.
 
 **Export = Dateneigentum:**
 
@@ -1149,7 +1165,7 @@ Wenn du Mindful Coffee Zugriff auf HealthKit gibst, erlaubst du damit den Zugrif
 
 **Keine Werbung, kein Tracking:**
 
-Wir finanzieren Pro-Funktionen über einen klassischen Kauf – nicht über Werbung. Es gibt keine versteckten Tracker. Käufe wickeln Apple und RevenueCat ab; RevenueCat erhält weder dein Koffein-Log noch Gesundheitsdaten.
+Wir finanzieren Pro-Funktionen über einen klassischen Kauf – nicht über Werbung. Es gibt keine versteckten Tracker. Alle Käufe werden direkt über Apple im App Store abgewickelt - komplett ohne Drittanbieter-SDKs.
 
 **Kurz gesagt:**
 

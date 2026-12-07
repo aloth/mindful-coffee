@@ -12,22 +12,22 @@
 
 **[mindfulcoffee.alexloth.com](https://mindfulcoffee.alexloth.com/)** · **[Privacy Policy](https://mindfulcoffee.alexloth.com/privacy.html)**
 
-**Beter brouwen. Slimmer slapen.**
+**Geniet van elke kop. Slaap vanavond diep en rustig.**
 
-Mindful Coffee is de enige iOS-app die een volledig **Brouwjournaal** combineert met een cafeïnemodel op basis van je persoonlijke metabolisme en slaapvoorspelling op je eigen apparaat. Log elke espresso, V60, AeroPress, Chemex, cold brew, matcha of thee, zie precies wanneer de cafeïne uit je lichaam verdwenen is en begrijp het natuurlijke cortisolritme van je lichaam. Gebouwd met de **Liquid Glass**-ontwerptaal van Apple. Onderdeel van de **Mindful Apps**-familie, naast [Mindful Body](https://github.com/aloth/mindful-body).
+Mindful Coffee brengt een volledig **Brouwjournaal**, persoonlijke cafeïnemodellering en slaapvoorspelling op je apparaat samen in één rustige app. Log espresso, V60, AeroPress, Chemex, cold brew, matcha of thee, zie wanneer cafeïne voor bedtijd is gezakt en begrijp het natuurlijke cortisolritme van je lichaam. Zorgvuldig ontworpen voor iPhone, iPad, Apple Watch en Mac, naast [Mindful Body](https://github.com/aloth/mindful-body).
 
 [![Download in de App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/nl/app/mindful-coffee-tracks-caffeine/id6742878005?platform=iphone)
 
 ## Hoogtepunten
 
 ### ☕ Brouwjournaal
-Espresso, V60, AeroPress, Chemex, French press, moka, cold brew, plus thee, matcha en Gong Fu. Leg maalgrootte, dosis, verhouding, tijd, temperatuur en beoordeling vast in één elegante flow. Ingebouwde recepten, slimme suggesties om je instellingen sneller goed te krijgen en brouwanalyse om je beste kop te vinden. Een nieuwe brouwsessie begint met de waarden van je laatste brouwsessie met dezelfde methode, dosis, verhouding en water (of yield) rekenen elkaar uit, en de stopwatch blijft lopen terwijl je scrolt en slaat de bloei- of pre-infusietijd met één tik op.
+Espresso, V60, AeroPress, Chemex, French press, moka, cold brew, plus thee, matcha en Gong Fu. Leg maalgrootte, dosis, verhouding, tijd, temperatuur en beoordeling vast in één rustige flow, of weeg koffiebonen en losse thee direct tijdens het loggen in grammen voor een cafeïneschatting. Ingebouwde recepten, slimme suggesties op basis van je eerdere brouwsels, automatische dosis-/verhoudingsberekening en een live stopwatch die de bloeitijd met één tik opslaat.
 
 ### 🧬 Cortisol- en cafeïnemodel
-Een persoonlijk halfwaardetijdmodel voorspelt wanneer de cafeïne uit je lichaam verdwenen is en wanneer je lichaam klaar is om te slapen. De cortisolritme-weergave toont je natuurlijke energiecurve, zodat je je koffie kunt plannen in de vensters waarin hij echt helpt. Je gebruikelijke opstaantijd wordt automatisch afgeleid uit de slaapgegevens in Apple Gezondheid (een mediaan over maximaal 14 nachten, niet één enkele ochtend), zodat het timingadvies past bij je echte ritme, zonder dat je iets hoeft in te stellen.
+Een persoonlijk halfwaardetijdmodel voorspelt wanneer cafeïne uit je lichaam verdwijnt en wanneer je klaar bent voor een goede nachtrust. De stofwisselingskalibratie bevat een optionele nicotinefactor en een persoonlijk advies voor je dagelijkse limiet dat je met één tik toepast. Je gebruikelijke opstaantijd wordt automatisch afgeleid uit slaapgegevens in Apple Gezondheid (mediaan over maximaal 14 nachten) voor advies op maat zonder instelwerk.
 
 ### ❤️ Body Insights uit Apple Gezondheid
-Leg je cafeïne-inname naast hoe je lichaam er echt op reageert. Slaapcorrelatie laat zien welk effect verschillende dagelijkse innameniveaus hebben op je slaapduur. De correlatie met je rusthartslag (Pro) laat zien of meer koffie je cardiovasculaire basislijn omhoog duwt.
+Verbind je cafeïnegewoonten met hoe je lichaam zich echt voelt en herstelt. Slaapcorrelatie toont het verband met je slaapduur, rusthartslagcorrelatie (Pro) volgt je basislijn en met stemmingscheck-ins houd je bij hoe drankjes je laten voelen - ook voor invoer uit Apple Gezondheid.
 
 ### ⌚ Apple Watch, Siri en bedieningspaneel
 Complicaties voor Cafeïne nu en Bedtijdprognose op elke moderne wijzerplaat. Tik op een complicatie om je standaarddrankje op één scherm te loggen. "Hé Siri, log a coffee" werkt zonder de app te openen. Meldingen voor het cortisolvenster geven je op het juiste moment een seintje. Vanaf iOS 18 logt de regelaar Koffie loggen in het bedieningspaneel je standaarddrankje met één tik.
@@ -35,11 +35,11 @@ Complicaties voor Cafeïne nu en Bedtijdprognose op elke moderne wijzerplaat. Ti
 ### 🤖 AI-inzichten, volledig op je apparaat
 Apple Intelligence levert persoonlijk commentaar op je cafeïnegebruik dat zich aanpast aan je energieniveau, het tijdstip van de dag en je slaappatroon. De onderzoeksbasis voor de AI is het [JudgeGPT-project](https://github.com/aloth/JudgeGPT). Niets verlaat je apparaat.
 
-### 🖥️ Adaptieve Bento-indelingen voor iPhone Duo, iPad en Mac
-Meerkoloms Bento-dashboards voor iPhone Duo, iPad en Apple Silicon Mac in Vandaag, Lichaam, Log, Zetschrift, Geschiedenis en Instellingen. Op brede schermen voegt Vandaag een Slaapimpact-overzicht en een 7-daagse consistentiegrafiek toe onder de curve, terwijl Lichaam & Slaap de slaapcorrelatie naast de rusthartslag in gesplitste weergave toont.
+### 🖥️ Adaptieve indelingen voor iPhone Duo, iPad en Mac
+Zorgvuldig afgestemde meerkoloms dashboards voor iPhone Duo, iPad en Apple Silicon Mac in Vandaag, Lichaam, Log, Zetschrift, Geschiedenis en Instellingen. Op brede schermen voegt Vandaag een Slaapimpact-overzicht en een 7-daagse consistentiegrafiek toe onder de curve, terwijl Lichaam & Slaap de slaapcorrelatie naast de rusthartslag in gesplitste weergave toont.
 
 ### 🔒 Apple-integratie en privacy
-De HealthKit-synchronisatie schrijft cafeïne naar Apple Gezondheid en leest je slaap en rusthartslag uit. Optionele iCloud-synchronisatie tussen iPhone, iPad en Mac via je eigen iCloud. CSV-export, zodat je gegevens volledig van jou blijven. Alle berekeningen en AI draaien lokaal. Geen account, geen advertenties, geen tracking en geen analysetools van derden; aankopen worden verwerkt door Apple en RevenueCat.
+Synchronisatie met Apple Gezondheid schrijft cafeïne naar Apple Gezondheid en leest slaap en rusthartslag uit. Optionele iCloud-synchronisatie houdt iPhone, iPad en Mac up-to-date via je eigen iCloud, en met CSV-export blijven je gegevens van jou. Alle berekeningen en AI draaien lokaal. Geen account, geen advertenties, geen tracking en geen SDK's van derden - alle aankopen verlopen rechtstreeks via Apple, en Organisatietoegang ontgrendelt Pro met een eenvoudige code.
 
 ## Pro-functies
 
@@ -49,7 +49,7 @@ De HealthKit-synchronisatie schrijft cafeïne naar Apple Gezondheid en leest je 
 | Correlatieanalyse rusthartslag | Pro |
 | AI-inzichten (Apple Intelligence) | Pro |
 | Widget-aanpassing | Pro |
-| HealthKit-synchronisatie in twee richtingen en CSV-import/-export | Pro |
+| Synchronisatie in twee richtingen met Apple Gezondheid, stemmingscheck-ins en CSV-import/-export | Pro |
 | Cafeïne- en cortisoltracking, slaapvoorspelling, slaapcorrelatie, widgets, complicaties voor de Watch, Siri | Gratis |
 
 *AI-inzichten vereisen een iPhone 15 Pro of 16-serie, iPad Air/Pro met M1+, iPad mini met A17 Pro of Mac met Apple Silicon, met iOS 18.1+ / iPadOS 18.1+ / macOS 15.1+.*
@@ -79,7 +79,7 @@ Zie hoe je cafeïne-inname samenhangt met je slaapduur en rusthartslag uit Apple
 <td width="50%">
 
 ### Snel loggen met slimme voorspellingen
-Log koffie, thee of energiedrankjes in een handomdraai. Zie in realtime hoe elk drankje je slaap zal beïnvloeden. Tik op een item in Geschiedenis om het te bewerken, of maak een log direct daarna ongedaan.
+Log koffie, thee of energiedrankjes met één tik, of weeg bonen en losse thee in grammen voor een snelle schatting. Zie in realtime hoe elk drankje je slaap beïnvloedt, bewerk items in Geschiedenis of maak een log direct ongedaan.
 
 <img src="screenshots/coffee-tea-caffeine-logging-interface-smart-predictions.png" alt="Interface voor snel cafeïne loggen met drankiconen, cafeïnehoeveelheden en slimme voorspellingen van het effect op je slaap" width="400"/>
 
@@ -87,7 +87,7 @@ Log koffie, thee of energiedrankjes in een handomdraai. Zie in realtime hoe elk 
 <td width="50%">
 
 ### Persoonlijke kalibratie van je metabolisme
-Stem gevoeligheid, halfwaardetijd, slaapdrempels en cortisolparameters af, zodat de tracking bij je lichaam past.
+Stem gevoeligheid, halfwaardetijd, optionele nicotinefactor, advies voor je dagelijkse limiet, slaapdrempels en cortisolparameters af op je eigen lichaam.
 
 <img src="screenshots/cortisol-rhythm-settings-personal-metabolism-assistant.png" alt="Persoonlijke metabolisme-assistent en instellingen voor het cortisolritme voor nauwkeurige cafeïnetracking" width="400"/>
 
@@ -104,10 +104,10 @@ Meerkoloms Vandaag-weergave met de live cafeïnecurve naast snel loggen en de dr
 </td>
 <td width="50%">
 
-### iPad 13" & Mac Bento-dashboard
+### iPad 13" & Mac-dashboard
 Uitgebreide Vandaag-weergave met Slaapimpact- en 7-daagse consistentiekaarten onder je cafeïnecurve.
 
-<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 6.5 op iPad 13 inch met uitgebreid Bento-dashboard" width="400"/>
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee op iPad 13 inch met uitgebreid Vandaag-dashboard" width="400"/>
 
 </td>
 </tr>
@@ -115,7 +115,7 @@ Uitgebreide Vandaag-weergave met Slaapimpact- en 7-daagse consistentiekaarten on
 
 ## Privacy voorop
 
-Je gegevens blijven op je apparaat of worden veilig gesynchroniseerd via je persoonlijke iCloud. Alle consumptiegegevens worden lokaal opgeslagen met SwiftData, voor toegang tot HealthKit is je uitdrukkelijke toestemming nodig en **alle berekeningen, analyses en AI-inzichten worden volledig op je apparaat uitgevoerd**. Je cafeïnelog en gezondheidsgegevens worden nooit naar ons of naar derden gestuurd.
+Je gegevens blijven op je apparaat of worden veilig gesynchroniseerd via je persoonlijke iCloud. Alles wordt lokaal op je apparaat opgeslagen, voor toegang tot Apple Gezondheid is je uitdrukkelijke toestemming nodig en **alle berekeningen, analyses en AI-inzichten worden volledig op je apparaat uitgevoerd** zonder SDK's van derden. Je cafeïnelog en gezondheidsgegevens worden nooit naar ons of naar derden gestuurd.
 
 Lees het volledige [privacybeleid](https://github.com/aloth/mindful-coffee/blob/main/privacy_policy.md).
 

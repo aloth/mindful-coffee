@@ -65,7 +65,7 @@ O Diário de Preparo, o Guia de Preparo, as Sugestões Inteligentes e as Anális
 
 ### Como configuro as complicações do Apple Watch?
 
-O Mindful Coffee traz duas **complicações WidgetKit** para o watchOS:
+O Mindful Coffee traz duas **complicações para Apple Watch** no watchOS:
 
 - **Cafeína agora**: seu nível atual de cafeína em um relance.
 - **Previsão de sono**: quando você estará pronto para dormir com base na ingestão atual.
@@ -296,6 +296,10 @@ Começar leva só alguns segundos:
 **Pronto!** O app calcula na hora os seus níveis de cafeína, atualiza a sua curva de eliminação e prevê quando você estará pronto para dormir.
 
 **Dica:** o app aprende com os seus hábitos. As bebidas são ordenadas automaticamente por "Último uso" ou "Mais usado", então as suas favoritas sobem para o topo com o tempo.
+
+### Posso calcular a cafeína a partir de gramas de grãos de café ou chá em folhas?
+
+Sim. Ao registrar uma bebida ou criar uma bebida personalizada, abra a calculadora de cafeína por gramas, escolha **Grãos de café** ou **Chá em folhas**, selecione o tipo e o método de preparo e informe o peso em gramas. O Mindful Coffee estima a cafeína e aplica com um toque.
 
 ### Que horário devo definir como hora de dormir?
 
@@ -556,6 +560,10 @@ O seu metabolismo da cafeína não é fixo. Use o assistente de novo se:
 
 **A ciência:** o seu metabolismo é controlado principalmente pela enzima CYP1A2, no fígado. Variações genéticas nessa enzima criam "metabolizadores rápidos" (meia-vida de 3-4 horas) e "metabolizadores lentos" (6-7 horas ou mais). O assistente ajuda você a descobrir qual é o seu caso.
 
+### A calibração do metabolismo inclui o fator nicotina e recomendação de limite diário? (Pro)
+
+Sim. O Assistente Pessoal de Metabolismo inclui um fator opcional de tabagismo e nicotina - já que fumar acelera a eliminação da cafeína - e calcula uma recomendação personalizada de limite diário (dentro da orientação geral de até 400 mg/dia) que você aplica com um toque.
+
 ### O que é a Modelagem do Ritmo de Cortisol? (Pro)
 
 Em 2007, o pesquisador Steven Miller, da Uniformed Services University em Bethesda, descobriu algo contraintuitivo: tomar café logo ao acordar pode ser um desperdício de cafeína.
@@ -777,9 +785,9 @@ A frequência cardíaca em atividade sobe por cem motivos diferentes (treino, es
 
 **Recurso Pro:** a Análise de correlação com a FC em repouso é um recurso Pro. A Correlação com o Sono está incluída para todos.
 
-### Como funciona a integração com o HealthKit? (Pro)
+### Como funciona a integração com o Apple Saúde? (Pro)
 
-O HealthKit da Apple é o sistema nervoso central dos dados de saúde no iPhone. O Mindful Coffee se conecta a ele para um fluxo de dados bidirecional.
+O Apple Saúde centraliza os seus dados de saúde no iPhone. O Mindful Coffee se conecta a ele nos dois sentidos.
 
 **Todas as formas de registro alimentam o mesmo quadro.** Bebidas registradas no app, pelo Registro de Preparo, no Apple Watch, importadas do app Saúde ou trazidas por CSV vão todas para um único conjunto de dados. Os seus gráficos, widgets, complicações e correlações leem dessa fonte única, então não importa onde você registrou algo.
 
@@ -805,7 +813,7 @@ Cada bebida que você registra cria uma entrada com data e hora no app Saúde. I
 
 **A mágica do ecossistema:**
 
-Como o Mindful Coffee grava no HealthKit, você pode:
+Como o Mindful Coffee grava no Apple Saúde, você pode:
 - Ver a cafeína nas complicações do Apple Watch
 - Analisar a cafeína no app Saúde junto com outras métricas
 - Exportar pelo recurso de exportação integrado do app Saúde
@@ -813,7 +821,11 @@ Como o Mindful Coffee grava no HealthKit, você pode:
 
 **Arquitetura de privacidade:**
 
-Os dados do HealthKit ficam no compartimento criptografado da Apple, no seu dispositivo. O Mindful Coffee só pode acessar o que você autorizar explicitamente, e a Apple impõe esses limites no nível do sistema operacional. Não conseguiríamos ler a sua frequência cardíaca nem se quiséssemos, porque você não concedeu essa permissão.
+Os dados do Apple Saúde ficam no compartimento criptografado da Apple, no seu dispositivo. O Mindful Coffee só pode acessar o que você autorizar explicitamente, e a Apple impõe esses limites no nível do sistema operacional. Não conseguiríamos ler a sua frequência cardíaca nem se quiséssemos, porque você não concedeu essa permissão.
+
+### Posso adicionar um check-in de humor às bebidas importadas do Apple Saúde?
+
+Sim. Abra qualquer bebida sincronizada do Apple Saúde - direto em **Hoje** ou no **Histórico** - para adicionar um check-in rápido de humor e registrar como ela fez você se sentir.
 
 ### Como funcionam a importação e a exportação de CSV? (Pro)
 
@@ -911,7 +923,7 @@ A curva é uma visualização de um decaimento exponencial. Se ela parecer errad
 **A cafeína inicial parece alta demais:**
 - Você pode ter registros duplicados (a mesma bebida registrada duas vezes)
 - Procure horários duplicados no Histórico
-- Ou: o HealthKit importou duplicatas; revise os registros importados
+- Ou: o Apple Saúde importou duplicatas; revise os registros importados
 
 **A curva não corresponde ao que você bebeu:**
 - As quantidades de cafeína das suas bebidas personalizadas podem estar erradas
@@ -1201,6 +1213,10 @@ Adicione as suas bebidas específicas com valores de cafeína precisos. O app ve
 
 Abra a aba **Eu** e toque em **Restaurar compras** na primeira seção, abaixo de **Vincular Assinatura da Organização**. O app consulta a App Store sobre compras anteriores da sua Conta Apple e depois mostra **Compras restauradas**, **Nada para restaurar** ou **Falha ao restaurar**. Verifique se você está conectado com a Conta Apple usada na compra.
 
+### Como funciona o Acesso para organizações?
+
+Se a sua empresa, universidade ou equipe participa do Acesso para organizações, abra a aba **Eu** e escolha **Acesso para organizações**. Digite o código recebido (e opcionalmente o nome da organização) para desbloquear os recursos Pro no dispositivo, sem conta pessoal e sem SDKs de terceiros.
+
 ### Como este app respeita a minha privacidade?
 
 Em uma era de capitalismo de vigilância, nós escolhemos um caminho diferente.
@@ -1213,7 +1229,7 @@ O Mindful Coffee foi projetado para que coletar os seus dados não seja apenas c
 |-----------|----------------|----------------|
 | Seus registros de consumo | No seu dispositivo, ou no seu próprio iCloud se você ativar a sincronização (desativada por padrão) | Só você |
 | Suas configurações | Somente no seu dispositivo | Só você |
-| Dados do HealthKit | Compartimento criptografado da Apple | Apps que você autorizar |
+| Dados do Apple Saúde | Compartimento criptografado da Apple | Apps que você autorizar |
 | Dados analíticos | Não existem | Ninguém |
 | Contas de usuário | Não existem | N/A |
 
@@ -1224,9 +1240,9 @@ O Mindful Coffee foi projetado para que coletar os seus dados não seja apenas c
 - Um vazamento de dados não pode expor o que nunca foi coletado
 - Você pode apagar tudo excluindo o app
 
-**Detalhes sobre o HealthKit:**
+**Detalhes sobre o Apple Saúde:**
 
-Quando você concede acesso ao HealthKit, está concedendo acesso ao banco de dados de saúde criptografado da Apple no seu dispositivo. Esses dados são protegidos pelo iOS no nível do sistema: ficam separados dos dados comuns dos apps, são criptografados quando armazenados e são controlados por você.
+Quando você concede acesso ao Apple Saúde, está concedendo acesso ao banco de dados de saúde criptografado da Apple no seu dispositivo. Esses dados são protegidos pelo iOS no nível do sistema: ficam separados dos dados comuns dos apps, são criptografados quando armazenados e são controlados por você.
 
 **Exportar = ser dono:**
 
@@ -1234,7 +1250,7 @@ Você pode exportar todos os seus dados para CSV a qualquer momento. Os dados s�
 
 **Sem anúncios, nunca:**
 
-Apps sustentados por anúncios têm incentivo para rastrear você (mais dados = anúncios mais direcionados). Nós usamos um modelo premium simples. Você paga pelos recursos Pro; nós os oferecemos. As compras são processadas pela Apple e pela RevenueCat; a RevenueCat nunca recebe o seu registro de cafeína nem os seus dados de saúde.
+Apps sustentados por anúncios têm incentivo para rastrear você (mais dados = anúncios mais direcionados). Nós usamos um modelo premium simples. Você paga pelos recursos Pro; nós os oferecemos. Todas as compras são processadas diretamente pela Apple na App Store, sem nenhum SDK de terceiros.
 
 **A nossa promessa de privacidade:**
 

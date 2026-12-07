@@ -12,22 +12,22 @@
 
 **[mindfulcoffee.alexloth.com](https://mindfulcoffee.alexloth.com/)** · **[Privacy Policy](https://mindfulcoffee.alexloth.com/privacy.html)**
 
-**Prepara meglio. Dormi meglio.**
+**Goditi ogni tazza. Dormi profondamente stanotte.**
 
-Mindful Coffee è l'unica app per iOS che unisce un **Diario di preparazione** completo a un modello della caffeina basato sul tuo metabolismo personale e alla previsione del sonno direttamente sul dispositivo. Registra ogni espresso, V60, AeroPress, Chemex, cold brew, matcha o tè, scopri con precisione quando la caffeina lascerà il tuo organismo e comprendi il ritmo naturale del cortisolo del tuo corpo. Realizzata con il linguaggio di design **Liquid Glass** di Apple. Fa parte della famiglia **Mindful Apps**, insieme a [Mindful Body](https://github.com/aloth/mindful-body).
+Mindful Coffee unisce un **Diario di preparazione** completo, un modello personale della caffeina e la previsione del sonno sul dispositivo in un'unica app essenziale. Registra espresso, V60, AeroPress, Chemex, cold brew, matcha o tè, scopri quando la caffeina si smaltirà prima di dormire e comprendi il tuo ritmo naturale del cortisolo. Pensata per iPhone, iPad, Apple Watch e Mac, insieme a [Mindful Body](https://github.com/aloth/mindful-body).
 
 [![Scarica su App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/it/app/mindful-coffee-tracks-caffeine/id6742878005?platform=iphone)
 
 ## In evidenza
 
 ### ☕ Diario di preparazione
-Espresso, V60, AeroPress, Chemex, French press, moka, cold brew, e poi tè, matcha e Gong Fu. Annota macinatura, dose, rapporto, tempo, temperatura e valutazione in un unico flusso elegante. Ricette integrate, suggerimenti intelligenti per trovare più in fretta la regolazione giusta e analisi delle preparazioni per scoprire la tua tazza migliore. Una nuova preparazione parte dall'ultima preparazione con lo stesso metodo, dose, rapporto e acqua (o resa) si calcolano a vicenda, e il cronometro continua a girare mentre scorri e salva il tempo di bloom o di pre-infusione con un tocco.
+Espresso, V60, AeroPress, Chemex, French press, moka, cold brew, oltre a tè, matcha e Gong Fu. Annota macinatura, dose, rapporto, tempo, temperatura e valutazione in un flusso pulito, oppure pesa chicchi di caffè e tè in foglie in grammi per stimare la caffeina mentre registri una bevanda. Ricette integrate, suggerimenti intelligenti dalle tue preparazioni precedenti, calcolo automatico di dose/rapporto/resa e cronometro live per salvare il bloom con un tocco.
 
 ### 🧬 Modello di cortisolo e caffeina
-Un modello personale dell'emivita prevede quando la caffeina lascerà il tuo organismo e quando il tuo corpo sarà pronto per dormire. La vista del ritmo del cortisolo mostra la tua curva naturale di energia, così puoi bere il caffè nelle finestre in cui aiuta davvero. Il tuo solito orario di sveglia viene ricavato automaticamente dai dati sul sonno di Apple Salute (la mediana di un massimo di 14 notti, non una singola mattina), quindi i consigli sulla tempistica si adattano al tuo ritmo reale senza alcuna configurazione.
+Un modello personale dell'emivita prevede quando la caffeina si smaltirà e quando il tuo corpo sarà pronto per un sonno ristoratore. La calibrazione del metabolismo include un fattore nicotina facoltativo e un consiglio personalizzato per il limite giornaliero applicabile con un tocco. Il tuo orario abituale di sveglia viene ricavato automaticamente dai dati sul sonno di Apple Salute (mediana fino a 14 notti) per adattarsi al tuo ritmo reale senza configurazioni.
 
 ### ❤️ Body Insights da Apple Salute
-Metti a confronto la caffeina che assumi con la reale risposta del tuo corpo. La Correlazione con il sonno mostra come cambia la durata del sonno con diversi livelli di assunzione giornaliera. La Correlazione con la frequenza cardiaca a riposo (Pro) rivela se più caffè sposta verso l'alto il tuo valore cardiovascolare di base.
+Metti a confronto la caffeina che assumi con come ti senti e riposi davvero. La Correlazione con il sonno mostra come l'assunzione giornaliera si lega alla durata del sonno, la Correlazione con la frequenza cardiaca a riposo (Pro) segue il tuo valore di base e i check-in dell'umore registrano come ti fanno sentire le bevande, incluse quelle importate da Apple Salute.
 
 ### ⌚ Apple Watch, Siri e Centro di Controllo
 Complicazioni «Caffeina ora» e «Previsione sonno» su tutti i quadranti moderni. Tocca una complicazione per registrare la tua bevanda predefinita in un'unica schermata. «Ehi Siri, log a coffee» funziona senza aprire l'app. Gli avvisi delle finestre di cortisolo ti richiamano nei momenti giusti. Da iOS 18 il controllo Registra caffè nel Centro di Controllo registra la tua bevanda predefinita con un tocco.
@@ -35,11 +35,11 @@ Complicazioni «Caffeina ora» e «Previsione sonno» su tutti i quadranti moder
 ### 🤖 Insight AI, interamente sul dispositivo
 Apple Intelligence genera commenti personalizzati sulla caffeina che si adattano ai tuoi livelli di energia, al momento della giornata e alle tue abitudini di sonno. La base di ricerca sull'AI è il [progetto JudgeGPT](https://github.com/aloth/JudgeGPT). Nulla lascia il tuo dispositivo.
 
-### 🖥️ Layout Bento adattivi per iPhone Duo, iPad e Mac
-Dashboard Bento multi-colonna per iPhone Duo, iPad e Mac Apple Silicon in Oggi, Corpo, Registro, Diario di estrazione, Cronologia e Impostazioni. Su schermi ampi, Oggi aggiunge l'impatto sul sonno e la costanza degli ultimi 7 giorni sotto la curva, mentre Corpo e Sonno affianca la correlazione del sonno alla frequenza cardiaca a riposo in vista divisa.
+### 🖥️ Layout adattivi per iPhone Duo, iPad e Mac
+Dashboard multi-colonna curate per iPhone Duo, iPad e Mac Apple Silicon in Oggi, Corpo, Registro, Diario di estrazione, Cronologia e Impostazioni. Su schermi ampi, Oggi affianca alla curva l'impatto sul sonno e la costanza degli ultimi 7 giorni, mentre Corpo e Sonno mostra correlazione del sonno e frequenza cardiaca a riposo in vista divisa.
 
 ### 🔒 Integrazione con Apple e privacy
-La sincronizzazione con HealthKit scrive la caffeina in Apple Salute e legge i dati sul sonno e sulla frequenza cardiaca a riposo. Sincronizzazione iCloud facoltativa tra iPhone, iPad e Mac tramite il tuo iCloud personale. Esportazione CSV per avere il pieno controllo dei tuoi dati. Tutti i calcoli e l'AI vengono eseguiti in locale. Niente account, niente pubblicità, niente tracciamento, niente analisi di terze parti; gli acquisti sono gestiti da Apple e RevenueCat.
+La sincronizzazione con Apple Salute scrive la caffeina in Apple Salute e legge sonno e frequenza cardiaca a riposo. Sincronizzazione iCloud facoltativa tra iPhone, iPad e Mac tramite il tuo iCloud personale ed esportazione CSV per avere il pieno controllo dei tuoi dati. Tutti i calcoli e l'AI girano in locale. Niente account, pubblicità, tracciamento o SDK di terze parti: tutti gli acquisti sono gestiti direttamente da Apple, e Accesso organizzazione sblocca Pro con un semplice codice.
 
 ## Funzioni Pro
 
@@ -49,7 +49,7 @@ La sincronizzazione con HealthKit scrive la caffeina in Apple Salute e legge i d
 | Analisi della correlazione con la FC a riposo | Pro |
 | Insight AI (Apple Intelligence) | Pro |
 | Personalizzazione widget | Pro |
-| Sincronizzazione bidirezionale con HealthKit e importazione/esportazione CSV | Pro |
+| Sincronizzazione bidirezionale Apple Salute, check-in umore e import/export CSV | Pro |
 | Monitoraggio di caffeina e cortisolo, previsione del sonno, correlazione con il sonno, widget, complicazioni per Apple Watch, Siri | Gratis |
 
 *Gli Insight AI richiedono iPhone 15 Pro o serie 16, iPad Air/Pro con M1+, iPad mini con A17 Pro o Mac con Apple Silicon, con iOS 18.1+ / iPadOS 18.1+ / macOS 15.1+.*
@@ -79,7 +79,7 @@ Scopri come l'assunzione di caffeina è correlata alla durata del sonno e alla f
 <td width="50%">
 
 ### Registrazione rapida con previsioni intelligenti
-Registra all'istante caffè, tè o energy drink. Visualizza in tempo reale come ogni bevanda influirà sul tuo sonno. Tocca una voce nella Cronologia per modificarla, oppure annulla una registrazione subito dopo.
+Registra caffè, tè o energy drink con un tocco, oppure pesa chicchi e tè in foglie in grammi per una stima rapida. Guarda in tempo reale l'impatto sul sonno, modifica qualsiasi voce nella Cronologia o annulla subito dopo.
 
 <img src="screenshots/coffee-tea-caffeine-logging-interface-smart-predictions.png" alt="Interfaccia di registrazione rapida della caffeina con icone delle bevande, quantità di caffeina e previsioni intelligenti dell'impatto sul sonno" width="400"/>
 
@@ -87,7 +87,7 @@ Registra all'istante caffè, tè o energy drink. Visualizza in tempo reale come 
 <td width="50%">
 
 ### Calibrazione del metabolismo personale
-Regola sensibilità, emivita, soglie del sonno e parametri del cortisolo per un monitoraggio su misura per il tuo corpo.
+Adatta sensibilità, emivita, fattore nicotina facoltativo, limite giornaliero consigliato, soglie del sonno e parametri del cortisolo al tuo corpo.
 
 <img src="screenshots/cortisol-rhythm-settings-personal-metabolism-assistant.png" alt="Assistente personale del metabolismo e impostazioni di personalizzazione del ritmo del cortisolo per un monitoraggio preciso della caffeina" width="400"/>
 
@@ -104,10 +104,10 @@ Vista Oggi su più colonne con curva della caffeina dal vivo, registrazione rapi
 </td>
 <td width="50%">
 
-### Dashboard Bento su iPad 13" e Mac
+### Dashboard su iPad 13" e Mac
 Vista Oggi espansa con le schede Impatto sul sonno e Costanza 7 giorni sotto la curva della caffeina.
 
-<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 6.5 su iPad 13 pollici con dashboard Bento espansa" width="400"/>
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee su iPad 13 pollici con dashboard Oggi espansa" width="400"/>
 
 </td>
 </tr>
@@ -115,7 +115,7 @@ Vista Oggi espansa con le schede Impatto sul sonno e Costanza 7 giorni sotto la 
 
 ## Privacy prima di tutto
 
-I tuoi dati restano sul tuo dispositivo oppure si sincronizzano in modo sicuro tramite il tuo iCloud personale. Tutti i dati di consumo sono archiviati in locale con SwiftData, l'accesso a HealthKit richiede la tua autorizzazione esplicita e **tutti i calcoli, le analisi e gli Insight AI vengono eseguiti interamente sul dispositivo**. Il tuo registro della caffeina e i tuoi dati sanitari non vengono mai inviati a noi né a terzi.
+I tuoi dati restano sul tuo dispositivo oppure si sincronizzano in modo sicuro tramite il tuo iCloud personale. Tutto è archiviato localmente sul dispositivo, l'accesso ad Apple Salute richiede la tua autorizzazione esplicita e **tutti i calcoli, le analisi e gli Insight AI vengono eseguiti interamente sul dispositivo** senza alcun SDK di terze parti. Il tuo registro della caffeina e i tuoi dati sanitari non vengono mai inviati a noi né a terzi.
 
 Leggi l'[informativa sulla privacy completa](https://github.com/aloth/mindful-coffee/blob/main/privacy_policy.md).
 

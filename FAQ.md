@@ -10,7 +10,7 @@ Welcome! This guide will help you understand the fascinating science of caffeine
 
 ### What is the Brew Journal?
 
-The **Brew Journal** is a Pro feature that lets you log every cup you make at home or order out: espresso, V60, AeroPress, Chemex, French press, moka pot, cold brew, plus tea, matcha and Gong Fu sessions. For each brew you can capture **grind size, dose, water ratio, brew time, temperature, pressure, pre-infusion, bloom water, TDS, and a 1-5 rating**. Over time you build a searchable history of what works — so you can replicate your best cups and skip the bad ones. A new brew starts from your last brew of the same method, dose, ratio and water (or yield) calculate each other, and the stopwatch keeps running while you scroll and saves the bloom or pre-infusion time with one tap.
+The **Brew Journal** is a Pro feature that lets you log every cup you make at home or order out: espresso, V60, AeroPress, Chemex, French press, moka pot, cold brew, plus tea, matcha and Gong Fu sessions. For each brew you can capture **grind size, dose, water ratio, brew time, temperature, pressure, pre-infusion, bloom water, TDS, and a 1-5 rating**. Over time you build a searchable history of what works - so you can replicate your best cups and skip the bad ones. A new brew starts from your last brew of the same method, dose, ratio and water (or yield) calculate each other, and the stopwatch keeps running while you scroll and saves the bloom or pre-infusion time with one tap.
 
 ### What brewing methods are supported?
 
@@ -28,15 +28,15 @@ Mindful Coffee ships with first-class support for:
 - **Matcha whisk**
 - **Gong Fu cha**
 
-Each method shows only the parameters that make sense for it — no irrelevant fields cluttering the form.
+Each method shows only the parameters that make sense for it - no irrelevant fields cluttering the form.
 
 ### What is the Brew Guide?
 
-The **Brew Guide** is a library of starting-point recipes for every supported method, baked into the app. Tap a recipe to pre-fill the brew log, then tweak from there. Over time, your own saved recipes appear in the **My Recipes** tab right next to the Guide — your favorites are always one tap away.
+The **Brew Guide** is a library of starting-point recipes for every supported method, baked into the app. Tap a recipe to pre-fill the brew log, then tweak from there. Over time, your own saved recipes appear in the **My Recipes** tab right next to the Guide - your favorites are always one tap away.
 
 ### What are Smart Suggestions?
 
-After you've logged a few brews of the same method, Mindful Coffee analyzes your past attempts and suggests adjustments to **grind, brew time, and water temperature** based on which brews you rated highest. The more you log, the smarter the suggestions get — it's a personalized feedback loop for dialing in your equipment.
+After you've logged a few brews of the same method, Mindful Coffee analyzes your past attempts and suggests adjustments to **grind, brew time, and water temperature** based on which brews you rated highest. The more you log, the smarter the suggestions get - it's a personalized feedback loop for dialing in your equipment.
 
 ### How accurate is the caffeine estimate for tea and matcha?
 
@@ -47,11 +47,11 @@ The app estimates caffeine per cup based on:
 - The **steep time** (longer = more caffeine extracted)
 - The **method** (Gong Fu typically uses more leaf with shorter steeps; matcha whisks the entire leaf in)
 
-Matcha is special because you consume the whole leaf, not just an infusion — so a 1g serving of matcha can rival a small espresso shot for caffeine. The app accounts for this automatically.
+Matcha is special because you consume the whole leaf, not just an infusion - so a 1g serving of matcha can rival a small espresso shot for caffeine. The app accounts for this automatically.
 
 ### Does the Brew Journal sync across my devices?
 
-Yes — brew entries and saved recipes sync via **iCloud** alongside your caffeine log. Start a brew on your iPhone, finish entering it on your iPad, and review analytics on your Mac.
+Yes - brew entries and saved recipes sync via **iCloud** alongside your caffeine log. Start a brew on your iPhone, finish entering it on your iPad, and review analytics on your Mac.
 
 ### Is the Brew Journal free?
 
@@ -63,25 +63,25 @@ The Brew Journal, Brew Guide, Smart Suggestions, and Brew Analytics are **Pro fe
 
 ### How do I set up the Apple Watch complications?
 
-Mindful Coffee ships two **WidgetKit complications** for watchOS:
+Mindful Coffee includes two **Apple Watch complications** for watchOS:
 
-- **Caffeine Now** — your current caffeine level at a glance.
-- **Bedtime Prognosis** — when you'll be ready for sleep based on current intake.
+- **Caffeine Now** - your current caffeine level at a glance.
+- **Bedtime Prognosis** - when you'll be ready for sleep based on current intake.
 
 To add them:
 
-1. Make sure the **Mindful Coffee Watch app is installed** — open the **Watch app on your iPhone** → scroll to **Mindful Coffee** → tap **Install**. The Watch app should install automatically once both devices are paired.
+1. Make sure the **Mindful Coffee Watch app is installed** - open the **Watch app on your iPhone** → scroll to **Mindful Coffee** → tap **Install**. The Watch app should install automatically once both devices are paired.
 2. On your Apple Watch, **long-press the watch face** you want to customize → tap **Edit** → swipe to **Complications**.
 3. Tap an empty complication slot, then scroll down to **Mindful Coffee** and pick either **Caffeine Now** or **Bedtime Prognosis**.
 4. Press the Digital Crown to save.
 
-Supported families: `.accessoryCircular`, `.accessoryRectangular`, `.accessoryInline`, `.accessoryCorner` — they work on Modular, Infograph, and the Smart Stack.
+Supported families: `.accessoryCircular`, `.accessoryRectangular`, `.accessoryInline`, `.accessoryCorner` - they work on Modular, Infograph, and the Smart Stack.
 
 ### How do I quick-log a drink from my Apple Watch?
 
 Just **tap the complication**. A one-screen logging view opens with your **Default Drink** pre-filled. Spin the **Digital Crown** to fine-tune the mg amount, then tap **Log**. Done.
 
-If you'd rather pick a different drink, the regular Mindful Coffee Watch app still works — the complication tap is the express lane for your default.
+If you'd rather pick a different drink, the regular Mindful Coffee Watch app still works - the complication tap is the express lane for your default.
 
 ### Do my custom drinks show up on Apple Watch?
 
@@ -107,7 +107,7 @@ Mindful Coffee donates an **App Shortcut** to Siri on first launch (iOS 18+). Tr
 - *"Hey Siri, log coffee with Mindful Coffee"*
 - *"Hey Siri, add coffee to Mindful Coffee"*
 
-Siri will instantly log your **Default Drink** without opening the app — perfect when you're driving, working out, or already mid-sip.
+Siri will instantly log your **Default Drink** without opening the app - perfect when you're driving, working out, or already mid-sip.
 
 You can also assign the shortcut to the **Action Button** (iPhone 15 Pro and later) or a Home Screen widget via the Shortcuts app.
 
@@ -122,7 +122,7 @@ Tapping the control logs your **Default Drink** (if you have not chosen one, a 9
 Two ways:
 
 1. **Tap the cortisol chart** on the Today screen. A sheet slides up showing every **Best**, **OK**, and **Avoid** window for today with exact start times. Tap the disclosure arrows to expand each section. The toggle at the bottom lets you show or hide the legend on the chart itself.
-2. Look at the **☆ markers below the caffeine bars** on the chart — those are the start times of today's Best caffeine windows.
+2. Look at the **☆ markers below the caffeine bars** on the chart - those are the start times of today's Best caffeine windows.
 
 ### What are cortisol-window alerts and how do I enable them?
 
@@ -135,28 +135,28 @@ To enable:
 
 Built-in safeguards:
 
-- **Quiet hours respected** — nothing during your configured bedtime/wake window.
-- **Max 2 per day** — you won't get spammed even on long days.
-- **Smart suppression** — if you logged a drink in the last hour, the next alert is skipped automatically.
+- **Quiet hours respected** - nothing during your configured bedtime/wake window.
+- **Max 2 per day** - you won't get spammed even on long days.
+- **Smart suppression** - if you logged a drink in the last hour, the next alert is skipped automatically.
 
 ### What is the Smart Stack relevance?
 
 On iPhone (lock screen, StandBy, Smart Stack on the Home Screen) and on Apple Watch, the Mindful Coffee widget now hints to iOS when it should be **automatically surfaced**:
 
-- **Morning Best window** — high relevance just before your first Best caffeine window of the day.
-- **Near bedtime + still high caffeine** — maximum relevance so you see the warning.
-- **~90 minutes before sleep-ready** — medium relevance as a heads-up.
+- **Morning Best window** - high relevance just before your first Best caffeine window of the day.
+- **Near bedtime + still high caffeine** - maximum relevance so you see the warning.
+- **~90 minutes before sleep-ready** - medium relevance as a heads-up.
 
-You don't need to configure anything — iOS handles the surfacing automatically once the widget is in your Smart Stack.
+You don't need to configure anything - iOS handles the surfacing automatically once the widget is in your Smart Stack.
 
 ### How does the Mindful Body integration work?
 
 [Mindful Body](https://github.com/aloth/mindful-body) is the companion app for body composition, goals and progress photos. Mindful Coffee includes a **Companion App** card in Settings:
 
-- If Mindful Body is installed, the card shows **OPEN** — tap to launch it.
-- If not, the card shows **GET** — tap to open the App Store.
+- If Mindful Body is installed, the card shows **OPEN** - tap to launch it.
+- If not, the card shows **GET** - tap to open the App Store.
 
-Caffeine data flows automatically via **Apple Health**: Mindful Coffee writes your caffeine intake to Health, and Mindful Body reads it from there. No manual export needed. To verify the link, log a drink in Mindful Coffee, then open the **Health app → Browse → Nutrition → Caffeine** — your entry should appear with "Mindful Coffee" as the source.
+Caffeine data flows automatically via **Apple Health**: Mindful Coffee writes your caffeine intake to Health, and Mindful Body reads it from there. No manual export needed. To verify the link, log a drink in Mindful Coffee, then open the **Health app → Browse → Nutrition → Caffeine** - your entry should appear with "Mindful Coffee" as the source.
 
 ---
 
@@ -164,11 +164,11 @@ Caffeine data flows automatically via **Apple Health**: Mindful Coffee writes yo
 
 ### What exactly is caffeine, and how does it work?
 
-Caffeine is a **natural stimulant** found in over 60 plant species, including coffee beans, tea leaves, cacao pods, and kola nuts. Plants evolved caffeine as a defense mechanism—it's actually a natural pesticide that paralyzes insects!
+Caffeine is a **natural stimulant** found in over 60 plant species, including coffee beans, tea leaves, cacao pods, and kola nuts. Plants evolved caffeine as a defense mechanism - it's actually a natural pesticide that paralyzes insects!
 
-When you drink coffee, caffeine is absorbed through your stomach and small intestine within 45 minutes. It then crosses the blood-brain barrier and starts blocking **adenosine receptors**. Adenosine is your brain's "sleepiness molecule"—it builds up throughout the day and makes you feel tired. By blocking these receptors, caffeine tricks your brain into feeling alert.
+When you drink coffee, caffeine is absorbed through your stomach and small intestine within 45 minutes. It then crosses the blood-brain barrier and starts blocking **adenosine receptors**. Adenosine is your brain's "sleepiness molecule" - it builds up throughout the day and makes you feel tired. By blocking these receptors, caffeine tricks your brain into feeling alert.
 
-But here's the catch: caffeine doesn't eliminate adenosine—it just temporarily blocks it. The adenosine keeps building up behind the scenes. When the caffeine wears off, all that accumulated adenosine floods your receptors at once, which is why you can crash hard after the effects fade.
+But here's the catch: caffeine doesn't eliminate adenosine - it just temporarily blocks it. The adenosine keeps building up behind the scenes. When the caffeine wears off, all that accumulated adenosine floods your receptors at once, which is why you can crash hard after the effects fade.
 
 ### What is caffeine half-life and why does it matter?
 
@@ -180,14 +180,14 @@ The average half-life is about **5 hours**, but this varies dramatically between
 - **Slow metabolizers:** 7-9 hours
 - **Pregnant women:** 12-18 hours (caffeine lingers much longer!)
 
-**Why this matters—a real example:**
+**Why this matters - a real example:**
 
 If you drink 200mg of caffeine (a typical large coffee) at 2 PM with a 5-hour half-life:
 - 7 PM (5 hours): ~100mg remains
 - 12 AM (10 hours): ~50mg remains
 - 5 AM (15 hours): ~25mg remains
 
-Even 25mg can reduce your deep sleep by 20%! Research shows that caffeine consumed 6 hours before bed can cut total sleep time by over an hour—even if you don't *feel* like it's affecting you.
+Even 25mg can reduce your deep sleep by 20%! Research shows that caffeine consumed 6 hours before bed can cut total sleep time by over an hour - even if you don't *feel* like it's affecting you.
 
 **The takeaway:** Your subjective feeling of "I can drink coffee late and sleep fine" doesn't mean your sleep quality isn't suffering. Sleep studies consistently show caffeine reduces deep sleep even when people report falling asleep easily.
 
@@ -222,7 +222,7 @@ The app includes 20+ default beverages. You can edit values or add custom drinks
 
 ### When is the best time to drink coffee?
 
-This is where chronobiology meets your morning routine. Your body follows a **circadian rhythm**—a roughly 24-hour internal clock that regulates hormones, body temperature, and alertness.
+This is where chronobiology meets your morning routine. Your body follows a **circadian rhythm** - a roughly 24-hour internal clock that regulates hormones, body temperature, and alertness.
 
 **The Cortisol Connection:**
 
@@ -246,8 +246,8 @@ Drinking caffeine during high-cortisol periods is counterproductive:
 | Time | Why |
 |------|-----|
 | **Wait 60-90 min after waking** | Let your natural cortisol peak do its work first |
-| **9:30-11:30 AM** | Cortisol dips—perfect for your first coffee |
-| **1:30-3:00 PM** | Post-lunch cortisol dip—ideal for second coffee |
+| **9:30-11:30 AM** | Cortisol dips - perfect for your first coffee |
+| **1:30-3:00 PM** | Post-lunch cortisol dip - ideal for second coffee |
 | **Cut-off: 8-10 hours before bed** | Allows caffeine to clear your system |
 
 **Mindful Coffee shows you:** The cortisol rhythm chart (Pro feature) visualizes YOUR personal cortisol curve so you can time your coffee in the "valleys" for maximum effect!
@@ -257,12 +257,12 @@ Drinking caffeine during high-cortisol periods is counterproductive:
 This paradox confuses many people, but there are several scientific explanations:
 
 **1. Adenosine Rebound**
-Remember how caffeine blocks adenosine? Your body doesn't stop producing it—adenosine builds up behind the "blocked door." When caffeine wears off (it has a half-life, so it gradually decreases), that accumulated adenosine floods through. The result? A crash that feels worse than if you'd never had caffeine at all.
+Remember how caffeine blocks adenosine? Your body doesn't stop producing it - adenosine builds up behind the "blocked door." When caffeine wears off (it has a half-life, so it gradually decreases), that accumulated adenosine floods through. The result? A crash that feels worse than if you'd never had caffeine at all.
 
 **2. The Dehydration Factor**
 Caffeine is a mild diuretic, meaning it increases urine production. Even mild dehydration (1-2% of body weight) causes:
 - Fatigue
-- Reduced cognitive performance  
+- Reduced cognitive performance
 - Headaches
 
 **Solution:** Drink water alongside your coffee. A good rule: one glass of water for every cup of coffee.
@@ -274,7 +274,7 @@ If you add sugar to your coffee (or pair it with pastries), you get a glucose sp
 Regular caffeine consumers develop tolerance. Your brain grows extra adenosine receptors to compensate for the blocked ones. Result? You need more caffeine just to feel "normal," and without it, you feel worse than baseline.
 
 **5. Sleep Debt**
-Using caffeine to push through tiredness doesn't eliminate your need for sleep—it just masks it temporarily. The underlying sleep debt remains and accumulates.
+Using caffeine to push through tiredness doesn't eliminate your need for sleep - it just masks it temporarily. The underlying sleep debt remains and accumulates.
 
 **The fix:** Use Mindful Coffee to track patterns. Are you crashing at the same time daily? Drinking more than you realize? Consuming caffeine too late? The data reveals the pattern.
 
@@ -295,23 +295,27 @@ Getting started takes just seconds:
 
 **Pro tip:** The app learns from your habits. Drinks are automatically sorted by "Last Used" or "Most Used," so your favorites rise to the top over time.
 
+### Can I calculate caffeine from grams of coffee beans or loose-leaf tea?
+
+Yes. While logging a drink or creating a custom beverage, open the gram-based caffeine calculator, pick **Coffee Beans** or **Loose-Leaf Tea**, choose your bean or leaf type and brew method, and enter the weight in grams. Mindful Coffee estimates the caffeine content and applies it in one tap.
+
 ### What should I set as my bedtime?
 
-Your **preferred bedtime** is the time you want to actually *fall asleep*—not when you get into bed, start your wind-down routine, or begin scrolling your phone.
+Your **preferred bedtime** is the time you want to actually *fall asleep* - not when you get into bed, start your wind-down routine, or begin scrolling your phone.
 
 Go to **Me** → **Preferred Bedtime** and set it accurately.
 
 **Why accuracy matters:**
 
-The app calculates your "sleep-ready time"—when caffeine levels will be low enough for quality sleep. If your bedtime is wrong, all predictions will be off.
+The app calculates your "sleep-ready time" - when caffeine levels will be low enough for quality sleep. If your bedtime is wrong, all predictions will be off.
 
 **Example:** You want to be asleep by 11 PM but usually get in bed at 10:30 PM. Set bedtime to **11:00 PM**, not 10:30 PM.
 
-**Bonus:** The app can send you alerts if you're approaching bedtime but your caffeine levels are still high—giving you time to adjust your evening plans.
+**Bonus:** The app can send you alerts if you're approaching bedtime but your caffeine levels are still high - giving you time to adjust your evening plans.
 
 ### Do I need to log every single drink?
 
-**Yes—consistency is key to accuracy!** 
+**Yes - consistency is key to accuracy!**
 
 Think of caffeine tracking like a bank account. If you only log some deposits, your "balance" (current caffeine level) will be wrong, and all projections become meaningless.
 
@@ -327,7 +331,7 @@ Think of caffeine tracking like a bank account. If you only log some deposits, y
 
 2. **Use the Apple Watch app** – Single tap logging without pulling out your phone. Perfect for busy mornings.
 
-3. **Build a streak** – The app tracks consecutive logging days. Many users find this surprisingly motivating—breaking a 30-day streak hurts!
+3. **Build a streak** – The app tracks consecutive logging days. Many users find this surprisingly motivating - breaking a 30-day streak hurts!
 
 4. **Log immediately** – The best predictor of logging success is logging *while drinking*, not "I'll do it later."
 
@@ -364,7 +368,7 @@ The **Today** screen is your caffeine command center. Here's what each element t
 
 **1. Coffee Cat – Your Caffeine Avatar**
 
-Coffee Cat is more than cute—it's an instant visual indicator of your caffeine state:
+Coffee Cat is more than cute - it's an instant visual indicator of your caffeine state:
 - **Sleepy/Calm Cat:** Low or no caffeine. Good for evening.
 - **Alert Cat:** Moderate caffeine. You're in the productive zone.
 - **Wired/Jittery Cat:** High caffeine. Consider holding off on the next drink.
@@ -373,7 +377,7 @@ The cat changes dynamically as your caffeine levels rise and fall throughout the
 
 **2. Caffeine in Body (mg)**
 
-This number shows your **current estimated caffeine level**—not what you drank today, but what's actively circulating in your system right now.
+This number shows your **current estimated caffeine level** - not what you drank today, but what's actively circulating in your system right now.
 
 This number constantly decreases as your body metabolizes caffeine (based on your half-life setting). After your last drink, you'll watch it drop over the following hours.
 
@@ -417,7 +421,7 @@ When you're on the drink selection screen, the app shows what would happen if yo
 - Updated sleep-ready time
 - Visual curve preview
 
-You haven't logged anything yet—you're just exploring.
+You haven't logged anything yet - you're just exploring.
 
 **Practical example:**
 
@@ -487,7 +491,7 @@ This card connects two crucial data streams: **what you drank** and **how you sl
 You make caffeine decisions in the morning/afternoon but experience consequences at night. By the time you sleep poorly, you've forgotten what you drank 10 hours ago.
 
 The Sleep Insights Card closes this feedback loop. Every morning, you see:
-- "I had 350mg yesterday and slept 5.5 hours" 
+- "I had 350mg yesterday and slept 5.5 hours"
 - "My average is 7 hours"
 - Immediate connection: yesterday's choices affected last night's sleep
 
@@ -514,8 +518,8 @@ Scrolling through months of individual entries gets tedious. The Grouped History
 
 **What you can learn:**
 
-- "I drank 12,400mg of caffeine in October—that's averaging 400mg/day"
-- "August was lower—I was on vacation and more relaxed"
+- "I drank 12,400mg of caffeine in October - that's averaging 400mg/day"
+- "August was lower - I was on vacation and more relaxed"
 - "My consumption has crept up 15% over the last quarter"
 
 **Pro tip:** Compare months to see seasonal patterns. Many people drink more caffeine in winter (darker mornings, comfort drinks) and less in summer.
@@ -554,17 +558,21 @@ Your caffeine metabolism isn't fixed. Run the assistant again if:
 
 **The science:** Your metabolism is primarily controlled by the CYP1A2 enzyme in your liver. Genetic variations in this enzyme create "fast metabolizers" (3-4 hour half-life) and "slow metabolizers" (6-7 hours or longer). The assistant helps you discover which you are.
 
+### Does metabolism calibration include smoking/nicotine and a daily limit recommendation? (Pro)
+
+Yes. The Personal Metabolism Assistant includes an optional smoking and nicotine factor - since tobacco smoke speeds up how quickly your body clears caffeine - and calculates a personalized daily caffeine limit recommendation (within general adult wellness guidance of up to 400 mg/day) that you can apply in one tap.
+
 ### What is Cortisol Rhythm Modeling? (Pro)
 
 In 2007, researcher Steven Miller at Bethesda's Uniformed Services University discovered something counterintuitive: drinking coffee first thing in the morning might be a waste of caffeine.
 
-Why? **Cortisol**—your body's natural alertness hormone.
+Why? **Cortisol** - your body's natural alertness hormone.
 
 **The Cortisol Awakening Response (CAR):**
 
 When you wake up, your body triggers a cortisol surge that peaks about 30-45 minutes after opening your eyes. This natural spike is designed to get you alert and functioning.
 
-Here's the insight: if you drink coffee during this peak, caffeine competes with cortisol for the same mental effects. You're essentially stacking stimulants—and your body may develop tolerance faster because it doesn't need the caffeine when cortisol is already high.
+Here's the insight: if you drink coffee during this peak, caffeine competes with cortisol for the same mental effects. You're essentially stacking stimulants - and your body may develop tolerance faster because it doesn't need the caffeine when cortisol is already high.
 
 **The cortisol rhythm throughout the day:**
 
@@ -585,7 +593,7 @@ Here's the insight: if you drink coffee during this peak, caffeine competes with
 
 **Customization:** Not everyone follows the textbook cortisol pattern. Early risers, shift workers, and night owls have different rhythms. Adjust the CAR peak timing and amplitude to match your body's actual pattern.
 
-**Result:** You use less caffeine for the same alertness—and may even reduce your tolerance over time.
+**Result:** You use less caffeine for the same alertness - and may even reduce your tolerance over time.
 
 ### Where does my wake time come from?
 
@@ -604,7 +612,7 @@ Because the cortisol model keys off this time, it is worth a glance when you fir
 
 ### How does the Cortisol Model actually work? (The Science)
 
-Mindful Coffee uses a **sophisticated two-phase mathematical model** to simulate your body's cortisol rhythm throughout the day. This isn't just a static chart—it's a dynamic calculation that updates in real-time based on your wake time and caffeine intake.
+Mindful Coffee uses a **sophisticated two-phase mathematical model** to simulate your body's cortisol rhythm throughout the day. This isn't just a static chart - it's a dynamic calculation that updates in real-time based on your wake time and caffeine intake.
 
 **Phase 1: The Cortisol Awakening Response (CAR)**
 
@@ -627,7 +635,7 @@ The CAR phase typically lasts 2-3 hours, during which your body provides natural
 
 After the CAR phase ends, cortisol follows a **cosine-based decay function** that models the natural afternoon decline. The curve gradually returns toward your nighttime baseline level by evening, following your circadian rhythm.
 
-This two-phase approach mirrors what endocrinologists observe in clinical settings—your cortisol doesn't just spike and crash; it follows a predictable biological pattern tied to your internal clock.
+This two-phase approach mirrors what endocrinologists observe in clinical settings - your cortisol doesn't just spike and crash; it follows a predictable biological pattern tied to your internal clock.
 
 **The Caffeine-Cortisol Interaction**
 
@@ -661,11 +669,11 @@ Every body is different. The app lets you fine-tune:
 
 **Who should adjust these settings?**
 
-- **Night owls** may have a delayed CAR—increase CAR Peak Time
-- **Early risers** often peak faster—decrease CAR Peak Time  
-- **High-stress individuals** might have elevated baselines—increase Base Level
+- **Night owls** may have a delayed CAR - increase CAR Peak Time
+- **Early risers** often peak faster - decrease CAR Peak Time
+- **High-stress individuals** might have elevated baselines - increase Base Level
 - **Caffeine-sensitive people** should increase Caffeine Sensitivity to see more pronounced spike effects
-- **Those with adrenal fatigue concerns** may have blunted CAR—decrease Peak Level
+- **Those with adrenal fatigue concerns** may have blunted CAR - decrease Peak Level
 
 **The Color-Coded Timing Legend:**
 
@@ -680,7 +688,7 @@ Based on your wake time and bedtime, the app calculates personalized optimal win
 - **First window: 8:45-10:45 AM** – After CAR subsides, before lunch
 - **Second window: 12:45-2:45 PM** – Post-lunch dip, but early enough for sleep
 
-These windows shift automatically based on YOUR wake time—not generic advice.
+These windows shift automatically based on YOUR wake time - not generic advice.
 
 **The Research Behind It:**
 
@@ -730,7 +738,7 @@ Then it buckets your days by caffeine amount and calculates average sleep for ea
 2. At least 2-3 weeks of consistent logging
 3. Some variation in daily intake (same amount every day = no correlation possible)
 
-**Pro tip:** Use the insight to set your daily caffeine budget. If your data shows sleep drops above 200mg, that's YOUR number—regardless of what guidelines say.
+**Pro tip:** Use the insight to set your daily caffeine budget. If your data shows sleep drops above 200mg, that's YOUR number - regardless of what guidelines say.
 
 ### How does Resting Heart Rate Correlation work? (Pro)
 
@@ -771,13 +779,13 @@ Active heart rate jumps for a hundred reasons (workout, stairs, stress). Resting
 3. At least 2-3 weeks of consistent caffeine logging
 4. Some variation in daily intake (same amount every day = no correlation possible)
 
-**Privacy:** Same as Sleep Correlation — all calculation happens on-device. Your heart rate data never leaves your iPhone.
+**Privacy:** Same as Sleep Correlation - all calculation happens on-device. Your heart rate data never leaves your iPhone.
 
 **Pro feature:** Resting HR Correlation Analysis is a Pro feature. Sleep Correlation is included for everyone.
 
-### How does HealthKit integration work? (Pro)
+### How does Apple Health integration work? (Pro)
 
-Apple's HealthKit is the central nervous system of health data on iPhone. Mindful Coffee connects to it for bidirectional data flow.
+Apple Health brings all your wellness data together on iPhone. Mindful Coffee connects with it in both directions.
 
 **Every logging surface feeds the same picture.** Drinks logged in the app, from the Brew Log, on Apple Watch, imported from Apple Health, or brought in via CSV all land in one dataset. Your charts, widgets, complications and correlations read from that single source, so it does not matter where you logged something.
 
@@ -803,7 +811,7 @@ Every drink you log creates a timestamped entry in Apple Health. This means:
 
 **The magic of the ecosystem:**
 
-Because Mindful Coffee writes to HealthKit, you can:
+Because Mindful Coffee writes to Apple Health, you can:
 - See caffeine on your Apple Watch complications
 - Review caffeine in the Health app alongside other metrics
 - Export via Apple Health's built-in export feature
@@ -811,11 +819,15 @@ Because Mindful Coffee writes to HealthKit, you can:
 
 **Privacy architecture:**
 
-HealthKit data stays in Apple's encrypted silo on your device. Mindful Coffee can only access what you explicitly permit, and Apple enforces these boundaries at the OS level. We couldn't read your heart rate even if we wanted to—you haven't granted that permission.
+Apple Health data stays in Apple's encrypted storage on your device. Mindful Coffee can only access what you explicitly permit, and Apple enforces these boundaries at the OS level. We couldn't read your heart rate even if we wanted to - you haven't granted that permission.
+
+### Can I add a mood check-in to drinks imported from Apple Health?
+
+Yes. Open any drink synced from Apple Health - right from **Today** or **History** - to add a quick mood check-in and note how it made you feel alongside your logged drinks.
 
 ### How do CSV Import/Export work? (Pro)
 
-Sometimes you need to break out of the app—for backups, analysis, or data portability.
+Sometimes you need to break out of the app - for backups, analysis, or data portability.
 
 **Export: Your data, your way**
 
@@ -844,7 +856,7 @@ Moving from another caffeine tracking app? Prepare your data in the same CSV for
 1. **Device migration:** Export → get new phone → import
 2. **Analysis projects:** "Let me see my caffeine trends in Python"
 3. **Research contribution:** Share anonymized data with sleep researchers
-4. **Backup before experiments:** "I'm trying a caffeine detox—let me save my current data"
+4. **Backup before experiments:** "I'm trying a caffeine detox - let me save my current data"
 
 **Pro tip:** Set a calendar reminder to export monthly. It takes 30 seconds and ensures you never lose data.
 
@@ -856,7 +868,7 @@ When predictions don't match reality, it's usually fixable. Here's a systematic 
 
 ### The sleep-ready time seems wrong
 
-This is the most common issue—and it almost always comes down to calibration.
+This is the most common issue - and it almost always comes down to calibration.
 
 **Understanding the math:**
 
@@ -872,12 +884,12 @@ If any of these is wrong, the prediction will be wrong.
 **Symptom: Sleep-ready time is too late (app is too conservative)**
 - Your actual half-life is shorter than the app thinks
 - Solution: Reduce half-life setting (try 4 hours instead of 5)
-- Or: You might tolerate more caffeine than the app assumes—increase sleep threshold
+- Or: You might tolerate more caffeine than the app assumes - increase sleep threshold
 
 **Symptom: Sleep-ready time is too early (you can't actually sleep then)**
 - Your actual half-life is longer than the app thinks
 - Solution: Increase half-life setting (try 6 hours instead of 5)
-- Or: You're more caffeine-sensitive—decrease sleep threshold
+- Or: You're more caffeine-sensitive - decrease sleep threshold
 
 **The nuclear option:** Run the Personal Metabolism Assistant from scratch. It recalibrates everything based on fresh self-assessment.
 
@@ -909,7 +921,7 @@ The curve is a visualization of exponential decay. If it looks wrong, something 
 **Starting caffeine seems way too high:**
 - You may have duplicate entries (same drink logged twice)
 - Check History for duplicate timestamps
-- Or: HealthKit imported duplicates—review imported entries
+- Or: Apple Health imported duplicates - review imported entries
 
 **Curve doesn't match what you drank:**
 - Drink caffeine amounts may be wrong in your custom beverages
@@ -1020,7 +1032,7 @@ Try to complete logging before 11 PM. This builds in a buffer for timezone confu
 
 ### Why is everyone's caffeine metabolism different?
 
-In 1962, researchers first identified the CYP1A2 enzyme—and opened a window into understanding why your friend can drink espresso at 9 PM and sleep like a baby while you're staring at the ceiling.
+In 1962, researchers first identified the CYP1A2 enzyme - and opened a window into understanding why your friend can drink espresso at 9 PM and sleep like a baby while you're staring at the ceiling.
 
 **The genetic lottery:**
 
@@ -1082,13 +1094,13 @@ Your personal limit might be different based on:
 
 **The Mindful Coffee approach:**
 
-Rather than blindly following a number, use Sleep Correlation data to find YOUR threshold—the amount above which your sleep measurably suffers. That's your personal "safe" limit.
+Rather than blindly following a number, use Sleep Correlation data to find YOUR threshold - the amount above which your sleep measurably suffers. That's your personal "safe" limit.
 
 For many people, it's not about total milligrams but about timing. 200mg at 6 AM might be fine; 200mg at 2 PM might not be.
 
 ### How accurate is the app?
 
-Honesty time: Mindful Coffee is a model, and all models are wrong—but some are useful.
+Honesty time: Mindful Coffee is a model, and all models are wrong - but some are useful.
 
 **What the app does well:**
 
@@ -1123,7 +1135,7 @@ The more you calibrate it (Personal Metabolism Assistant, reviewing predictions 
 
 ### Should I quit caffeine completely?
 
-Probably not—unless you have a specific medical reason.
+Probably not - unless you have a specific medical reason.
 
 **The case FOR caffeine (in moderation):**
 
@@ -1146,7 +1158,7 @@ Research consistently shows cognitive and health benefits:
 
 **The Mindful Coffee philosophy:**
 
-The goal isn't abstinence—it's **intentionality**.
+The goal isn't abstinence - it's **intentionality**.
 
 | Mindless Caffeine | Mindful Caffeine |
 |-------------------|------------------|
@@ -1199,19 +1211,23 @@ Add your specific beverages with accurate caffeine values. The app comes with co
 
 Open the **Me** tab and tap **Restore Purchases** in the first section, below **Link Organization Subscription**. The app asks the App Store for earlier purchases on your Apple Account and then shows **Purchases Restored**, **Nothing to Restore** or **Restore Failed**. Make sure you are signed in with the Apple Account you used for the purchase.
 
+### How does Organization Access work?
+
+If your company, university or team participates in Organization Access, open the **Me** tab and choose **Organization Access**. Enter the organization code you received (and optional organization name) to unlock Pro features on your device - no personal account and no third-party SDKs required.
+
 ### How does this app respect my privacy?
 
 In an era of surveillance capitalism, we took a different path.
 
 **Architectural privacy:**
 
-Mindful Coffee is designed so that collecting your data isn't just against our policy—it's technically impossible.
+Mindful Coffee is designed so that collecting your data isn't just against our policy - it's technically impossible.
 
 | Data Type | Where It Lives | Who Can Access |
 |-----------|----------------|----------------|
 | Your consumption logs | On your device, or in your own iCloud if you turn on sync (off by default) | Only you |
 | Your settings | On your device only | Only you |
-| HealthKit data | Apple's encrypted silo | Apps you permit |
+| Apple Health data | Apple's encrypted storage | Apps you permit |
 | Analytics | Doesn't exist | Nobody |
 | User accounts | Don't exist | N/A |
 
@@ -1222,17 +1238,17 @@ Mindful Coffee is designed so that collecting your data isn't just against our p
 - A data breach can't expose what was never collected
 - You can delete everything by deleting the app
 
-**HealthKit specifics:**
+**Apple Health specifics:**
 
-When you grant HealthKit access, you're granting access to Apple's encrypted health database on your device. This data is protected by iOS at a system level—separate from regular app data, encrypted at rest, and controlled by you.
+When you grant Apple Health access, you're granting access to Apple's encrypted health database on your device. This data is protected by iOS at a system level - separate from regular app data, encrypted at rest, and controlled by you.
 
 **Export = ownership:**
 
-You can export all your data to CSV anytime. This is YOUR data. Take it anywhere, analyze it, delete it, share it with a doctor—whatever you want.
+You can export all your data to CSV anytime. This is YOUR data. Take it anywhere, analyze it, delete it, share it with a doctor - whatever you want.
 
 **No ads, ever:**
 
-Ad-supported apps are incentivized to track you (more data = better ad targeting). We use a straightforward premium model instead. You pay for Pro features; we provide them. Purchases are processed by Apple and RevenueCat; RevenueCat never receives your caffeine log or health data.
+Ad-supported apps are incentivized to track you (more data = better ad targeting). We use a straightforward premium model instead. You pay for Pro features; we provide them. All purchases are handled directly by Apple through the App Store, with zero third-party SDKs.
 
 **Our privacy promise:**
 

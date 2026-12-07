@@ -65,7 +65,7 @@ Bryggdagbok, Bryggguide, smarta förslag och brygganalys är **Pro-funktioner**.
 
 ### Hur ställer jag in komplikationerna på Apple Watch?
 
-Mindful Coffee har två **WidgetKit-komplikationer** för watchOS:
+Mindful Coffee har två **Apple Watch-komplikationer** för watchOS:
 
 - **Koffein nu**: din aktuella koffeinnivå i en blick.
 - **Läggtidsprognos**: när du är redo att sova utifrån ditt nuvarande intag.
@@ -296,6 +296,10 @@ Att komma igång tar bara några sekunder:
 **Klart!** Appen räknar direkt ut dina koffeinnivåer, uppdaterar nedbrytningskurvan och förutsäger när du är redo att sova.
 
 **Proffstips:** Appen lär sig av dina vanor. Dryckerna sorteras automatiskt efter ”Senast använd” eller ”Mest använd”, så att dina favoriter hamnar högst upp med tiden.
+
+### Kan jag beräkna koffein utifrån gram kaffebönor eller lösviktste?
+
+Ja. När du loggar en dryck eller skapar en egen dryck öppnar du den grambaserade koffeinkalkylatorn, väljer **Kaffebönor** eller **Lösviktste**, ställer in sort och bryggmetod och anger vikten i gram. Mindful Coffee uppskattar koffeinet och fyller i det med ett tryck.
 
 ### Vad ska jag ställa in som läggtid?
 
@@ -556,6 +560,10 @@ Din koffeinmetabolism är inte fast. Kör assistenten igen om:
 
 **Vetenskapen:** Din metabolism styrs främst av enzymet CYP1A2 i levern. Genetiska variationer i det här enzymet ger upphov till ”snabba metaboliserare” (halveringstid på 3-4 timmar) och ”långsamma metaboliserare” (6-7 timmar eller längre). Assistenten hjälper dig att ta reda på vilken typ du är.
 
+### Innehåller ämnesomsättningskalibreringen nikotinfaktor och en daglig gränsrekommendation? (Pro)
+
+Ja. Den personliga metabolism-assistenten innehåller en valfri rök- och nikotinfaktor - eftersom tobaksrök påskyndar nedbrytningen av koffein - och räknar fram en personlig rekommendation för daglig koffeingräns (inom allmänna riktlinjer på upp till 400 mg/dag) som du tillämpar med ett tryck.
+
 ### Vad innebär modellering av kortisolrytm? (Pro)
 
 År 2007 upptäckte forskaren Steven Miller vid Uniformed Services University i Bethesda något som går emot intuitionen: att dricka kaffe direkt när du vaknar kan vara slöseri med koffein.
@@ -777,9 +785,9 @@ Den aktiva pulsen går upp av hundra olika skäl (träning, trappor, stress). Vi
 
 **Pro-funktion:** Korrelationsanalysen för vilopuls är en Pro-funktion. Sömnkorrelation ingår för alla.
 
-### Hur fungerar HealthKit-integrationen? (Pro)
+### Hur fungerar integrationen med Apple Hälsa? (Pro)
 
-Apples HealthKit är det centrala nervsystemet för hälsodata på iPhone. Mindful Coffee ansluter till det för ett dataflöde i båda riktningarna.
+Apple Hälsa samlar dina hälsodata på iPhone. Mindful Coffee ansluter i båda riktningarna.
 
 **Alla sätt att logga bidrar till samma helhetsbild.** Drycker som loggas i appen, i Bryggdagboken, på Apple Watch, importeras från Apple Hälsa eller läses in via CSV hamnar alla i en och samma datamängd. Dina diagram, widgets, komplikationer och korrelationer läser från den enda källan, så det spelar ingen roll var du loggade något.
 
@@ -805,7 +813,7 @@ Varje dryck du loggar skapar en post med tidsstämpel i Apple Hälsa. Det inneb�
 
 **Ekosystemets magi:**
 
-Eftersom Mindful Coffee skriver till HealthKit kan du:
+Eftersom Mindful Coffee skriver till Apple Hälsa kan du:
 - Se koffeinet i dina komplikationer på Apple Watch
 - Granska koffeinet i Hälsa-appen tillsammans med andra mätvärden
 - Exportera via den inbyggda exportfunktionen i Apple Hälsa
@@ -813,7 +821,11 @@ Eftersom Mindful Coffee skriver till HealthKit kan du:
 
 **Integritetsarkitektur:**
 
-HealthKit-data stannar i Apples krypterade silo på din enhet. Mindful Coffee kommer bara åt det du uttryckligen tillåter, och Apple upprätthåller de här gränserna på operativsystemsnivå. Vi skulle inte kunna läsa din puls ens om vi ville, eftersom du inte har gett den behörigheten.
+Data från Apple Hälsa stannar i Apples krypterade lagring på din enhet. Mindful Coffee kommer bara åt det du uttryckligen tillåter, och Apple upprätthåller de här gränserna på operativsystemsnivå. Vi skulle inte kunna läsa din puls ens om vi ville, eftersom du inte har gett den behörigheten.
+
+### Kan jag lägga till en humörincheckning på drycker importerade från Apple Hälsa?
+
+Ja. Öppna valfri dryck som synkats från Apple Hälsa - direkt från **Idag** eller **Historik** - för att lägga till en snabb humörincheckning precis som för dina övriga drycker.
 
 ### Hur fungerar CSV-import och -export? (Pro)
 
@@ -911,7 +923,7 @@ Kurvan är en visualisering av exponentiell avklingning. Om den ser fel ut är n
 **Startnivån för koffein verkar alldeles för hög:**
 - Du kan ha dubbletter (samma dryck loggad två gånger)
 - Leta efter dubblerade tidsstämplar i Historik
-- Eller: HealthKit har importerat dubbletter, så gå igenom de importerade posterna
+- Eller: Apple Hälsa har importerat dubbletter, så gå igenom de importerade posterna
 
 **Kurvan stämmer inte med vad du har druckit:**
 - Koffeinmängderna i dina egna drycker kan vara fel
@@ -1201,6 +1213,10 @@ Lägg till just dina drycker med korrekta koffeinvärden. Appen levereras med va
 
 Öppna fliken **Jag** och tryck på **Återställ köp** i första avsnittet, under **Koppla organisationsprenumeration**. Appen frågar App Store efter tidigare köp på ditt Apple-konto och visar sedan **Köp återställda**, **Inget att återställa** eller **Återställningen misslyckades**. Se till att du är inloggad med det Apple-konto som du använde vid köpet.
 
+### Hur fungerar Organisationsåtkomst?
+
+Om ditt företag, universitet eller team erbjuder Organisationsåtkomst öppnar du fliken **Jag** och väljer **Organisationsåtkomst**. Ange organisationskoden du fått (och valfritt organisationsnamn) för att låsa upp Pro på din enhet - inget personligt konto och inga tredjeparts-SDK:er krävs.
+
 ### Hur respekterar appen min integritet?
 
 I övervakningskapitalismens tidevarv valde vi en annan väg.
@@ -1213,7 +1229,7 @@ Mindful Coffee är utformad så att det inte bara strider mot vår policy att sa
 |-----------|----------------|----------------|
 | Dina konsumtionsloggar | På din enhet, eller i ditt eget iCloud om du slår på synkning (av som standard) | Bara du |
 | Dina inställningar | Bara på din enhet | Bara du |
-| HealthKit-data | Apples krypterade silo | Appar som du ger tillåtelse |
+| Apple Hälsa-data | Apples krypterade lagring | Appar som du ger tillåtelse |
 | Analysdata | Finns inte | Ingen |
 | Användarkonton | Finns inte | Ej tillämpligt |
 
@@ -1224,9 +1240,9 @@ Mindful Coffee är utformad så att det inte bara strider mot vår policy att sa
 - Ett dataintrång kan inte avslöja något som aldrig samlats in
 - Du kan radera allt genom att radera appen
 
-**Mer om HealthKit:**
+**Mer om Apple Hälsa:**
 
-När du ger åtkomst till HealthKit ger du åtkomst till Apples krypterade hälsodatabas på din enhet. Den här datan skyddas av iOS på systemnivå: den är skild från vanlig appdata, krypterad i vila och kontrolleras av dig.
+När du ger åtkomst till Apple Hälsa ger du åtkomst till Apples krypterade hälsodatabas på din enhet. Den här datan skyddas av iOS på systemnivå: den är skild från vanlig appdata, krypterad i vila och kontrolleras av dig.
 
 **Export = ägande:**
 
@@ -1234,7 +1250,7 @@ Du kan exportera all din data till CSV när som helst. Det är DIN data. Ta med 
 
 **Aldrig några annonser:**
 
-Annonsfinansierade appar har incitament att spåra dig (mer data = bättre annonsmålgruppering). Vi använder i stället en enkel premiummodell. Du betalar för Pro-funktionerna, vi tillhandahåller dem. Köp hanteras av Apple och RevenueCat; RevenueCat får aldrig din koffeinlogg eller dina hälsodata.
+Annonsfinansierade appar har incitament att spåra dig (mer data = bättre annonsmålgruppering). Vi använder i stället en enkel premiummodell. Du betalar för Pro-funktionerna, vi tillhandahåller dem. Alla köp hanteras direkt av Apple via App Store, helt utan tredjeparts-SDK:er.
 
 **Vårt integritetslöfte:**
 

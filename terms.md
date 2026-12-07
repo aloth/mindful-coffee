@@ -1,6 +1,6 @@
 # Terms of Use for Mindful Coffee
 
-_Last updated: May 27, 2025_
+_Last updated: December 7, 2026_
 
 Please read these Terms of Use ("Terms", "Terms of Use") carefully before using the Mindful Coffee mobile application (the "App" or "Service") operated by Alexander Loth ("us", "we", or "our").
 
@@ -12,7 +12,7 @@ By accessing or using the App, you agree to be bound by these Terms. If you disa
 By downloading, accessing, or using Mindful Coffee, you signify your agreement to these Terms of Use and our Privacy Policy (available at https://github.com/aloth/mindful-coffee/blob/main/privacy_policy.md). If you do not agree to these terms, please do not use the App.
 
 ## 2. Description of Service
-Mindful Coffee is a mobile application designed to help users track their caffeine intake, understand its potential impact on their energy levels and sleep, and make informed choices. The App offers both free and premium features. Premium features ("Pro Features") may be available through in-app purchases, including subscriptions or a one-time purchase, managed via Apple's In-App Purchase system and facilitated by **RevenueCat**.
+Mindful Coffee is a mobile application designed to help users track their caffeine intake, understand its potential impact on their energy levels and sleep, and make informed choices. The App offers both free and premium features. Premium features ("Pro Features") may be available through in-app purchases, including subscriptions or a one-time purchase handled directly via Apple's App Store, or through Organization Access using an organization code.
 
 ## 3. Use of the App
 Mindful Coffee is intended for personal, non-commercial use to track and understand caffeine consumption. You agree to use the App responsibly and not to:
@@ -28,16 +28,16 @@ The App may offer Pro Features through auto-renewing subscriptions or a one-time
 -   **Payment:** Payments will be charged to your Apple ID account at the confirmation of purchase.
 -   **Subscription Management:** Subscriptions automatically renew unless auto-renew is turned off at least 24 hours before the end of the current period. Your account will be charged for renewal within 24 hours prior to the end of the current period. You can manage and cancel your subscriptions by going to your App Store account settings after purchase.
 -   **Free Trials:** Any unused portion of a free trial period, if offered, will be forfeited when you purchase a subscription.
--   **RevenueCat:** We use RevenueCat to manage in-app subscriptions and purchases. RevenueCat processes your subscription status and purchase history to enable Pro Features within the App. Your interactions with RevenueCat are subject to their terms and privacy policy, in addition to Apple's.
+-   **Organization Access:** Participating organizations may provide an access code to unlock Pro Features without a personal account. Access remains subject to the organization's grant terms.
 -   **Changes to Price and Subscription Plans:** We reserve the right to change our subscription plans or adjust pricing for our Service or any components thereof in any manner and at any time as we may determine in our sole and absolute discretion. Except as otherwise expressly provided for in these Terms, any price changes or changes to your subscription plan will take effect following notice to you.
 
 ## 5. Data and Privacy
 Your privacy is important to us. As detailed in our Privacy Policy (https://github.com/aloth/mindful-coffee/blob/main/privacy_policy.md):
--   Mindful Coffee is designed to store your consumption data locally on your device using SwiftData.
+-   Mindful Coffee is designed to store your consumption data locally on your device, with optional private iCloud sync.
 -   We do not collect personally identifiable information unless explicitly provided by you (e.g., for support).
--   The App may integrate with **Apple Health (HealthKit)** if you grant permission. Data sharing with HealthKit is governed by Apple's privacy policies and HealthKit terms. You control what data is shared.
--   All calculations, analysis, and any machine learning routines run entirely locally on your device and are never shared or sent to a server by Mindful Coffee.
--   For managing subscriptions and validating purchases of Pro Features, anonymous identifiers may be shared with RevenueCat as described in their privacy policy.
+-   The App may integrate with **Apple Health** if you grant permission. Data sharing with Apple Health is governed by Apple's privacy policies and terms. You control what data is shared.
+-   All calculations, analysis, and on-device intelligence routines run entirely locally on your device and are never shared or sent to a server by Mindful Coffee.
+-   All in-app purchases and subscriptions are handled directly by Apple through the App Store, with zero third-party SDKs.
 
 ## 6. Disclaimers and No Medical Advice
 -   Mindful Coffee provides estimates, visualizations, and informational content based on general scientific understanding of caffeine metabolism and user-provided inputs. **It does not offer medical advice, diagnosis, or treatment.**

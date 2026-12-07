@@ -12,22 +12,22 @@
 
 **[mindfulcoffee.alexloth.com](https://mindfulcoffee.alexloth.com/)** · **[Privacy Policy](https://mindfulcoffee.alexloth.com/privacy.html)**
 
-**Brew better. Sleep smarter.**
+**Enjoy every cup. Sleep deeply tonight.**
 
-Mindful Coffee is the only iOS app that joins a full **Brew Journal** with a personal-metabolism caffeine model and on-device sleep prediction. Log every espresso, V60, AeroPress, Chemex, cold brew, matcha or tea, see exactly when caffeine will clear your system, and understand your body's natural cortisol rhythm. Built with Apple's **Liquid Glass** design language. Part of the **Mindful Apps** family, alongside [Mindful Body](https://github.com/aloth/mindful-body).
+Mindful Coffee brings together a full **Brew Journal**, personal caffeine modeling, and on-device sleep prediction in one calm app. Log espresso, V60, AeroPress, Chemex, cold brew, matcha or tea, see when caffeine clears before bedtime, and follow your body's natural cortisol rhythm. Designed for iPhone, iPad, Apple Watch and Mac, alongside [Mindful Body](https://github.com/aloth/mindful-body).
 
 [![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/mindful-coffee-tracks-caffeine/id6742878005?platform=iphone)
 
 ## Highlights
 
 ### ☕ Brew Journal
-Espresso, V60, AeroPress, Chemex, French press, moka, cold brew, plus tea, matcha and Gong Fu. Capture grind, dose, ratio, time, temperature and rating in one elegant flow. Built-in recipes, smart suggestions to dial in faster, brew analytics to find your best cup. A new brew starts from your last brew of the same method, dose, ratio and water (or yield) calculate each other, and the stopwatch keeps running while you scroll and saves the bloom or pre-infusion time with one tap.
+Espresso, V60, AeroPress, Chemex, French press, moka, cold brew, plus tea, matcha and Gong Fu. Capture grind, dose, ratio, time, temperature and rating in one calm flow, or weigh coffee beans and loose-leaf tea in grams to estimate caffeine right while logging. Built-in recipes, smart suggestions from your own past brews, auto-linked dose/ratio/yield math, and a live stopwatch that saves bloom or pre-infusion time with one tap.
 
 ### 🧬 Cortisol & Caffeine Model
-A personal half-life model predicts when caffeine clears your system and when your body is ready for sleep. The cortisol-rhythm view shows your natural energy curve so you can time coffee for the windows where it actually helps. Your typical wake time is derived automatically from Apple Health sleep data - a median across up to 14 nights, not a single morning - so the timing advice fits your real rhythm without any setup.
+A personal half-life model predicts when caffeine clears your system and when your body is ready for restful sleep. Metabolism calibration includes an optional nicotine factor and a personalized daily limit recommendation you can apply in one tap. Your typical wake time is derived automatically from Apple Health sleep data - a median across up to 14 nights - so cortisol timing advice fits your real rhythm without setup.
 
 ### ❤️ Body Insights from Apple Health
-Cross-reference your caffeine intake with how your body actually responds. Sleep Correlation shows the duration impact of different daily intake levels. Resting Heart Rate Correlation (Pro) reveals whether more coffee nudges your cardiovascular baseline.
+See how your caffeine habits relate to how your body actually feels and rests. Sleep Correlation shows how daily intake connects to sleep duration, Resting Heart Rate Correlation (Pro) tracks your cardiovascular baseline, and mood check-ins let you record how drinks make you feel - including entries imported from Apple Health.
 
 ### ⌚ Apple Watch, Siri & Control Center
 Caffeine Now and Bedtime Prognosis complications on every modern watch face. Tap a complication to log your default drink in one screen. "Hey Siri, log a coffee" works without opening the app. Cortisol-window alerts nudge you at the right moments. On iOS 18 and later, the Log Coffee control in Control Center logs your default drink with one tap.
@@ -35,11 +35,11 @@ Caffeine Now and Bedtime Prognosis complications on every modern watch face. Tap
 ### 🤖 AI Insights, Fully On-Device
 Apple Intelligence powers personalized caffeine commentary that adapts to your energy levels, time of day, and sleep patterns. The AI research foundation is the [JudgeGPT project](https://github.com/aloth/JudgeGPT). Nothing leaves your device.
 
-### 🖥️ Adaptive Bento Layouts for iPhone Duo, iPad & Mac
-Multi-column Bento dashboards designed for iPhone Duo, iPad, and Apple Silicon Mac across Today, Body, Log, Brew Journal, History, and Settings. Wide Today layouts expand with a Sleep Impact snapshot and a 7-day caffeine consistency chart right below your decay curve, while Body & Sleep pairs monthly sleep correlation with a companion Resting Heart Rate split view.
+### 🖥️ Adaptive Layouts for iPhone Duo, iPad & Mac
+Thoughtfully tailored multi-column dashboards for iPhone Duo, iPad, and Apple Silicon Mac across Today, Body, Log, Brew Journal, History, and Settings. Wide Today layouts pair your live decay curve with a Sleep Impact snapshot and a 7-day consistency chart, while Body & Sleep places monthly sleep correlation beside Resting Heart Rate in a split view.
 
 ### 🔒 Apple Integration & Privacy
-HealthKit sync writes caffeine to Apple Health and reads sleep and resting heart rate. Optional iCloud sync across iPhone, iPad and Mac through your own private iCloud. CSV export for full data ownership. All calculations and AI run locally. No account, no ads, no tracking, no third-party analytics; purchases are processed by Apple and RevenueCat.
+Apple Health sync writes caffeine to Apple Health and reads sleep and resting heart rate. Optional iCloud sync keeps iPhone, iPad and Mac up to date through your own private iCloud, and CSV export keeps your data yours. All calculations and AI run locally. No account, no ads, no tracking, and zero third-party SDKs - purchases are handled directly by Apple, and Organization Access unlocks Pro with a simple organization code.
 
 ## Pro Features
 
@@ -49,7 +49,7 @@ HealthKit sync writes caffeine to Apple Health and reads sleep and resting heart
 | Resting HR Correlation Analysis | Pro |
 | AI Insights (Apple Intelligence) | Pro |
 | Widget Customization | Pro |
-| HealthKit two-way sync & CSV import/export | Pro |
+| Apple Health two-way sync, mood check-ins & CSV import/export | Pro |
 | Caffeine + cortisol tracking, sleep prediction, sleep correlation, widgets, watch complications, Siri | Free |
 
 *AI Insights require iPhone 15 Pro or 16 series, iPad Air/Pro with M1+, iPad mini with A17 Pro, or Mac with Apple Silicon, running iOS 18.1+ / iPadOS 18.1+ / macOS 15.1+.*
@@ -79,7 +79,7 @@ See how caffeine intake correlates with sleep duration and resting heart rate fr
 <td width="50%">
 
 ### Quick Logging with Smart Predictions
-Log coffee, tea or energy drinks instantly. See real-time predictions of how each beverage will affect your sleep. Tap an entry in History to edit it, or undo a log right after.
+Log coffee, tea or energy drinks in a tap, or weigh coffee beans and loose-leaf tea in grams for a quick caffeine estimate. Preview how each drink affects tonight's sleep, edit any entry in History, or undo right after.
 
 <img src="screenshots/coffee-tea-caffeine-logging-interface-smart-predictions.png" alt="Quick caffeine logging interface with beverage icons, caffeine amounts, and smart sleep impact predictions" width="400"/>
 
@@ -87,7 +87,7 @@ Log coffee, tea or energy drinks instantly. See real-time predictions of how eac
 <td width="50%">
 
 ### Personal Metabolism Calibration
-Tune sensitivity, half-life, sleep thresholds and cortisol parameters for tracking that matches your body.
+Tailor sensitivity, half-life, optional nicotine factor, daily limit recommendation, sleep thresholds and cortisol parameters to match your body.
 
 <img src="screenshots/cortisol-rhythm-settings-personal-metabolism-assistant.png" alt="Personal metabolism assistant and cortisol rhythm customization settings for precise caffeine tracking" width="400"/>
 
@@ -104,10 +104,10 @@ Multi-column Today view pairing the live caffeine decay curve with quick logging
 </td>
 <td width="50%">
 
-### iPad 13" & Mac Bento Dashboard
+### iPad 13" & Mac Dashboard
 Expanded Today view with Sleep Impact and 7-Day Consistency cards below your caffeine curve.
 
-<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee 6.5 on iPad 13-inch showing expanded Today Bento cards with Sleep Impact and 7-Day Consistency" width="400"/>
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Coffee on iPad 13-inch showing expanded Today dashboard with Sleep Impact and 7-Day Consistency" width="400"/>
 
 </td>
 </tr>
@@ -115,7 +115,7 @@ Expanded Today view with Sleep Impact and 7-Day Consistency cards below your caf
 
 ## Privacy First
 
-Your data stays on your device or syncs securely via your personal iCloud. All consumption data is stored locally with SwiftData, HealthKit access requires explicit permission, and **all calculations, analysis and AI insights run entirely on-device**. Your caffeine log and health data are never sent to us or to any third party.
+Your data stays on your device or syncs securely via your personal iCloud. Everything is stored locally on your device, Apple Health access requires explicit permission, and **all calculations, analysis and AI insights run entirely on-device** with zero third-party SDKs. Your caffeine log and health data are never sent to us or to any third party.
 
 Read the full [Privacy Policy](https://github.com/aloth/mindful-coffee/blob/main/privacy_policy.md).
 

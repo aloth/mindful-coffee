@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy - Mindful Coffee</title>
-<meta name="description" content="Privacy Policy for Mindful Coffee: on-device caffeine tracker and brew journal with optional Apple Health and private iCloud sync. Zero ads or third-party analytics.">
+<meta name="description" content="Privacy Policy for Mindful Coffee: on-device caffeine tracker and brew journal with optional Apple Health and private iCloud sync. Zero ads, zero third-party SDKs.">
 <link rel="canonical" href="https://mindfulcoffee.alexloth.com/privacy.html">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -37,40 +37,41 @@ footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--border);font-
   </div>
 
   <h1>Privacy Policy</h1>
-  <p class="updated">Effective Date: November 4, 2026</p>
+  <p class="updated">Effective Date: December 7, 2026</p>
 
   <div class="callout">
-    Your caffeine log, brew journal, settings, and Apple Health data stay on your device or in your own private iCloud database. There is no account, no advertising, no tracking, and no third-party analytics. This website sets zero cookies.
+    Your caffeine log, brew journal, mood check-ins, settings, and Apple Health data stay on your device or in your own private iCloud database. There is no account, no advertising, no tracking, and no third-party SDKs. All purchases are handled directly by Apple. This website sets zero cookies.
   </div>
 
   <h2>Summary</h2>
   <ul>
-    <li>Your caffeine log, brew journal, settings, and the Apple Health data the App reads stay on your device, or in your own private iCloud database if you turn on iCloud sync.</li>
-    <li>There is no account, no advertising, no tracking, and no third-party analytics in the App.</li>
-    <li>The App contacts three services, none of which receives your caffeine log or health data: RevenueCat (purchases), a Firebase Cloud Function (only when you redeem an organization code), and our offer server (to show a current offer in Settings).</li>
+    <li>Your caffeine log, brew journal, mood check-ins, settings, and the Apple Health data the App reads stay on your device, or in your own private iCloud database if you turn on iCloud sync.</li>
+    <li>There is no account, no advertising, no tracking, no third-party analytics, and no third-party SDKs in the App.</li>
+    <li>All in-app purchases and subscriptions are handled directly by Apple through the App Store.</li>
+    <li>The App contacts our own server only in two optional situations, neither of which receives your caffeine log or health data: when you redeem an organization access code (to verify the code) and when you open Settings (to check for a current offer badge).</li>
   </ul>
 
   <h2>1. Information We Collect</h2>
   <h3>1.1. Data You Provide and Store on Your Device</h3>
-  <p>All data you enter into the App - caffeine logs, drinks, brew journal entries, recipes, notes, and personal settings - is <strong>stored on your device using SwiftData</strong>. Widgets and the Apple Watch app use a shared container on your device. AI Insights use Apple Intelligence (Foundation Models) on device and never send your data to third-party AI services.</p>
+  <p>All data you enter into the App - caffeine logs, drinks, brew journal entries, recipes, mood check-ins, notes, and personal settings - is <strong>stored locally on your device</strong>. Widgets and the Apple Watch app use a shared container on your device. AI Insights use Apple Intelligence on device and never send your data to third-party AI services.</p>
 
   <h3>1.2. iCloud Sync (Optional, Off by Default)</h3>
-  <p>If you turn on iCloud sync in Settings, your App data syncs through Apple's CloudKit to the <strong>private database of your own iCloud account</strong>. We cannot access your private iCloud database.</p>
+  <p>If you turn on iCloud sync in Settings, your App data syncs through Apple iCloud to the <strong>private database of your own iCloud account</strong>. We cannot access your private iCloud database.</p>
 
   <h3>1.3. Apple Health Integration (Optional)</h3>
-  <p>With your explicit permission, the App integrates with Apple Health (HealthKit). The App reads dietary caffeine (optional), sleep analysis, resting heart rate, and workouts for on-device correlations, and writes only dietary caffeine samples for logged drinks (optional). Health data stays on device and is never sent to us, RevenueCat, Firebase, or any third party.</p>
+  <p>With your explicit permission, the App integrates with Apple Health. The App reads dietary caffeine (optional), sleep analysis, resting heart rate, and workouts for on-device correlations, and writes only dietary caffeine samples for logged drinks (optional). Health data stays on device and is never sent to us or any third party.</p>
 
-  <h3>1.4. In-App Purchases (RevenueCat)</h3>
-  <p>To validate purchases and manage subscriptions, we use <strong>RevenueCat</strong> with an anonymous app user ID not linked to your name, email, or Apple Account. RevenueCat never receives your caffeine log, brew journal, or health data. See <a href="https://www.revenuecat.com/privacy">RevenueCat's Privacy Policy</a>.</p>
+  <h3>1.4. In-App Purchases (Apple App Store)</h3>
+  <p>All in-app purchases and subscriptions are processed directly by <strong>Apple</strong> through the App Store. We do not use third-party purchase SDKs, and we never see or store your payment details or Apple Account credentials.</p>
 
-  <h3>1.5. Organization Codes (Firebase Cloud Functions)</h3>
-  <p>Only when you redeem an organization access code, the App sends the organization name, code, and anonymous RevenueCat user ID to a Google Firebase Cloud Function to verify access. Firebase Analytics and ads are not included.</p>
+  <h3>1.5. Organization Access Codes (Only When You Redeem a Code)</h3>
+  <p>Only when you redeem an organization access code, the App sends the app identifier, optional organization name, access code, and a random app-local installation identifier over encrypted HTTPS to our own server to verify access. No personal account, caffeine log, or health data is sent, and no third-party SDKs are used.</p>
 
   <h3>1.6. Offer Badge</h3>
-  <p>When you open Settings, the App may check our server (gutscheinhub.de) for a current offer badge using only the app identifier, app version, and purchase tier - with no personal or device identifier and no app data.</p>
+  <p>When you open Settings, the App may check our server (gutscheinhub.de) for a current offer badge using only the app identifier, app version, purchase tier, and non-identifying sibling-app offer preferences - with no personal or device identifier and no app data.</p>
 
   <h3>1.7. No Tracking, No Advertising, No Analytics</h3>
-  <p>The App contains no advertising, no third-party analytics, and no attribution or tracking SDK, and does not access the IDFA.</p>
+  <p>The App contains no advertising, no third-party analytics, no attribution or tracking SDK, and no third-party SDKs of any kind, and does not access the IDFA.</p>
 
   <h2>2. Your Rights &amp; Data Deletion</h2>
   <ul>

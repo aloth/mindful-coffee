@@ -14,7 +14,7 @@ Ce guide vous aidera à comprendre la science fascinante de la caféine et à ti
 
 ### C'est quoi le Journal de café ?
 
-Le **Journal de café** est une fonction Pro qui vous permet de loguer chaque tasse préparée à la maison ou prise dehors : espresso, V60, AeroPress, Chemex, French press, moka, cold brew, plus thé, matcha et sessions Gong Fu. Pour chaque extraction vous pouvez capturer **mouture, dose, ratio d'eau, temps, température, pression, pré-infusion, eau de bloom, TDS et une note de 1 à 5**. Au fil du temps, vous construisez un historique cherchable de ce qui marche — pour reproduire vos meilleures tasses et oublier les mauvaises. Une nouvelle extraction reprend votre dernière extraction de la même méthode, la dose, le ratio et l'eau (ou le rendement) se calculent mutuellement, et le chronomètre continue de tourner pendant que vous faites défiler l'écran et enregistre le temps de bloom ou de pré-infusion d'un seul toucher.
+Le **Journal de café** est une fonction Pro qui vous permet de loguer chaque tasse préparée à la maison ou prise dehors : espresso, V60, AeroPress, Chemex, French press, moka, cold brew, plus thé, matcha et sessions Gong Fu. Pour chaque extraction vous pouvez capturer **mouture, dose, ratio d'eau, temps, température, pression, pré-infusion, eau de bloom, TDS et une note de 1 à 5**. Au fil du temps, vous construisez un historique cherchable de ce qui marche - pour reproduire vos meilleures tasses et oublier les mauvaises. Une nouvelle extraction reprend votre dernière extraction de la même méthode, la dose, le ratio et l'eau (ou le rendement) se calculent mutuellement, et le chronomètre continue de tourner pendant que vous faites défiler l'écran et enregistre le temps de bloom ou de pré-infusion d'un seul toucher.
 
 ### Quelles méthodes d'extraction sont supportées ?
 
@@ -32,11 +32,11 @@ Mindful Coffee prend en charge nativement :
 - **Matcha**
 - **Gong Fu cha**
 
-Chaque méthode n'affiche que les paramètres pertinents — pas de champs inutiles.
+Chaque méthode n'affiche que les paramètres pertinents - pas de champs inutiles.
 
 ### C'est quoi le Guide d'extraction ?
 
-Le **Guide d'extraction** est une bibliothèque de recettes de départ pour chaque méthode, intégrée à l'app. Touchez une recette pour pré-remplir le log, puis ajustez. Avec le temps, vos propres recettes apparaissent dans **Mes recettes** à côté du Guide — vos favorites sont toujours à un tap.
+Le **Guide d'extraction** est une bibliothèque de recettes de départ pour chaque méthode, intégrée à l'app. Touchez une recette pour pré-remplir le log, puis ajustez. Avec le temps, vos propres recettes apparaissent dans **Mes recettes** à côté du Guide - vos favorites sont toujours à un tap.
 
 ### C'est quoi les Suggestions intelligentes ?
 
@@ -51,11 +51,11 @@ L'app estime la caféine par tasse selon :
 - Le **temps d'infusion** (plus long = plus de caféine extraite)
 - La **méthode** (Gong Fu utilise plus de feuille avec des infusions courtes ; le matcha incorpore la feuille entière)
 
-Le matcha est spécial car vous consommez la feuille entière, pas seulement l'infusion — 1 g de matcha peut rivaliser avec un petit espresso. L'app en tient compte automatiquement.
+Le matcha est spécial car vous consommez la feuille entière, pas seulement l'infusion - 1 g de matcha peut rivaliser avec un petit espresso. L'app en tient compte automatiquement.
 
 ### Le Journal de café se synchronise-t-il entre mes appareils ?
 
-Oui — les entrées et recettes enregistrées se synchronisent via **iCloud** avec votre log de caféine. Commencez sur l'iPhone, finissez la saisie sur l'iPad, consultez l'analyse sur le Mac.
+Oui - les entrées et recettes enregistrées se synchronisent via **iCloud** avec votre log de caféine. Commencez sur l'iPhone, finissez la saisie sur l'iPad, consultez l'analyse sur le Mac.
 
 ### Le Journal de café est-il gratuit ?
 
@@ -67,25 +67,25 @@ Le Journal de café, le Guide d'extraction, les Suggestions intelligentes et l'A
 
 ### Comment configurer les complications Apple Watch ?
 
-Mindful Coffee livre deux **complications WidgetKit** pour watchOS :
+Mindful Coffee propose deux **complications Apple Watch** pour watchOS :
 
-- **Caféine actuelle** — ton niveau de caféine actuel en un coup d’œil.
-- **Pronostic de sommeil** — quand tu seras prêt à dormir selon ta consommation actuelle.
+- **Caféine actuelle** - ton niveau de caféine actuel en un coup d’œil.
+- **Pronostic de sommeil** - quand tu seras prêt à dormir selon ta consommation actuelle.
 
 Pour les ajouter :
 
-1. Assure-toi que **l’app Mindful Coffee pour Watch est installée** — ouvre l’**app Watch sur ton iPhone** → fais défiler jusqu’à **Mindful Coffee** → touche **Installer**. Avec les appareils jumelés, l’app Watch devrait s’installer automatiquement.
+1. Assure-toi que **l’app Mindful Coffee pour Watch est installée** - ouvre l’**app Watch sur ton iPhone** → fais défiler jusqu’à **Mindful Coffee** → touche **Installer**. Avec les appareils jumelés, l’app Watch devrait s’installer automatiquement.
 2. Sur ton Apple Watch, **appuie longuement sur le cadran** à personnaliser → touche **Modifier** → fais glisser jusqu’aux **Complications**.
 3. Touche un emplacement vide, descends jusqu’à **Mindful Coffee** et choisis **Caféine actuelle** ou **Pronostic de sommeil**.
 4. Appuie sur la Digital Crown pour enregistrer.
 
-Familles prises en charge : `.accessoryCircular`, `.accessoryRectangular`, `.accessoryInline`, `.accessoryCorner` — elles fonctionnent sur Modular, Infograph et le Smart Stack.
+Familles prises en charge : `.accessoryCircular`, `.accessoryRectangular`, `.accessoryInline`, `.accessoryCorner` - elles fonctionnent sur Modular, Infograph et le Smart Stack.
 
 ### Comment enregistrer rapidement une boisson depuis ma Apple Watch ?
 
 Il suffit de **toucher la complication**. Un écran d’enregistrement s’ouvre avec ta **Boisson par défaut** déjà sélectionnée. Tourne la **Digital Crown** pour ajuster les mg, puis touche **Enregistrer**. Terminé.
 
-Si tu préfères choisir une autre boisson, l’app Mindful Coffee pour Watch fonctionne toujours — le toucher de complication est la voie express pour ta boisson par défaut.
+Si tu préfères choisir une autre boisson, l’app Mindful Coffee pour Watch fonctionne toujours - le toucher de complication est la voie express pour ta boisson par défaut.
 
 ### Mes boissons personnalisées apparaissent-elles sur l’Apple Watch ?
 
@@ -111,7 +111,7 @@ Mindful Coffee donne un **App Shortcut** à Siri au premier lancement (iOS 18+).
 - *« Dis Siri, log coffee with Mindful Coffee »*
 - *« Dis Siri, add coffee to Mindful Coffee »*
 
-Siri enregistrera instantanément ta **Boisson par défaut** sans ouvrir l’app — parfait quand tu conduis, t’entraînes ou es déjà en train de boire.
+Siri enregistrera instantanément ta **Boisson par défaut** sans ouvrir l’app - parfait quand tu conduis, t’entraînes ou es déjà en train de boire.
 
 Tu peux aussi assigner le raccourci au **Bouton Action** (iPhone 15 Pro et ultérieurs) ou à un widget écran d’accueil via l’app Raccourcis.
 
@@ -126,7 +126,7 @@ Toucher la commande enregistre votre **Boisson par défaut** (si vous n'en avez 
 Deux façons :
 
 1. **Touche le graphique de cortisol** sur l’écran Aujourd’hui. Une feuille s’ouvre avec toutes les fenêtres **Meilleure**, **OK** et **À éviter** du jour avec les heures précises. Touche les flèches pour déplier chaque section. Le commutateur en bas affiche ou masque la légende sur le graphique.
-2. Regarde les **marques ☆ sous les barres caféine** du graphique — ce sont les heures de début des meilleures fenêtres caféine du jour.
+2. Regarde les **marques ☆ sous les barres caféine** du graphique - ce sont les heures de début des meilleures fenêtres caféine du jour.
 
 ### Que sont les alertes de fenêtre de cortisol et comment les activer ?
 
@@ -139,28 +139,28 @@ Pour les activer :
 
 Protections intégrées :
 
-- **Heures de repos respectées** — rien pendant ta fenêtre de sommeil configurée.
-- **Max 2 par jour** — pas de spam même sur de longues journées.
-- **Suppression intelligente** — si tu as enregistré une boisson dans la dernière heure, l’alerte suivante est automatiquement ignorée.
+- **Heures de repos respectées** - rien pendant ta fenêtre de sommeil configurée.
+- **Max 2 par jour** - pas de spam même sur de longues journées.
+- **Suppression intelligente** - si tu as enregistré une boisson dans la dernière heure, l’alerte suivante est automatiquement ignorée.
 
 ### Qu’est-ce que la pertinence Smart Stack ?
 
 Sur iPhone (écran verrouillé, StandBy, Smart Stack sur l’écran d’accueil) et sur Apple Watch, le widget Mindful Coffee indique désormais à iOS quand il doit **être affiché automatiquement** :
 
-- **Meilleure fenêtre du matin** — forte pertinence juste avant ta première meilleure fenêtre du jour.
-- **Près du coucher + caféine élevée** — pertinence maximale pour que tu voies l’avertissement.
-- **~90 minutes avant d’être prêt à dormir** — pertinence moyenne en pré-avis.
+- **Meilleure fenêtre du matin** - forte pertinence juste avant ta première meilleure fenêtre du jour.
+- **Près du coucher + caféine élevée** - pertinence maximale pour que tu voies l’avertissement.
+- **~90 minutes avant d’être prêt à dormir** - pertinence moyenne en pré-avis.
 
-Tu n’as rien à configurer — iOS gère l’affichage automatiquement dès que le widget est dans ton Smart Stack.
+Tu n’as rien à configurer - iOS gère l’affichage automatiquement dès que le widget est dans ton Smart Stack.
 
 ### Comment fonctionne l’intégration Mindful Body ?
 
 [Mindful Body](https://github.com/aloth/mindful-body) est l’app compagnon pour la composition corporelle, les objectifs et les photos de progression. Mindful Coffee ajoute une carte **App compagnon** dans les Réglages :
 
-- Si Mindful Body est installée, la carte affiche **OUVRIR** — touche pour la lancer.
-- Sinon, la carte affiche **OBTENIR** — touche pour ouvrir l’App Store.
+- Si Mindful Body est installée, la carte affiche **OUVRIR** - touche pour la lancer.
+- Sinon, la carte affiche **OBTENIR** - touche pour ouvrir l’App Store.
 
-Les données de caféine circulent automatiquement via **Apple Santé** : Mindful Coffee écrit ta consommation de caféine dans Santé, et Mindful Body la lit depuis là. Aucun export manuel nécessaire. Pour vérifier le lien, enregistre une boisson dans Mindful Coffee, puis ouvre l’**app Santé → Parcourir → Nutrition → Caféine** — ton entrée devrait apparaître avec « Mindful Coffee » comme source.
+Les données de caféine circulent automatiquement via **Apple Santé** : Mindful Coffee écrit ta consommation de caféine dans Santé, et Mindful Body la lit depuis là. Aucun export manuel nécessaire. Pour vérifier le lien, enregistre une boisson dans Mindful Coffee, puis ouvre l’**app Santé → Parcourir → Nutrition → Caféine** - ton entrée devrait apparaître avec « Mindful Coffee » comme source.
 
 ---
 
@@ -193,7 +193,7 @@ Vous buvez 200 mg de caféine (un grand café) à 14 h, avec une demi‑vie de 5
 - 0 h (10 h plus tard) : il reste ~50 mg
 - 5 h (15 h plus tard) : il reste ~25 mg
 
-Des études montrent que même **25 mg** de caféine peuvent réduire le sommeil profond d’environ 20 %. D’autres travaux indiquent qu’une prise de caféine 6 heures avant le coucher peut réduire la durée totale de sommeil de plus d’une heure — **même si vous avez l’impression de “vous endormir normalement”.**
+Des études montrent que même **25 mg** de caféine peuvent réduire le sommeil profond d’environ 20 %. D’autres travaux indiquent qu’une prise de caféine 6 heures avant le coucher peut réduire la durée totale de sommeil de plus d’une heure - **même si vous avez l’impression de “vous endormir normalement”.**
 
 **À retenir :** le ressenti “je peux boire du café tard et bien dormir” ne signifie pas que la **qualité** de votre sommeil n’est pas impactée. Les mesures objectives du sommeil racontent souvent une autre histoire.
 
@@ -254,17 +254,17 @@ Boire de la caféine quand le cortisol est déjà élevé est contre‑productif
 | **13 h 30 – 15 h 00** | Coup de barre post‑déjeuner – bon créneau pour un deuxième café |
 | **Dernière prise : 8–10 h avant le coucher** | Laisse le temps à la caféine de s’éliminer |
 
-**Dans Mindful Coffee :** (fonction Pro)  
+**Dans Mindful Coffee :** (fonction Pro)
 Le graphique du rythme du cortisol vous montre **votre** courbe personnalisée, afin que vous puissiez caler vos cafés dans les “vallées” plutôt que dans les pics.
 
 ### Pourquoi est‑ce que je me sens parfois fatigué·e après un café ?
 
 Ce paradoxe est fréquent, mais il s’explique bien scientifiquement.
 
-**1. Effet rebond de l’adénosine**  
+**1. Effet rebond de l’adénosine**
 La caféine bloque les récepteurs à l’adénosine, mais ne stoppe pas sa production. L’adénosine continue à s’accumuler “derrière la porte”. Lorsque la concentration de caféine diminue (demi‑vie oblige), l’adénosine accumulée se lie soudainement aux récepteurs. Résultat : un **coup de fatigue** parfois plus intense que si vous n’aviez jamais bu de café.
 
-**2. Déshydratation légère**  
+**2. Déshydratation légère**
 La caféine est un diurétique léger : elle augmente la production d’urine. Or même une déshydratation modérée (1–2 % du poids corporel) peut entraîner :
 - Fatigue
 - Baisse des performances cognitives
@@ -272,18 +272,18 @@ La caféine est un diurétique léger : elle augmente la production d’urine. O
 
 **Solution :** boire de l’eau avec votre café. Une règle simple : **un verre d’eau par tasse de café.**
 
-**3. Montagnes russes de la glycémie**  
+**3. Montagnes russes de la glycémie**
 Si vous ajoutez du sucre au café ou si vous le prenez avec des viennoiseries, vous créez un pic de glucose suivi d’une chute. La caféine masque un temps cette chute, mais lorsque la caféine et le sucre disparaissent en même temps, vous pouvez vous sentir **doublement vidé·e**.
 
-**4. Tolérance et dépendance**  
+**4. Tolérance et dépendance**
 À force de consommer de la caféine, votre cerveau ajoute des récepteurs à l’adénosine pour compenser. Conséquences :
 - Vous avez besoin de plus de caféine pour ressentir le même effet.
 - Sans caféine, vous vous sentez plus fatigué·e que votre niveau “de base”.
 
-**5. Dette de sommeil**  
+**5. Dette de sommeil**
 La caféine masque la fatigue, mais ne rembourse pas la dette de sommeil. Le manque de sommeil s’accumule en arrière‑plan, et finit toujours par se manifester.
 
-**Comment Mindful Coffee peut aider :**  
+**Comment Mindful Coffee peut aider :**
 En suivant vos consommations et vos sensations, vous pouvez repérer :
 - Si vous avez un “coup de barre” à heure fixe chaque jour
 - Si vous buvez plus que vous ne le pensiez
@@ -308,6 +308,10 @@ Les premiers pas sont très rapides :
 
 **Astuce :** l’app apprend de vos habitudes. Les boissons sont triées automatiquement par “Dernièrement utilisées” ou “Les plus utilisées”, ce qui fait remonter vos favoris en haut de liste.
 
+### Puis-je calculer la caféine à partir de grammes de grains de café ou de thé en vrac ?
+
+Oui. En enregistrant une boisson ou en créant une boisson personnalisée, ouvrez le calculateur de caféine au gramme, choisissez **Grains de café** ou **Thé en vrac**, sélectionnez la variété et la méthode, puis indiquez le poids en grammes. Mindful Coffee estime la caféine et l'applique en un geste.
+
 ### Que dois‑je mettre comme heure de coucher ?
 
 Votre **heure de coucher préférée** est l’heure à laquelle vous voulez réellement **vous endormir** :
@@ -318,12 +322,12 @@ Votre **heure de coucher préférée** est l’heure à laquelle vous voulez ré
 Allez dans **Moi → Heure de coucher préférée** et indiquez cette heure le plus précisément possible.
 
 **Pourquoi la précision est importante :**
-L’app calcule votre **“Sleep‑Ready Time”** — le moment où votre niveau de caféine est suffisamment bas pour permettre un sommeil de qualité. Si votre heure de coucher est fausse, toutes les prédictions seront faussées.
+L’app calcule votre **“Sleep‑Ready Time”** - le moment où votre niveau de caféine est suffisamment bas pour permettre un sommeil de qualité. Si votre heure de coucher est fausse, toutes les prédictions seront faussées.
 
-**Exemple :**  
+**Exemple :**
 Vous voulez être endormi·e à 23 h mais, en pratique, vous êtes au lit dès 22 h 30 pour lire ou faire défiler votre téléphone. Dans ce cas, réglez l’heure de coucher sur **23 h 00**, pas 22 h 30.
 
-**Bonus :** l’app peut vous envoyer une alerte lorsque vous approchez de l’heure de coucher mais que votre niveau de caféine est encore élevé — ce qui vous laisse le temps d’adapter vos plans du soir.
+**Bonus :** l’app peut vous envoyer une alerte lorsque vous approchez de l’heure de coucher mais que votre niveau de caféine est encore élevé - ce qui vous laisse le temps d’adapter vos plans du soir.
 
 ### Dois‑je vraiment enregistrer chaque boisson ?
 
@@ -350,13 +354,13 @@ Imaginez que le suivi de la caféine est comme un **compte bancaire** :
 
 Ça arrive, et ce n’est pas dramatique. Voici comment rattraper :
 
-**Option 1 : Enregistrer en retard (le même jour)**  
+**Option 1 : Enregistrer en retard (le même jour)**
 Logguez dès que vous vous en souvenez. L’app utilisera l’heure courante, ce qui est généralement suffisant si vous êtes encore dans la même journée.
 
-**Option 2 : Ajouter avec un horaire personnalisé**  
+**Option 2 : Ajouter avec un horaire personnalisé**
 Touchez **+** dans **Histoire** (ou ouvrez l'onglet **Journal**), choisissez la boisson et réglez l'heure sous **Quand l'avez-vous bu ?**. Parfait pour “j’ai oublié mon café du matin et il est déjà 15 h”. Pour corriger l'heure d'une boisson déjà enregistrée, touchez-la dans **Histoire**.
 
-**Option 3 : Laisser passer (occasionnellement)**  
+**Option 3 : Laisser passer (occasionnellement)**
 Un oubli ponctuel n’est pas catastrophique. Un point de données manquant ne ruine pas vos tendances globales. L’essentiel est de rester globalement cohérent·e sur la durée.
 
 **Pour une meilleure précision :** essayez de logguer dans les 30 minutes suivant la consommation. L’app suppose une absorption rapide ; plus le timing est proche, plus la courbe est précise.
@@ -388,7 +392,7 @@ Le chat évolue dynamiquement au fil de la journée, au gré de vos consommation
 
 **2. Caffeine in Body (mg)**
 
-Ce nombre représente votre **niveau actuel estimé de caféine dans l’organisme** — pas simplement ce que vous avez bu aujourd’hui, mais ce qui circule encore dans votre système.
+Ce nombre représente votre **niveau actuel estimé de caféine dans l’organisme** - pas simplement ce que vous avez bu aujourd’hui, mais ce qui circule encore dans votre système.
 
 Ce niveau diminue en continu à mesure que votre corps métabolise la caféine (en fonction de votre demi‑vie). Après votre dernière boisson, vous pouvez suivre la descente sur plusieurs heures.
 
@@ -420,7 +424,7 @@ C’est le cœur visuel de l’app :
 
 L’endroit où la courbe descendante croise votre seuil de sommeil correspond à votre Sleep‑Ready Time.
 
-**Astuce “power user” :**  
+**Astuce “power user” :**
 Consultez cet écran **avant** de prendre un café, pas seulement après l’avoir enregistré. Cela vous aide à décider si vous avez vraiment besoin de cette prochaine tasse.
 
 ### Qu’est‑ce que le simulateur "What‑If" ?
@@ -434,7 +438,7 @@ Quand vous êtes sur l’écran de sélection de boisson, l’app affiche ce qui
 - Sleep‑Ready Time mis à jour
 - Aperçu de la courbe
 
-À ce stade, rien n’est encore enregistré — vous explorez simplement des scénarios.
+À ce stade, rien n’est encore enregistré - vous explorez simplement des scénarios.
 
 **Exemple pratique :**
 
@@ -488,7 +492,7 @@ Les streaks exploitent un puissant biais psychologique : la **répugnance à per
 - 30 jours : enregistrer devient presque automatique.
 - 100 jours : vous êtes un·e pro du suivi.
 
-**Ne laissez pas le perfectionnisme casser votre streak :**  
+**Ne laissez pas le perfectionnisme casser votre streak :**
 Si vous n’avez vraiment pris aucune caféine, enregistrez tout de même un jour à 0 caféine. L’objectif est la **conscience**, pas la consommation maximum.
 
 ### Qu’est‑ce que la carte "Sleep Insights" ?
@@ -535,8 +539,8 @@ Faire défiler des mois de données brutes devient vite pénible. La vue **Group
 
 **Ce que vous pouvez en tirer :**
 
-- “En octobre, j’ai consommé 12 400 mg de caféine — soit environ 400 mg par jour.”
-- “En août, j’ai bu nettement moins — j’étais en vacances.”
+- “En octobre, j’ai consommé 12 400 mg de caféine - soit environ 400 mg par jour.”
+- “En août, j’ai bu nettement moins - j’étais en vacances.”
 - “Depuis trois mois, ma consommation moyenne augmente d’environ 15 %.”
 
 **Astuce :** comparez les mois pour voir les schémas saisonniers. Beaucoup de gens boivent plus en hiver (matins sombres, boissons chaudes réconfortantes) et moins en été.
@@ -577,8 +581,12 @@ Votre métabolisme de la caféine n’est pas figé pour la vie. Relancez l’as
 - Vous avez l’impression que les prédictions de l’app deviennent moins fiables.
 - Le temps passe et vous sentez que la caféine “tient” plus longtemps qu’avant.
 
-**Science en coulisses :**  
+**Science en coulisses :**
 Le métabolisme de la caféine dépend en grande partie de l’enzyme hépatique **CYP1A2**. Différentes variantes génétiques de cette enzyme déterminent si vous êtes “métaboliseur rapide” ou “lent”. L’assistant vous aide à deviner de quel côté vous penchez.
+
+### Le calibrage du métabolisme inclut-il le facteur nicotine et une limite quotidienne recommandée ? (Pro)
+
+Oui. L'assistant personnel de métabolisme propose un facteur tabac/nicotine optionnel - car fumer accélère l'élimination de la caféine - et calcule une recommandation personnalisée de limite quotidienne (dans la limite des repères généraux jusqu'à 400 mg/jour) applicable en un geste.
 
 ### Qu’est‑ce que le "Cortisol Rhythm Modeling" ? (Pro)
 
@@ -614,7 +622,7 @@ Si vous buvez du café pendant ce pic :
 3. L'overlay de l'écran Today vous affichera votre courbe de cortisol.
 4. Essayez de caler vos cafés dans les “vallées” plutôt que les pics.
 
-**Personnalisation :**  
+**Personnalisation :**
 Tout le monde n'a pas un rythme "de manuel scolaire". Les lève‑tôt, couche‑tard et travailleurs de nuit ont des courbes différentes. Vous pouvez donc ajuster le timing et l'amplitude des pics pour coller à votre réalité.
 
 ### D'où vient mon heure de réveil ?
@@ -634,7 +642,7 @@ Comme le modèle de cortisol s'appuie sur cette heure, un coup d'œil lors de la
 
 ### Comment fonctionne exactement le modèle de cortisol ? (La science)
 
-Mindful Coffee utilise un **modèle mathématique sophistiqué en deux phases** pour simuler le rythme de cortisol de votre corps tout au long de la journée. Ce n'est pas un graphique statique — c'est un calcul dynamique qui se met à jour en temps réel selon votre heure de réveil et votre consommation de caféine.
+Mindful Coffee utilise un **modèle mathématique sophistiqué en deux phases** pour simuler le rythme de cortisol de votre corps tout au long de la journée. Ce n'est pas un graphique statique - c'est un calcul dynamique qui se met à jour en temps réel selon votre heure de réveil et votre consommation de caféine.
 
 **Phase 1 : La Réponse d'Éveil au Cortisol (CAR)**
 
@@ -657,7 +665,7 @@ La phase CAR dure typiquement 2–3 heures, pendant lesquelles votre corps fourn
 
 Une fois la phase CAR terminée, le cortisol suit une **fonction de décroissance basée sur le cosinus** qui modélise le déclin naturel de l'après-midi. La courbe revient progressivement vers votre niveau de base nocturne en soirée, suivant votre rythme circadien.
 
-Cette approche en deux phases reflète ce que les endocrinologues observent en milieu clinique — votre cortisol ne fait pas simplement un pic puis un crash ; il suit un schéma biologique prévisible lié à votre horloge interne.
+Cette approche en deux phases reflète ce que les endocrinologues observent en milieu clinique - votre cortisol ne fait pas simplement un pic puis un crash ; il suit un schéma biologique prévisible lié à votre horloge interne.
 
 **L'interaction caféine-cortisol**
 
@@ -691,11 +699,11 @@ Chaque corps est différent. L'application vous permet d'affiner :
 
 **Qui devrait ajuster ces paramètres ?**
 
-- **Les couche-tard** peuvent avoir une CAR retardée — augmentez l'heure du pic CAR
-- **Les lève-tôt** atteignent souvent leur pic plus rapidement — diminuez l'heure du pic CAR  
-- **Les personnes très stressées** peuvent avoir des niveaux de base élevés — augmentez le niveau de base
+- **Les couche-tard** peuvent avoir une CAR retardée - augmentez l'heure du pic CAR
+- **Les lève-tôt** atteignent souvent leur pic plus rapidement - diminuez l'heure du pic CAR
+- **Les personnes très stressées** peuvent avoir des niveaux de base élevés - augmentez le niveau de base
 - **Les personnes sensibles à la caféine** devraient augmenter la sensibilité à la caféine pour voir des effets de pic plus prononcés
-- **En cas de fatigue surrénalienne suspectée**, la CAR peut être atténuée — diminuez le niveau de pic
+- **En cas de fatigue surrénalienne suspectée**, la CAR peut être atténuée - diminuez le niveau de pic
 
 **La légende de timing colorée :**
 
@@ -710,7 +718,7 @@ Selon votre heure de réveil et de coucher, l'application calcule des fenêtres 
 - **Première fenêtre : 8h45–10h45** – Après la fin de la CAR, avant le déjeuner
 - **Deuxième fenêtre : 12h45–14h45** – Creux post-déjeuner, mais assez tôt pour le sommeil
 
-Ces fenêtres se décalent automatiquement selon VOTRE heure de réveil — pas des conseils génériques.
+Ces fenêtres se décalent automatiquement selon VOTRE heure de réveil - pas des conseils génériques.
 
 **La recherche derrière tout ça :**
 
@@ -759,8 +767,8 @@ Ensuite, elle regroupe les jours par tranches de caféine quotidienne et calcule
 **Interprétation :**
 
 - **Tendance clairement décroissante :** la caféine affecte objectivement votre sommeil.
-- **Courbe à peu près plate :** la quantité n’est peut‑être pas le problème principal — regardez le timing, le stress, la lumière, etc.
-- **Effet de seuil :** votre sommeil chute brutalement au‑delà d’une certaine dose — c’est probablement votre limite personnelle.
+- **Courbe à peu près plate :** la quantité n’est peut‑être pas le problème principal - regardez le timing, le stress, la lumière, etc.
+- **Effet de seuil :** votre sommeil chute brutalement au‑delà d’une certaine dose - c’est probablement votre limite personnelle.
 
 **Conditions nécessaires :**
 
@@ -769,7 +777,7 @@ Ensuite, elle regroupe les jours par tranches de caféine quotidienne et calcule
 3. Au moins 2–3 semaines de données appariées (caféine + sommeil).
 4. Une certaine variation de vos consommations quotidiennes (si vous buvez exactement la même chose tous les jours, il n’y a rien à corréler).
 
-**Astuce :** servez‑vous de cette analyse pour fixer votre **budget caféine**. Si vos données montrent qu’au‑delà de 200 mg votre sommeil chute, alors 200 mg devient votre limite personnelle — peu importe les recommandations générales.
+**Astuce :** servez‑vous de cette analyse pour fixer votre **budget caféine**. Si vos données montrent qu’au‑delà de 200 mg votre sommeil chute, alors 200 mg devient votre limite personnelle - peu importe les recommandations générales.
 
 ### Comment fonctionne la corrélation avec la fréquence cardiaque au repos ? (Pro)
 
@@ -814,9 +822,9 @@ La FC active grimpe pour cent raisons (sport, escaliers, stress). La FC au repos
 
 **Fonction Pro :** la corrélation avec la FC au repos est Pro. La Sleep Correlation reste accessible à tous.
 
-### Comment fonctionne l’intégration HealthKit ? (Pro)
+### Comment fonctionne l’intégration Apple Santé ? (Pro)
 
-HealthKit est le “système nerveux central” des données de santé sur iPhone. Mindful Coffee s’y connecte dans les deux sens.
+Apple Santé centralise vos données de santé sur iPhone. Mindful Coffee s’y connecte dans les deux sens.
 
 **Tous les points de saisie alimentent la même vue.** Les boissons enregistrées dans l'app, depuis le Brew Log, sur l'Apple Watch, importées d'Apple Santé ou chargées via CSV aboutissent toutes dans un seul jeu de données. Graphiques, widgets, complications et corrélations lisent cette source unique : peu importe donc où vous avez fait la saisie.
 
@@ -842,7 +850,7 @@ Chaque boisson enregistrée crée une entrée horodatée dans Apple Health :
 
 **Avantages de l’écosystème :**
 
-Grâce à HealthKit :
+Grâce à Apple Santé :
 - Vous pouvez afficher votre caféine sur des complications Apple Watch.
 - Vous voyez la caféine aux côtés de la fréquence cardiaque, des pas, etc., dans l’app Santé.
 - Vous pouvez utiliser l’export intégré d’Apple Health pour récupérer toutes vos données.
@@ -850,7 +858,11 @@ Grâce à HealthKit :
 
 **Architecture de confidentialité :**
 
-Les données HealthKit restent dans un silo chiffré géré par Apple sur votre appareil. Mindful Coffee ne peut accéder qu’aux types de données que vous avez explicitement autorisés, et iOS applique ces règles au niveau du système. Nous ne pourrions pas lire votre fréquence cardiaque sans votre accord, même si nous le voulions.
+Les données Apple Santé restent dans un espace chiffré géré par Apple sur votre appareil. Mindful Coffee ne peut accéder qu’aux types de données que vous avez explicitement autorisés, et iOS applique ces règles au niveau du système. Nous ne pourrions pas lire votre fréquence cardiaque sans votre accord, même si nous le voulions.
+
+### Puis-je ajouter un bilan d'humeur aux boissons importées d'Apple Santé ?
+
+Oui. Ouvrez n'importe quelle boisson synchronisée depuis Apple Santé - directement dans **Aujourd'hui** ou l'**Historique** - pour ajouter un bilan d'humeur rapide aux côtés de vos autres boissons.
 
 ### Comment fonctionnent l’import/export CSV ? (Pro)
 
@@ -886,14 +898,14 @@ Si vous utilisiez une autre app de suivi de caféine, préparez vos données au 
 3. **Contribution à la recherche :** partager des données anonymisées avec des chercheurs en sommeil.
 4. **Avant une expérience :** “Je vais faire une cure sans caféine, je sauvegarde d’abord mon historique.”
 
-**Astuce :**  
+**Astuce :**
 Programmez un rappel mensuel pour exporter vos données. En 30 secondes, vous avez une sauvegarde durable de votre historique.
 
 ---
 
 ## Dépannage & problèmes fréquents
 
-Quand les prédictions ne correspondent pas à votre ressenti, il y a presque toujours une explication — et une solution.
+Quand les prédictions ne correspondent pas à votre ressenti, il y a presque toujours une explication - et une solution.
 
 ### L’heure Sleep‑Ready me semble fausse
 
@@ -948,7 +960,7 @@ La courbe représente une décroissance exponentielle. Si elle paraît étrange,
 
 **Le niveau de départ est bien trop élevé :**
 - Vous avez peut‑être des doublons (boisson enregistrée deux fois).
-- Ou HealthKit a importé deux fois la même entrée.
+- Ou Apple Santé a importé deux fois la même entrée.
 
 **La courbe ne correspond pas du tout à ce que j’ai bu :**
 - Les valeurs de caféine de certaines boissons personnalisées sont peut‑être incorrectes.
@@ -1111,7 +1123,7 @@ Ces nombres sont pensés pour limiter les risques dans la population générale.
 
 **L’approche Mindful Coffee :**
 
-Au lieu de suivre aveuglément un chiffre, utilisez vos données de Sleep Correlation pour trouver **votre seuil personnel** — le niveau à partir duquel votre sommeil se dégrade clairement.
+Au lieu de suivre aveuglément un chiffre, utilisez vos données de Sleep Correlation pour trouver **votre seuil personnel** - le niveau à partir duquel votre sommeil se dégrade clairement.
 
 Pour beaucoup de personnes, ce n’est pas tant le total quotidien qui compte que le **moment** des prises :
 - 200 mg à 6 h peuvent être presque neutres.
@@ -1157,7 +1169,7 @@ Plus vous calibrez l’app (Personal Metabolism Assistant, ajustements après ob
 
 ### Dois‑je arrêter complètement la caféine ?
 
-Probablement pas — sauf si un·e professionnel·le de santé vous le recommande pour une raison spécifique.
+Probablement pas - sauf si un·e professionnel·le de santé vous le recommande pour une raison spécifique.
 
 **Arguments “pour” une consommation modérée :**
 
@@ -1237,6 +1249,10 @@ L’app fournit des valeurs par défaut, mais l’objectif est de refléter **vo
 
 Ouvrez l'onglet **Moi** et touchez **Restaurer les achats** dans la première section, sous **Lier l'abonnement de l'organisation**. L'app interroge l'App Store sur les achats précédents de votre compte Apple, puis affiche **Achats restaurés**, **Rien à restaurer** ou **Échec de la restauration**. Vérifiez que vous êtes connecté avec le compte Apple utilisé pour l'achat.
 
+### Comment fonctionne l'Accès organisation ?
+
+Si votre entreprise, université ou équipe participe à l'Accès organisation, ouvrez l'onglet **Moi** et choisissez **Accès organisation**. Saisissez le code d'accès fourni (et éventuellement le nom de l'organisation) pour débloquer Pro sur votre appareil, sans compte personnel ni SDK tiers.
+
 ### Comment l’app protège‑t‑elle ma vie privée ?
 
 À l’ère de la surveillance numérique, nous avons fait un choix différent.
@@ -1249,7 +1265,7 @@ Mindful Coffee est conçue pour qu’il soit **techniquement impossible** de col
 |-----------------|-----------------|--------------|
 | Vos journaux de consommation | Sur votre appareil, ou dans votre propre iCloud si vous activez la synchronisation (désactivée par défaut) | Vous |
 | Vos réglages | Sur votre appareil uniquement | Vous |
-| Données HealthKit | Silo chiffré d’Apple | Apps autorisées |
+| Données Apple Santé | Espace chiffré d’Apple | Apps autorisées |
 | Analytics / tracking | N’existent pas | Personne |
 | Comptes utilisateurs | N’existent pas | N/A |
 
@@ -1260,9 +1276,9 @@ Mindful Coffee est conçue pour qu’il soit **techniquement impossible** de col
 - Une brèche serveur ne pourrait pas exposer des données qui ne sont jamais montées au serveur.
 - Supprimer l’app supprime vos données associées.
 
-**Détails sur HealthKit :**
+**Détails sur Apple Santé :**
 
-Quand vous donnez à Mindful Coffee l’accès à HealthKit, vous ouvrez une porte **sur votre appareil**, vers un espace de données de santé chiffré et contrôlé par iOS :
+Quand vous donnez à Mindful Coffee l’accès à Apple Santé, vous ouvrez une porte **sur votre appareil**, vers un espace de données de santé chiffré et contrôlé par iOS :
 - Données chiffrées au repos.
 - Accès limité au strict nécessaire.
 - Permissions révocables à tout moment.
@@ -1280,7 +1296,7 @@ Les apps financées par la publicité ont intérêt à suivre vos comportements.
 - Vous payez pour les fonctionnalités Pro.
 - Nous fournissons ces fonctionnalités.
 - Sans SDK publicitaire, sans tracking tierce partie.
-- Les achats sont traités par Apple et RevenueCat ; RevenueCat ne reçoit jamais votre journal de caféine ni vos données de santé.
+- Tous les achats sont gérés directement par Apple via l'App Store, sans aucun SDK tiers.
 
 **Notre engagement :**
 
