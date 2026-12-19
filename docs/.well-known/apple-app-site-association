@@ -1,0 +1,31 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "8B84DW94DA.com.alexloth.mindfulcoffee"
+        ],
+        "components": [
+          {
+            "/": "/"
+          },
+          {
+            "/": "/events/caffeine-reset"
+          },
+          {
+            "/": "/events/sleep"
+          },
+          {
+            "/": "/events/smart-pour"
+          },
+          {
+            "/": "/events/brew"
+          },
+          {
+            "/": "/events/trends"
+          }
+        ]
+      }
+    ]
+  }
+}
