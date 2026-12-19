@@ -42,6 +42,10 @@ Le **Guide d'extraction** est une bibliothèque de recettes de départ pour chaq
 
 Après quelques extractions de la même méthode, Mindful Coffee analyse vos essais passés et suggère des ajustements de **mouture, temps et température** selon les extractions que vous avez le mieux notées. Plus vous loguez, plus les suggestions s'affinent.
 
+### Comment retrouver le réglage de mon moulin ?
+
+Dans le journal d’extraction (Pro), indiquez le modèle sous **Moulin** et la position de la molette ou le nombre de crans sous **Réglage**. Enregistrez ces deux informations avec votre café ou votre recette. Vous pouvez par exemple noter « 24 crans ».
+
 ### Quelle est la précision de l'estimation de caféine pour le thé et le matcha ?
 
 L'app estime la caféine par tasse selon :
@@ -55,11 +59,11 @@ Le matcha est spécial car vous consommez la feuille entière, pas seulement l'i
 
 ### Le Journal de café se synchronise-t-il entre mes appareils ?
 
-Oui - les entrées et recettes enregistrées se synchronisent via **iCloud** avec votre log de caféine. Commencez sur l'iPhone, finissez la saisie sur l'iPad, consultez l'analyse sur le Mac.
+Si vous activez la synchronisation **iCloud**, vos préparations, recettes et relevés de caféine se synchronisent via votre compte iCloud privé. Cette option est désactivée par défaut.
 
 ### Le Journal de café est-il gratuit ?
 
-Le Journal de café, le Guide d'extraction, les Suggestions intelligentes et l'Analyse de café sont des **fonctions Pro**. Vous pouvez voir l'interface gratuitement ; loguer et analyser nécessite un abonnement Pro. (Le suivi de caféine, la prédiction du sommeil et le log de base restent gratuits.)
+Le Journal de café, le Guide d'extraction, les Suggestions intelligentes et l'Analyse de café sont des **fonctions Pro**.
 
 ---
 
@@ -306,7 +310,19 @@ Les premiers pas sont très rapides :
 
 **Et voilà !** L’app calcule instantanément votre niveau de caféine, met à jour la courbe de décroissance et prédit l’heure à partir de laquelle vous serez prêt·e à dormir.
 
-**Astuce :** l’app apprend de vos habitudes. Les boissons sont triées automatiquement par “Dernièrement utilisées” ou “Les plus utilisées”, ce qui fait remonter vos favoris en haut de liste.
+Touchez un favori pour enregistrer votre quantité habituelle. Maintenez le doigt dessus pour ajuster la quantité avant de l’enregistrer. Si vos favoris ne s’affichent pas, effacez le texte de la recherche de boissons.
+
+### Puis-je essayer une plus petite tasse avant de l’enregistrer ?
+
+Choisissez une boisson et ajustez la quantité sur l’échelle. Smart Pour vérifie la marge qui vous reste pour la journée et votre objectif de caféine au coucher. Si une quantité moindre respecte les deux, touchez **Choisir la portion réduite**. Seul l’aperçu change, sans enregistrer la boisson.
+
+### Et si je mets une heure à boire mon café ?
+
+Indiquez l’heure de la première gorgée. Sous **Durée de consommation**, choisissez **En une fois**, 20 minutes ou 60 minutes. La prévision répartit la consommation sur cette durée sans modifier la quantité totale de caféine de la tasse.
+
+### Comment saisir ma boisson habituelle ou reprendre une autre tasse à l’identique ?
+
+Dans **Saisir**, ouvrez **Favoris**, enregistrez votre quantité habituelle et faites glisser les boissons pour les classer. Touchez un favori pour l’enregistrer. Pour reprendre une boisson précise, appuyez de façon prolongée sur l’entrée dans **Historique** et choisissez **Reprendre cette boisson**. Vérifiez la quantité et la durée avant de confirmer la nouvelle entrée.
 
 ### Puis-je calculer la caféine à partir de grammes de grains de café ou de thé en vrac ?
 
@@ -362,8 +378,6 @@ Touchez **+** dans **Histoire** (ou ouvrez l'onglet **Journal**), choisissez la 
 
 **Option 3 : Laisser passer (occasionnellement)**
 Un oubli ponctuel n’est pas catastrophique. Un point de données manquant ne ruine pas vos tendances globales. L’essentiel est de rester globalement cohérent·e sur la durée.
-
-**Pour une meilleure précision :** essayez de logguer dans les 30 minutes suivant la consommation. L’app suppose une absorption rapide ; plus le timing est proche, plus la courbe est précise.
 
 ### Comment modifier ou annuler une boisson enregistrée ?
 
@@ -523,6 +537,10 @@ La relation cause‑effet devient beaucoup plus claire.
 3. Ajustez votre consommation du jour en fonction de ce que vous apprenez.
 
 Ainsi, la caféine passe du statut d’“habitude automatique” à celui de **choix informé**.
+
+### Comment comparer ma consommation de caféine dans le temps ?
+
+Dans **Historique**, choisissez 7 ou 30 jours gratuitement, ou 90 jours avec Pro. Utilisez les flèches pour comparer les périodes et touchez un jour du graphique pour voir vos boissons. La moyenne exclut les jours sans saisie et compte les jours marqués sans caféine à 0 mg.
 
 ### Où trouver mon rapport de progression ? (Pro)
 
@@ -822,22 +840,17 @@ La FC active grimpe pour cent raisons (sport, escaliers, stress). La FC au repos
 
 **Fonction Pro :** la corrélation avec la FC au repos est Pro. La Sleep Correlation reste accessible à tous.
 
-### Comment fonctionne l’intégration Apple Santé ? (Pro)
+### Comment fonctionne l’intégration Apple Santé ?
 
-Apple Santé centralise vos données de santé sur iPhone. Mindful Coffee s’y connecte dans les deux sens.
+Avec votre autorisation, Mindful Coffee lit les données de sommeil pour les rapprocher de votre consommation. Pro ajoute l’analyse de la fréquence cardiaque au repos. Avec Pro ou un accès Plus existant, vous pouvez activer séparément l’importation et l’écriture des données de caféine. Seules les apps autorisées peuvent les lire.
 
 **Tous les points de saisie alimentent la même vue.** Les boissons enregistrées dans l'app, depuis le Brew Log, sur l'Apple Watch, importées d'Apple Santé ou chargées via CSV aboutissent toutes dans un seul jeu de données. Graphiques, widgets, complications et corrélations lisent cette source unique : peu importe donc où vous avez fait la saisie.
 
-**Écrit automatiquement :**
+**Écriture de la caféine dans Apple Santé (facultatif)**
 
 | Type de données | Détails |
 |-----------------|---------|
 | Caféine | Quantité en mg par boisson |
-
-Chaque boisson enregistrée crée une entrée horodatée dans Apple Health :
-- D’autres apps peuvent voir votre caféine.
-- Votre médecin peut l’examiner si vous partagez vos données santé.
-- La caféine apparaît dans votre tableau de santé global.
 
 **Lu par l’app :**
 
@@ -847,18 +860,6 @@ Chaque boisson enregistrée crée une entrée horodatée dans Apple Health :
 | Fréquence cardiaque au repos | Alimente la corrélation avec la FC au repos (Pro) |
 | Caféine (autres apps) | Importe la caféine enregistrée par d'autres apps (option) |
 | Entraînements | Suggère le bon moment pour la caféine autour de vos entraînements |
-
-**Avantages de l’écosystème :**
-
-Grâce à Apple Santé :
-- Vous pouvez afficher votre caféine sur des complications Apple Watch.
-- Vous voyez la caféine aux côtés de la fréquence cardiaque, des pas, etc., dans l’app Santé.
-- Vous pouvez utiliser l’export intégré d’Apple Health pour récupérer toutes vos données.
-- Vous pouvez exploiter la caféine dans des automatisations Raccourcis.
-
-**Architecture de confidentialité :**
-
-Les données Apple Santé restent dans un espace chiffré géré par Apple sur votre appareil. Mindful Coffee ne peut accéder qu’aux types de données que vous avez explicitement autorisés, et iOS applique ces règles au niveau du système. Nous ne pourrions pas lire votre fréquence cardiaque sans votre accord, même si nous le voulions.
 
 ### Puis-je ajouter un bilan d'humeur aux boissons importées d'Apple Santé ?
 
@@ -1255,26 +1256,9 @@ Si votre entreprise, université ou équipe participe à l'Accès organisation, 
 
 ### Comment l’app protège‑t‑elle ma vie privée ?
 
-À l’ère de la surveillance numérique, nous avons fait un choix différent.
+La prévision est calculée sur votre appareil. L’historique y reste sauf si vous activez la synchronisation iCloud privée. La consultation des offres et la vérification des codes d’organisation ne nous transmettent ni votre historique de caféine ni vos données de santé. Aucun compte, aucune publicité, aucun suivi.
 
-**Confidentialité par conception :**
-
-Mindful Coffee est conçue pour qu’il soit **techniquement impossible** de collecter vos données à grande échelle.
-
-| Type de données | Où elles vivent | Qui y a accès |
-|-----------------|-----------------|--------------|
-| Vos journaux de consommation | Sur votre appareil, ou dans votre propre iCloud si vous activez la synchronisation (désactivée par défaut) | Vous |
-| Vos réglages | Sur votre appareil uniquement | Vous |
-| Données Apple Santé | Espace chiffré d’Apple | Apps autorisées |
-| Analytics / tracking | N’existent pas | Personne |
-| Comptes utilisateurs | N’existent pas | N/A |
-
-**Ce que cela implique :**
-
-- Si on nous demandait vos données, nous n’aurions rien à fournir.
-- Nous ne pouvons pas vendre ce que nous ne stockons pas.
-- Une brèche serveur ne pourrait pas exposer des données qui ne sont jamais montées au serveur.
-- Supprimer l’app supprime vos données associées.
+Supprimer l’app n’efface pas les copies dans iCloud ou Apple Santé. Gérez-les séparément dans les réglages iCloud et dans l’app Santé.
 
 **Détails sur Apple Santé :**
 
@@ -1282,13 +1266,6 @@ Quand vous donnez à Mindful Coffee l’accès à Apple Santé, vous ouvrez une 
 - Données chiffrées au repos.
 - Accès limité au strict nécessaire.
 - Permissions révocables à tout moment.
-
-**Export = propriété :**
-
-Vous pouvez exporter vos données caféine en CSV à tout moment :
-- Pour les analyser.
-- Pour les montrer à un·e professionnel·le de santé.
-- Pour les archiver ou les effacer.
 
 **Aucune publicité, jamais :**
 
@@ -1301,3 +1278,5 @@ Les apps financées par la publicité ont intérêt à suivre vos comportements.
 **Notre engagement :**
 
 Votre consommation de caféine fait partie de vos **données de santé personnelles**. Elles doivent rester privées et sous votre contrôle. Mindful Coffee est construite sur ce principe.
+
+[Politique de confidentialité](https://mindfulcoffee.alexloth.com/privacy.html)

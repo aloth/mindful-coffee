@@ -20,8 +20,14 @@ Mindful Coffee verbindet ein vollwertiges **Brüh-Tagebuch** mit persönlicher K
 
 ## Highlights
 
-### ☕ Brüh-Tagebuch
-Espresso, V60, AeroPress, Chemex, French Press, Mokkakanne, Cold Brew, dazu Tee, Matcha und Gong Fu. Halte Mahlgrad, Dosis, Ratio, Zeit, Temperatur und Bewertung fest oder wiege Kaffeebohnen und losen Tee direkt beim Eintragen in Gramm ab, um den Koffeingehalt zu berechnen. Eingebaute Rezepte, smarte Vorschläge aus deinen bisherigen Brühungen, automatische Dosis-/Ratio-Berechnung und eine Live-Stoppuhr, die Bloom- oder Pre-Infusion-Zeiten mit einem Tipp speichert.
+### Smart Pour
+Passt noch ein Kaffee? Verschiebe die Skala und sieh direkt, wie sich die geschätzte Koffeinmenge ändert. Smart Pour berücksichtigt, wie viel von deinem Tageslimit noch übrig ist und wie viel Koffein zur Schlafenszeit noch aktiv sein soll. Wähle, ob du alles auf einmal, über 20 oder über 60 Minuten trinkst.
+
+### Favoriten und Verlauf
+Speichere für jeden Favoriten deine übliche Menge und ordne die Getränke durch Ziehen neu an. Ein Tipp genügt zum Erfassen. Im Verlauf kannst du eine frühere Portion mit derselben Trinkdauer wiederholen. Vergleiche 7 oder 30 Tage, mit Pro auch 90, und tippe auf einen Tag, um die Getränke zu sehen.
+
+### ☕ Brüh-Tagebuch (Pro)
+Speichere Mühle und Einstellung bei jeder Kaffeezubereitung und im Rezept, damit dir dein Lieblingskaffee wieder gelingt. Espresso, V60, AeroPress, Chemex, French Press, Mokkakanne, Cold Brew, dazu Tee, Matcha und Gong Fu. Halte Mahlgrad, Dosis, Ratio, Zeit, Temperatur und Bewertung fest oder wiege Kaffeebohnen und losen Tee direkt beim Eintragen in Gramm ab, um den Koffeingehalt zu berechnen. Eingebaute Rezepte, smarte Vorschläge aus deinen bisherigen Brühungen, automatische Dosis-/Ratio-Berechnung und eine Live-Stoppuhr, die Bloom- oder Pre-Infusion-Zeiten mit einem Tipp speichert.
 
 ### 🧬 Cortisol- & Koffein-Modell
 Ein persönliches Halbwertszeit-Modell sagt vorher, wann Koffein abgebaut ist und wann dein Körper bereit für erholsamen Schlaf ist. Die Stoffwechsel-Kalibrierung unterstützt einen optionalen Nikotin-Faktor sowie eine persönliche Tageslimit-Empfehlung, die du mit einem Tipp übernimmst. Deine typische Weckzeit wird automatisch aus Apple Health ermittelt - als Median über bis zu 14 Nächte - damit Timing-Empfehlungen ohne Einrichtungsaufwand zu deinem echten Rhythmus passen.
@@ -33,7 +39,7 @@ Verknüpfe deinen Koffeinkonsum damit, wie sich dein Körper tatsächlich fühlt
 Komplikationen für „Koffein jetzt“ und Schlafprognose auf allen modernen Zifferblättern. Tippe eine Komplikation an, um dein Standardgetränk in einem Bildschirm einzutragen. „Hey Siri, log a coffee“ funktioniert ohne die App zu öffnen. Cortisol-Fenster-Hinweise stupsen dich zur richtigen Zeit. Ab iOS 18 trägt die Steuerung „Kaffee eintragen“ im Kontrollzentrum dein Standardgetränk mit einem Tipp ein.
 
 ### 🤖 KI-Insights, vollständig on-device
-Apple Intelligence liefert personalisierte Koffein-Kommentare, die sich an dein Energieniveau, die Tageszeit und deine Schlafmuster anpassen. Die Forschungsgrundlage ist das [JudgeGPT-Projekt](https://github.com/aloth/JudgeGPT). Nichts verlässt dein Gerät.
+Apple Intelligence liefert personalisierte Koffein-Kommentare, die sich an dein Energieniveau, die Tageszeit und deine Schlafmuster anpassen. Die Forschungsgrundlage ist das [JudgeGPT-Projekt](https://github.com/aloth/JudgeGPT).
 
 ### 🖥️ Adaptive Layouts für iPhone Duo, iPad & Mac
 Sorgfältig abgestimmte mehrspaltige Dashboards für iPhone Duo, iPad und Apple Silicon Mac in Heute, Körper, Log, Brüh-Tagebuch, Verlauf und Einstellungen. Auf breiten Displays ergänzt Heute die Koffein-Kurve um Schlaf-Einfluss und eine 7-Tage-Konsistenz-Karte, während Körper & Schlaf die Schlaf-Korrelation neben dem Ruhepuls im Split-View zeigt.
@@ -50,9 +56,10 @@ Apple Health-Sync schreibt Koffein in Apple Health und liest Schlaf- und Ruheher
 | KI-Insights (Apple Intelligence) | Pro |
 | Widget-Anpassung | Pro |
 | Apple Health-Zwei-Wege-Sync, Stimmungs-Check-ins & CSV-Import/Export | Pro |
-| Koffein- & Cortisol-Tracking, Schlafvorhersage, Schlaf-Korrelation, Widgets, Watch-Komplikationen, Siri | Kostenlos |
+| Trends über 90 Tage, Cortisolkurve und persönliche Stoffwechselkalibrierung | Pro |
+| Koffein-Tracking, Smart Pour, Favoriten, Trends über 7 und 30 Tage, Schlafprognose, Schlafkorrelation, Widgets, Watch-Komplikationen und Siri | Kostenlos |
 
-*KI-Insights benötigen iPhone 15 Pro oder 16er-Serie, iPad Air/Pro mit M1+, iPad mini mit A17 Pro oder Mac mit Apple Silicon, mit iOS 18.1+ / iPadOS 18.1+ / macOS 15.1+.*
+*Für KI-Insights muss auf einem unterstützten Gerät Apple Intelligence aktiviert und das lokale Modell verfügbar sein.*
 
 ## Screenshots
 
@@ -115,7 +122,7 @@ Erweiterte Heute-Ansicht mit Schlaf-Einfluss und 7-Tage-Konsistenz direkt unter 
 
 ## Datenschutz zuerst
 
-Deine Daten bleiben auf deinem Gerät oder synchronisieren sicher über deine persönliche iCloud. Alle Konsumdaten werden lokal auf deinem Gerät gespeichert, der Zugriff auf Apple Health erfordert deine ausdrückliche Erlaubnis, und **alle Berechnungen, Analysen und KI-Insights laufen vollständig on-device** ganz ohne Drittanbieter-SDKs. Dein Koffein-Log und deine Gesundheitsdaten werden nie an uns oder an Dritte gesendet.
+Die Prognose entsteht auf deinem Gerät. Dein Verlauf bleibt lokal, sofern du die private iCloud-Synchronisierung nicht aktivierst. Bei der Abfrage von Angeboten und der Prüfung von Organisationscodes erhalten wir weder deinen Koffeinverlauf noch Gesundheitsdaten. Kein Konto, keine Werbung, kein Tracking.
 
 Vollständige [Datenschutzerklärung lesen](https://github.com/aloth/mindful-coffee/blob/main/privacy_policy.md).
 
@@ -123,8 +130,8 @@ Vollständige [Datenschutzerklärung lesen](https://github.com/aloth/mindful-cof
 
 - 📖 [**FAQ**](./FAQ_de.md) - Koffein-Wissenschaft, App-Funktionen, Fehlerbehebung · auch in [English](./FAQ.md) · [Español](./FAQ_es.md) · [Français](./FAQ_fr.md) · [Italiano](./FAQ_it.md) · [Português](./FAQ_pt-BR.md) · [Nederlands](./FAQ_nl.md) · [Svenska](./FAQ_sv.md) · [日本語](./FAQ_ja.md) · [한국어](./FAQ_ko.md) · [简体中文](./FAQ_zh-Hans.md) · [繁體中文](./FAQ_zh-Hant.md)
 - 🔬 [**Wissenschaftlicher Hintergrund**](./RESEARCH_BACKGROUND.md) - die Forschung hinter dem Cortisol-Modell
-- 🌍 **Sprachen** - vollständig lokalisiert in Englisch, Deutsch, Spanisch, Französisch, Italienisch, Portugiesisch (Brasilien), Niederländisch, Schwedisch, Japanisch, Koreanisch, vereinfachtem und traditionellem Chinesisch
-- 🌐 [**Offizielle Website**](http://mindfulcoffee.alexloth.com)
+- 🌍 **Sprachen** - vollständig lokalisiert in Englisch, Deutsch, Spanisch, Französisch, Italienisch, Portugiesisch (Brasilien), Niederländisch, Norwegisch (Bokmål), Schwedisch, Japanisch, Koreanisch, vereinfachtem und traditionellem Chinesisch
+- 🌐 [**Offizielle Website**](https://mindfulcoffee.alexloth.com/)
 - 🧘 **Verwandt** - [Mindful Body](https://github.com/aloth/mindful-body) · [Trackless Links](https://github.com/aloth/trackless-links)
 
 ## Forschungs-Kooperation

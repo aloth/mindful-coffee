@@ -20,8 +20,14 @@ Mindful Coffee brings together a full **Brew Journal**, personal caffeine modeli
 
 ## Highlights
 
-### ☕ Brew Journal
-Espresso, V60, AeroPress, Chemex, French press, moka, cold brew, plus tea, matcha and Gong Fu. Capture grind, dose, ratio, time, temperature and rating in one calm flow, or weigh coffee beans and loose-leaf tea in grams to estimate caffeine right while logging. Built-in recipes, smart suggestions from your own past brews, auto-linked dose/ratio/yield math, and a live stopwatch that saves bloom or pre-infusion time with one tap.
+### Smart Pour
+Room for another cup? Adjust the serving on the scale and watch the caffeine estimate change. Smart Pour checks your remaining daily allowance and your bedtime caffeine goal. Choose whether you drink it all at once, over 20 minutes, or over 60 minutes to see how your pace changes the forecast.
+
+### Favorites and History
+Save your usual serving for each favorite and drag your drinks into the order you like. Log one in a tap, or repeat a drink from History with its original serving and drinking duration. Compare 7 or 30 days of caffeine intake, or 90 days with Pro, and tap a day to see what you drank.
+
+### ☕ Brew Journal (Pro)
+Save your grinder and its setting with your coffee recipes so you can repeat a cup you liked. Track dose, ratio, yield, temperature, and rating for espresso, V60, AeroPress, Chemex, French press, moka, and cold brew. Time the bloom or pre-infusion with the built-in stopwatch. For tea, matcha, and Gong Fu, the journal shows the fields that fit each method.
 
 ### 🧬 Cortisol & Caffeine Model
 A personal half-life model predicts when caffeine clears your system and when your body is ready for restful sleep. Metabolism calibration includes an optional nicotine factor and a personalized daily limit recommendation you can apply in one tap. Your typical wake time is derived automatically from Apple Health sleep data - a median across up to 14 nights - so cortisol timing advice fits your real rhythm without setup.
@@ -33,13 +39,13 @@ See how your caffeine habits relate to how your body actually feels and rests. S
 Caffeine Now and Bedtime Prognosis complications on every modern watch face. Tap a complication to log your default drink in one screen. "Hey Siri, log a coffee" works without opening the app. Cortisol-window alerts nudge you at the right moments. On iOS 18 and later, the Log Coffee control in Control Center logs your default drink with one tap.
 
 ### 🤖 AI Insights, Fully On-Device
-Apple Intelligence powers personalized caffeine commentary that adapts to your energy levels, time of day, and sleep patterns. The AI research foundation is the [JudgeGPT project](https://github.com/aloth/JudgeGPT). Nothing leaves your device.
+Apple Intelligence powers personalized caffeine commentary that adapts to your energy levels, time of day, and sleep patterns. The AI research foundation is the [JudgeGPT project](https://github.com/aloth/JudgeGPT).
 
 ### 🖥️ Adaptive Layouts for iPhone Duo, iPad & Mac
 Thoughtfully tailored multi-column dashboards for iPhone Duo, iPad, and Apple Silicon Mac across Today, Body, Log, Brew Journal, History, and Settings. Wide Today layouts pair your live decay curve with a Sleep Impact snapshot and a 7-day consistency chart, while Body & Sleep places monthly sleep correlation beside Resting Heart Rate in a split view.
 
 ### 🔒 Apple Integration & Privacy
-Apple Health sync writes caffeine to Apple Health and reads sleep and resting heart rate. Optional iCloud sync keeps iPhone, iPad and Mac up to date through your own private iCloud, and CSV export keeps your data yours. All calculations and AI run locally. No account, no ads, no tracking, and zero third-party SDKs - purchases are handled directly by Apple, and Organization Access unlocks Pro with a simple organization code.
+With your permission, Mindful Coffee can read sleep and resting heart rate data from Apple Health. You choose whether to sync caffeine with Apple Health or keep your devices up to date through private iCloud sync. Calculations and AI insights run on your device. Apple handles purchases, and participating organizations can provide a code to unlock Pro.
 
 ## Pro Features
 
@@ -50,9 +56,10 @@ Apple Health sync writes caffeine to Apple Health and reads sleep and resting he
 | AI Insights (Apple Intelligence) | Pro |
 | Widget Customization | Pro |
 | Apple Health two-way sync, mood check-ins & CSV import/export | Pro |
-| Caffeine + cortisol tracking, sleep prediction, sleep correlation, widgets, watch complications, Siri | Free |
+| 90-day trends, cortisol curve, and personal metabolism calibration | Pro |
+| Caffeine tracking, Smart Pour, favorites, 7- and 30-day trends, sleep prediction, sleep correlation, widgets, watch complications, and Siri | Free |
 
-*AI Insights require iPhone 15 Pro or 16 series, iPad Air/Pro with M1+, iPad mini with A17 Pro, or Mac with Apple Silicon, running iOS 18.1+ / iPadOS 18.1+ / macOS 15.1+.*
+*AI Insights require a supported device with Apple Intelligence enabled and its on-device model available.*
 
 ## Screenshots
 
@@ -115,7 +122,7 @@ Expanded Today view with Sleep Impact and 7-Day Consistency cards below your caf
 
 ## Privacy First
 
-Your data stays on your device or syncs securely via your personal iCloud. Everything is stored locally on your device, Apple Health access requires explicit permission, and **all calculations, analysis and AI insights run entirely on-device** with zero third-party SDKs. Your caffeine log and health data are never sent to us or to any third party.
+Your forecast is calculated on your device. Your log stays local unless you turn on private iCloud sync. When the app checks for offers or verifies an organization code, it never sends us your caffeine log or health data. No account, ads, or tracking.
 
 Read the full [Privacy Policy](https://github.com/aloth/mindful-coffee/blob/main/privacy_policy.md).
 
@@ -123,8 +130,8 @@ Read the full [Privacy Policy](https://github.com/aloth/mindful-coffee/blob/main
 
 - 📖 [**FAQ**](./FAQ.md) - caffeine science, app features, troubleshooting · also in [Deutsch](./FAQ_de.md) · [Español](./FAQ_es.md) · [Français](./FAQ_fr.md) · [Italiano](./FAQ_it.md) · [Português](./FAQ_pt-BR.md) · [Nederlands](./FAQ_nl.md) · [Svenska](./FAQ_sv.md) · [日本語](./FAQ_ja.md) · [한국어](./FAQ_ko.md) · [简体中文](./FAQ_zh-Hans.md) · [繁體中文](./FAQ_zh-Hant.md)
 - 🔬 [**Research Background**](./RESEARCH_BACKGROUND.md) - the science behind cortisol modeling
-- 🌍 **Languages** - fully localized in English, German, Spanish, French, Italian, Portuguese (Brazil), Dutch, Swedish, Japanese, Korean, Simplified Chinese and Traditional Chinese
-- 🌐 [**Official Website**](http://mindfulcoffee.alexloth.com)
+- 🌍 **Languages** - fully localized in English, German, Spanish, French, Italian, Portuguese (Brazil), Dutch, Norwegian Bokmål, Swedish, Japanese, Korean, Simplified Chinese and Traditional Chinese
+- 🌐 [**Official Website**](https://mindfulcoffee.alexloth.com/)
 - 🧘 **Related** - [Mindful Body](https://github.com/aloth/mindful-body) · [Trackless Links](https://github.com/aloth/trackless-links)
 
 ## Research Collaboration

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mindful Coffee - Caffeine Tracker &amp; Brew Journal for iPhone, iPad &amp; Mac</title>
-<meta name="description" content="Enjoy every cup and sleep deeply tonight. Track active caffeine, weigh coffee beans or loose-leaf tea in grams, dial in brews, and see how caffeine connects to your sleep with Apple Health - thoughtfully tailored for iPhone, iPad, Apple Watch, and Mac.">
+<meta name="description" content="Use Smart Pour to choose a cup that fits your daily limit and bedtime caffeine goal. Track caffeine trends and save recipes in the Mindful Coffee Brew Journal.">
 <meta name="author" content="Alexander Loth">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://mindfulcoffee.alexloth.com/">
@@ -14,12 +14,12 @@
 <meta property="og:site_name" content="Mindful Coffee">
 <meta property="og:url" content="https://mindfulcoffee.alexloth.com/">
 <meta property="og:title" content="Mindful Coffee - Caffeine Tracker &amp; Brew Journal for iPhone, iPad &amp; Mac">
-<meta property="og:description" content="Understand how caffeine moves through your body, dial in better brews, and find the right time for your last cup of the day. Private by design, with zero ads.">
+<meta property="og:description" content="Is there room for another cup? Preview a smaller serving with Smart Pour, log your favorites, and compare your caffeine habits over time.">
 <meta property="og:image" content="https://mindfulcoffee.alexloth.com/assets/social-preview.jpg">
 <meta property="og:image:alt" content="Mindful Coffee on iPhone: Brew Journal, caffeine curve, and Apple Health sleep insights">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Mindful Coffee - Caffeine Tracker &amp; Brew Journal for iPhone, iPad &amp; Mac">
-<meta name="twitter:description" content="Enjoy every cup and sleep deeply tonight. Live caffeine curve, gram-based calculator, Brew Journal, mood check-ins, and Apple Health sleep insights for iPhone, iPad, Apple Watch, and Mac.">
+<meta name="twitter:description" content="See how much caffeine may remain at bedtime. Adjust your cup with Smart Pour, compare intake trends, and save your grinder settings with each brew.">
 <meta name="twitter:image" content="https://mindfulcoffee.alexloth.com/assets/social-preview.jpg">
 <meta name="twitter:creator" content="@xlth">
 <meta name="theme-color" content="#140e0b">
@@ -28,36 +28,33 @@
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "Mindful Coffee",
-  "alternateName": "Mindful Coffee: Caffeine Log & Brew Journal",
-  "description": "Mindful Coffee helps you understand how caffeine moves through your body, dial in better brews, and find the right time for your last cup of the day - with a gram-based coffee and tea calculator, mood check-ins for imported drinks, personal metabolism calibration, Apple Health sleep and resting heart rate insights, and Organization Access across iPhone, iPad, Apple Watch, and Mac.",
+  "alternateName": "Mindful Coffee: Caffeine App",
+  "description": "Mindful Coffee tracks caffeine, estimates how much may remain at bedtime, and helps you choose a serving with Smart Pour. Save favorites, compare intake trends, and record recipes and grinder settings in the Pro Brew Journal.",
   "applicationCategory": "https://schema.org/HealthApplication",
-  "operatingSystem": "iOS 17+, iPadOS 17+, watchOS 10+, macOS (Apple Silicon)",
+  "operatingSystem": "iOS 17+, iPadOS 17+, watchOS 11.5+, macOS (Apple Silicon)",
   "url": "https://mindfulcoffee.alexloth.com/",
-  "installUrl": "https://apps.apple.com/us/app/mindful-coffee-tracks-caffeine/id6742878005",
+  "installUrl": "https://apps.apple.com/us/app/mindful-coffee-caffeine-app/id6742878005",
   "image": "https://mindfulcoffee.alexloth.com/assets/social-preview.jpg",
   "author": {
     "@type": "Person",
     "name": "Alexander Loth",
     "url": "https://alexloth.com/"
   },
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD",
-    "description": "Free to download with optional Pro subscription, lifetime purchase, or Organization Access."
-  },
   "sameAs": "https://github.com/aloth/mindful-coffee",
   "featureList": [
-    "Full Brew Journal for espresso, V60, AeroPress, Chemex, French press, moka, cold brew, matcha, and tea",
+    "Smart Pour serving previews based on your remaining daily allowance and bedtime caffeine goal",
+    "Sip Mode: all at once, over 20 minutes, or over 60 minutes",
+    "One-tap favorites with custom serving sizes and a repeat option in History",
+    "7- and 30-day caffeine trends, plus 90 days with Pro",
+    "Pro Brew Journal with recipes, grinder names, and grind settings",
     "Gram-based caffeine calculator for coffee beans and loose-leaf tea while logging",
-    "Personal metabolism calibration with optional nicotine factor and personalized daily limit recommendation",
-    "Mood check-ins for logged drinks and entries imported from Apple Health",
-    "Cortisol rhythm curve and automatic wake-time detection from Apple Health",
-    "Apple Health sleep duration and resting heart rate correlation insights",
+    "Sleep correlation with Apple Health, plus resting heart rate and mood check-ins with Pro",
+    "Pro metabolism calibration and cortisol rhythm modeling",
     "Adaptive multi-column dashboards for iPhone Duo, iPad, and Apple Silicon Mac, plus Apple Watch, Widgets, Live Activities, and Siri",
-    "Private by design: on-device Apple Intelligence insights, optional private iCloud sync, Organization Access with simple codes, zero ads, and zero third-party SDKs",
-    "12 languages including English, German, Spanish, French, Italian, Japanese, Korean, and Chinese"
-  ]
+    "On-device forecasts and optional private iCloud sync",
+    "13 languages, including Norwegian Bokmål"
+  ],
+  "softwareVersion": "6.6"
 }
 </script>
 <script type="application/ld+json">
@@ -67,34 +64,82 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does Mindful Coffee predict when caffeine clears before bedtime?",
+      "name": "What does Smart Pour check?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mindful Coffee models how caffeine clears over time using your personal half-life and sleep threshold, showing how much caffeine is still active right now and when you will be ready for restful sleep."
+        "text": "Smart Pour compares a serving with your remaining daily allowance and your caffeine goal at bedtime. If a smaller serving fits both, tap Use smaller pour to preview it without logging a drink."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I estimate caffeine from coffee beans or loose-leaf tea in grams?",
+      "name": "What if I sip my coffee over an hour?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Right while logging a drink, you can weigh coffee beans or loose-leaf tea in grams, pick your bean or leaf type and brew method, and apply the caffeine estimate in one tap."
+        "text": "Set the time of your first sip and choose 60 minutes in Sip Mode. You can also choose 20 minutes or All at once. The forecast spreads your intake over that time. The total caffeine in your cup stays the same."
       }
     },
     {
       "@type": "Question",
-      "name": "Does Mindful Coffee require an account or send my caffeine log to servers?",
+      "name": "How do I repeat a drink?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. There is no account, no advertising, no tracking, and no third-party SDKs. All purchases are handled directly by Apple, and Organization Access uses a simple organization code without a personal account. Your caffeine log, brew journal, and Apple Health data stay on your device or in your own private iCloud database."
+        "text": "In History, press and hold a drink and choose Repeat drink. Review the saved serving size and drinking duration before logging the new cup. The original entry stays unchanged."
       }
     },
     {
       "@type": "Question",
-      "name": "Does Mindful Coffee work on Apple Watch, iPad, and Mac?",
+      "name": "How do I compare caffeine trends?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Mindful Coffee is thoughtfully tailored for every screen - with multi-column dashboards on iPhone Duo, iPad, and Apple Silicon Mac, a native Apple Watch app with quick-log complications, Lock Screen Live Activities, Control Center, and Siri."
+        "text": "In History, choose 7 or 30 days, or 90 days with Pro. Use the arrows to compare periods and tap a day to see its drinks. Days without entries do not count toward the average."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the bedtime caffeine prediction work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mindful Coffee uses your personal caffeine half-life, drink times, and drinking durations to estimate how much caffeine may remain at bedtime. It compares that estimate with your sleep threshold."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I calculate caffeine from grams of coffee beans or tea?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Choose your bean or leaf type and brew method, enter the weight in grams, and apply the estimate in one tap."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which devices are supported?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mindful Coffee runs on iPhone, iPad, Apple Watch, and Apple silicon Mac. It supports multi-column layouts on wide displays, including iPhone Duo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it sync with Apple Health?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With your permission, Mindful Coffee can read sleep data. Pro adds resting heart rate insights, optional caffeine import and export, and mood check-ins for imported drinks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What can I do for free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Log drinks, use Smart Pour, save favorites, and explore 7- and 30-day trends. Pro adds 90-day trends, the Brew Journal with grinder settings and recipes, and more."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Mindful Coffee send my caffeine log to you?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Your log is stored locally unless you enable private iCloud sync. Checking for offers or verifying an organization code does not send us your caffeine log or health data."
       }
     }
   ]
@@ -225,9 +270,9 @@ footer a:hover{text-decoration:underline}
       <span class="hero-pill"><span class="dot"></span> iPhone, iPad, Apple Watch &amp; Mac &middot; Private by Design</span>
     </div>
     <h1>Enjoy every cup.<br><span>Sleep deeply tonight.</span></h1>
-    <p class="lead">Mindful Coffee helps you understand how caffeine moves through your body, dial in better brews, and find the right time for your last cup of the day - quietly and privately on your own devices.</p>
+    <p class="lead">Room for another cup? Smart Pour shows how your serving fits your daily limit and how much caffeine may still be active at bedtime. Try a smaller cup before you log it.</p>
     <div class="hero-cta">
-      <a href="https://apps.apple.com/us/app/mindful-coffee-tracks-caffeine/id6742878005" class="app-store-btn">
+      <a href="https://apps.apple.com/us/app/mindful-coffee-caffeine-app/id6742878005" class="app-store-btn">
         <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download Mindful Coffee on the App Store">
       </a>
       <a href="#features" class="btn-ghost">Explore Features</a>
@@ -239,8 +284,8 @@ footer a:hover{text-decoration:underline}
 <div class="stats-strip">
   <div class="wrap stats-grid">
     <div><div class="stat-val">45</div><div class="stat-lbl">Hand-Crafted Drink &amp; Brew Icons</div></div>
-    <div><div class="stat-val">12</div><div class="stat-lbl">Languages</div></div>
-    <div><div class="stat-val">4.9 &#9733;</div><div class="stat-lbl">App Store Rating</div></div>
+    <div><div class="stat-val">13</div><div class="stat-lbl">Languages</div></div>
+    <div><div class="stat-val">90</div><div class="stat-lbl">Days of Trends with Pro</div></div>
     <div><div class="stat-val">Zero</div><div class="stat-lbl">Ads, Accounts &amp; Tracking</div></div>
   </div>
 </div>
@@ -248,24 +293,39 @@ footer a:hover{text-decoration:underline}
 <section class="block" id="features">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Thoughtful craft meets restful sleep</h2>
-      <p>Log a drink in a single tap, weigh beans or loose-leaf tea in grams, and see when your body will be ready to unwind.</p>
+      <h2>From your first sip to bedtime</h2>
+      <p>Weigh coffee beans or loose-leaf tea in grams, log your usual cup in a tap, or see what a different serving would mean for tonight.</p>
     </div>
     <div class="feature-grid">
       <div class="card">
-        <span class="card-tag">Brew Journal</span>
+        <span class="card-tag">Smart Pour</span>
+        <h3>How big a cup?</h3>
+        <p>Move the scale to fill the cup and watch the caffeine estimate change. In Sip Mode, choose all at once, 20 minutes, or 60 minutes to match your forecast to your pace.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">Favorites</span>
+        <h3>Your usual, in one tap</h3>
+        <p>Save a serving size for each favorite and drag your drinks into the order you like. Press and hold a favorite to adjust it first, or repeat a drink from History with its saved serving and drinking duration.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">Caffeine Trends</span>
+        <h3>When was your last cup?</h3>
+        <p>Compare your typical last caffeine time with the previous period. Explore 7 or 30 days, or 90 days with Pro. Tap a day in the chart to see its drinks.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">Brew Journal · Pro</span>
         <h3>Dial In Every Cup</h3>
-        <p>Log espresso, V60, AeroPress, Chemex, French press, moka, cold brew, matcha, and tea. Weigh beans or loose-leaf tea in grams right while logging, with a live bloom timer and smart suggestions from your own past brews.</p>
+        <p>Remember exactly how you made that V60. Save your grinder and its setting with your brew or recipe, alongside dose, ratio, and time. Switch between drinks and brews without losing your draft, search, or filters.</p>
       </div>
       <div class="card">
         <span class="card-tag">Metabolism &amp; Timing</span>
         <h3>Calibrated to Your Body</h3>
-        <p>Tailor your caffeine curve with an optional nicotine factor, a personalized daily limit recommendation you can apply in one tap, and a cortisol rhythm derived automatically from your Apple Health wake times.</p>
+        <p>With Pro, calibrate your caffeine model and explore your estimated cortisol rhythm. If you choose, the app can use sleep data from Apple Health to estimate your usual wake time.</p>
       </div>
       <div class="card">
         <span class="card-tag">Apple Health</span>
         <h3>Sleep, Heart Rate &amp; Mood</h3>
-        <p>See how your daily caffeine relates to sleep duration and resting heart rate, and add quick mood check-ins to any drink - including entries imported from Apple Health - all computed privately on your device.</p>
+        <p>Compare daily caffeine intake with sleep duration from Apple Health. With Pro, explore resting heart rate and add mood check-ins, even for imported drinks.</p>
       </div>
       <div class="card">
         <span class="card-tag">Every Screen</span>
@@ -280,7 +340,7 @@ footer a:hover{text-decoration:underline}
       <div class="card">
         <span class="card-tag">Intelligence &amp; Teams</span>
         <h3>On-Device AI &amp; Organization Access</h3>
-        <p>Optional Apple Intelligence reflections run locally on supported devices. Teams and universities can unlock Pro through Organization Access using a simple organization code, with no personal account needed.</p>
+        <p>With Pro, Apple Intelligence generates insights on supported devices without sending your log to an AI service. Teams and universities can unlock Pro through Organization Access using a simple organization code, with no personal account needed.</p>
       </div>
     </div>
   </div>
@@ -344,13 +404,13 @@ footer a:hover{text-decoration:underline}
     <div class="privacy-box">
       <div>
         <h2>Private by design</h2>
-        <p>Your caffeine log, brew recipes, mood check-ins, and Apple Health data stay on your device or in your own private iCloud database. No accounts, no ads, no third-party SDKs, and all purchases are handled directly by Apple.</p>
+        <p>Mindful Coffee calculates your forecast on your device. It never sends your caffeine log or health data to us. No account, ads, or tracking. Apple handles purchases directly.</p>
         <p><a href="privacy.html">Read the full Privacy Policy &rarr;</a></p>
       </div>
       <ul class="privacy-list">
         <li><span>&#10003;</span> Stored locally on your device with optional private iCloud sync (off by default)</li>
         <li><span>&#10003;</span> Apple Health sleep, heart rate, and caffeine data processed strictly on-device</li>
-        <li><span>&#10003;</span> Direct Apple App Store purchases, simple Organization Access codes, and CSV export anytime</li>
+        <li><span>&#10003;</span> Organization code and offer checks never include your caffeine log or health data</li>
       </ul>
     </div>
   </div>
@@ -363,24 +423,44 @@ footer a:hover{text-decoration:underline}
     </div>
     <div class="faq-list">
       <details>
+        <summary>What does Smart Pour check?</summary>
+        <p>Smart Pour compares a serving with your remaining daily allowance and your caffeine goal at bedtime. If a smaller serving fits both, tap Use smaller pour to preview it without logging a drink.</p>
+      </details>
+      <details>
+        <summary>What if I sip my coffee over an hour?</summary>
+        <p>Set the time of your first sip and choose 60 minutes in Sip Mode. You can also choose 20 minutes or All at once. The forecast spreads your intake over that time. The total caffeine in your cup stays the same.</p>
+      </details>
+      <details>
+        <summary>How do I repeat a drink?</summary>
+        <p>In History, press and hold a drink and choose Repeat drink. Review the saved serving size and drinking duration before logging the new cup. The original entry stays unchanged.</p>
+      </details>
+      <details>
+        <summary>How do I compare caffeine trends?</summary>
+        <p>In History, choose 7 or 30 days, or 90 days with Pro. Use the arrows to compare periods and tap a day to see its drinks. Days without entries do not count toward the average.</p>
+      </details>
+      <details>
         <summary>How does the bedtime caffeine prediction work?</summary>
-        <p>Mindful Coffee models caffeine clearance with your personal half-life and sleep threshold, updating your live active caffeine level and estimated clear-by time after every drink.</p>
+        <p>Mindful Coffee uses your personal caffeine half-life, drink times, and drinking durations to estimate how much caffeine may remain at bedtime. It compares that estimate with your sleep threshold.</p>
       </details>
       <details>
         <summary>Can I calculate caffeine from grams of coffee beans or tea?</summary>
-        <p>Yes. Right while logging a drink, you can weigh coffee beans or loose-leaf tea in grams, choose the bean or leaf type and brew method, and apply the estimated caffeine amount in one tap.</p>
+        <p>Yes. Choose your bean or leaf type and brew method, enter the weight in grams, and apply the estimate in one tap.</p>
       </details>
       <details>
         <summary>Which devices are supported?</summary>
-        <p>iPhone, iPhone Duo, iPad, Apple Watch, and Apple Silicon Mac - with multi-column dashboards on wide displays, Home Screen widgets, Lock Screen Live Activities, Control Center quick-log, and Siri.</p>
+        <p>Mindful Coffee runs on iPhone, iPad, Apple Watch, and Apple silicon Mac. It supports multi-column layouts on wide displays, including iPhone Duo.</p>
       </details>
       <details>
         <summary>Does it sync with Apple Health?</summary>
-        <p>Yes. With your permission, Mindful Coffee reads sleep, resting heart rate, workouts, and dietary caffeine, can write logged caffeine samples back to Apple Health, and lets you add mood check-ins to imported drinks too.</p>
+        <p>With your permission, Mindful Coffee can read sleep data. Pro adds resting heart rate insights, optional caffeine import and export, and mood check-ins for imported drinks.</p>
       </details>
       <details>
-        <summary>How is Mindful Coffee priced?</summary>
-        <p>Mindful Coffee is free to download on the App Store with optional Pro monthly, annual, or one-time lifetime plans handled directly by Apple - plus Organization Access with a simple code for participating teams and institutions.</p>
+        <summary>What can I do for free?</summary>
+        <p>Log drinks, use Smart Pour, save favorites, and explore 7- and 30-day trends. Pro adds 90-day trends, the Brew Journal with grinder settings and recipes, and more.</p>
+      </details>
+      <details>
+        <summary>Does Mindful Coffee send my caffeine log to you?</summary>
+        <p>No. Your log is stored locally unless you enable private iCloud sync. Checking for offers or verifying an organization code does not send us your caffeine log or health data.</p>
       </details>
       <details>
         <summary>Need help or want to suggest a feature?</summary>
@@ -392,8 +472,8 @@ footer a:hover{text-decoration:underline}
 
 <section class="bottom-cta">
   <h2>Enjoy great coffee and restful sleep</h2>
-  <p>Available for iPhone, iPhone Duo, iPad, Apple Watch, and Mac in 12 languages.</p>
-  <a href="https://apps.apple.com/us/app/mindful-coffee-tracks-caffeine/id6742878005" class="app-store-btn">
+  <p>Available for iPhone, iPhone Duo, iPad, Apple Watch, and Mac in 13 languages.</p>
+  <a href="https://apps.apple.com/us/app/mindful-coffee-caffeine-app/id6742878005" class="app-store-btn">
     <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download Mindful Coffee on the App Store">
   </a>
 </section>

@@ -40,6 +40,10 @@ De **Brouwgids** is een in de app ingebouwde bibliotheek met basisrecepten voor 
 
 Zodra je een paar brouwsels met dezelfde methode hebt gelogd, analyseert Mindful Coffee je eerdere pogingen en stelt het aanpassingen voor aan **maalgrootte, brouwtijd en watertemperatuur**, op basis van de brouwsels die je het hoogst hebt beoordeeld. Hoe meer je logt, hoe slimmer de suggesties worden: een persoonlijke feedbacklus om je apparatuur perfect af te stellen.
 
+### Hoe onthoud ik de stand van mijn koffiemolen?
+
+Vul in het Brouwjournaal (Pro) bij **Koffiemolen** het model in en bij **Molenstand** de stand van de draaiknop of het aantal klikken. Sla beide op bij je zetbeurt of recept. Je kunt bijvoorbeeld ‘24 klikken’ noteren.
+
 ### Hoe nauwkeurig is de cafeïneschatting voor thee en matcha?
 
 De app schat de cafeïne per kop op basis van:
@@ -53,11 +57,11 @@ Matcha is bijzonder omdat je het hele blad binnenkrijgt en niet alleen een aftre
 
 ### Synchroniseert het Brouwjournaal tussen mijn apparaten?
 
-Ja. Brouwsels en opgeslagen recepten worden samen met je cafeïnelog via **iCloud** gesynchroniseerd. Begin een brouwsel op je iPhone, vul het verder in op je iPad en bekijk de analyses op je Mac.
+Als je synchronisatie via **iCloud** inschakelt, worden je zetbeurten, recepten en cafeïnelogboek via je privéaccount gesynchroniseerd. Deze optie staat standaard uit.
 
 ### Is het Brouwjournaal gratis?
 
-Het Brouwjournaal, de Brouwgids, Slimme suggesties en Brouwanalyse zijn **Pro-functies**. Je kunt de interface gratis bekijken; voor het loggen en analyseren van brouwsels heb je een Pro-abonnement nodig. (Cafeïnetracking, slaapvoorspelling en het gewone loggen blijven gratis.)
+Het Brouwjournaal, de Brouwgids, Slimme suggesties en Brouwanalyse zijn **Pro-functies**.
 
 ---
 
@@ -295,7 +299,19 @@ Beginnen kost maar een paar seconden:
 
 **Dat is alles!** De app berekent meteen je cafeïneniveau, werkt je afbraakcurve bij en voorspelt wanneer je klaar bent om te slapen.
 
-**Pro-tip:** de app leert van je gewoontes. Drankjes worden automatisch gesorteerd op "Laatst gebruikt" of "Meest gebruikt", zodat je favorieten na verloop van tijd bovenaan komen te staan.
+Tik op een favoriet om je gebruikelijke portie meteen te loggen. Houd de favoriet ingedrukt om de portie eerst aan te passen. Zie je geen favorieten? Maak dan het zoekveld voor drankjes leeg.
+
+### Kan ik een kleinere portie proberen voordat ik iets log?
+
+Kies een drankje en pas de portie aan op de schaal. Smart Pour kijkt hoeveel ruimte je nog hebt binnen je daglimiet en je cafeïnedoel voor bedtijd. Past een kleinere portie binnen beide grenzen, tik dan op **Kleinere portie kiezen**. Alleen het voorbeeld verandert. Er wordt nog niets gelogd.
+
+### Wat als ik een uur over mijn koffie doe?
+
+Stel het tijdstip van je eerste slok in. Kies bij **Drinkduur** voor **In één keer**, 20 minuten of 60 minuten. De prognose spreidt de inname over die tijd. De totale hoeveelheid cafeïne in je kopje blijft gelijk.
+
+### Hoe log ik mijn vaste drankje of herhaal ik een eerder drankje?
+
+Open **Favorieten** in **Log**, sla je gebruikelijke portie op en versleep je favorieten om de volgorde te wijzigen. Tik op een favoriet om die te loggen. Houd voor een specifiek kopje de vermelding in **Geschiedenis** ingedrukt en kies **Drankje herhalen**. Controleer de portie en drinkduur voordat je de nieuwe invoer bevestigt.
 
 ### Kan ik cafeïne berekenen op basis van grammen koffiebonen of losse thee?
 
@@ -349,8 +365,6 @@ Tik in **Geschiedenis** op **+** (of open het tabblad **Log**), kies het drankje
 
 **Optie 3: laat het gaan (af en toe)**
 Mis je af en toe een drankje, dan is dat geen ramp. Eén ontbrekend datapunt verpest je algemene patronen niet. Probeer vanaf nu gewoon consistent te zijn.
-
-**Voor de beste nauwkeurigheid:** log binnen 30 minuten na het drinken. De app gaat uit van directe opname, dus de timing is belangrijk voor de afbraakcurve.
 
 ### Hoe bewerk ik een gelogd drankje of maak ik het ongedaan?
 
@@ -504,6 +518,10 @@ De kaart Sleep Insights sluit die feedbacklus. Elke ochtend zie je:
 3. Pas je inname van vandaag aan op basis van wat je hebt geleerd
 
 Zo verandert cafeïne van een "gedachteloze gewoonte" in een "bewuste keuze".
+
+### Hoe vergelijk ik mijn cafeïnegebruik door de tijd heen?
+
+Kies in **Geschiedenis** gratis 7 of 30 dagen, of 90 dagen met Pro. Vergelijk perioden met de pijlen en tik op een dag in de grafiek om je drankjes te zien. Dagen zonder invoer tellen niet mee voor het gemiddelde. Dagen die je als cafeïnevrij markeert, tellen mee als 0 mg.
 
 ### Waar vind ik mijn Voortgangsrapport? (Pro)
 
@@ -785,22 +803,17 @@ Je hartslag tijdens activiteit schiet om honderd redenen omhoog (training, trapp
 
 **Pro-functie:** de correlatieanalyse van je rusthartslag is een Pro-functie. Slaapcorrelatie is voor iedereen beschikbaar.
 
-### Hoe werkt de integratie met Apple Gezondheid? (Pro)
+### Hoe werkt de integratie met Apple Gezondheid?
 
-Apple Gezondheid brengt al je gezondheidsgegevens samen op je iPhone. Mindful Coffee maakt er in twee richtingen verbinding mee.
+Met je toestemming leest Mindful Coffee slaapgegevens om ze te vergelijken met je cafeïnegebruik. Pro voegt je rusthartslag toe aan de analyse. Met Pro of bestaande Plus-toegang kun je het importeren en schrijven van cafeïnegegevens apart inschakelen. Alleen apps die jij toestemming geeft, kunnen die gegevens lezen.
 
 **Elke manier van loggen voedt hetzelfde beeld.** Drankjes die je logt in de app, via het Brouwlogboek of op de Apple Watch, die je importeert uit Apple Gezondheid of die je via CSV binnenhaalt, komen allemaal in één gegevensset terecht. Je grafieken, widgets, complicaties en correlaties lezen uit die ene bron, dus het maakt niet uit waar je iets hebt gelogd.
 
-**Wat er (automatisch) wordt geschreven:**
+**Cafeïnegegevens naar Apple Gezondheid schrijven (optioneel)**
 
 | Gegevenstype | Details |
 |-----------|---------|
 | Cafeïne | Hoeveelheid in mg per drankje |
-
-Elk drankje dat je logt, maakt een item met tijdstempel aan in Apple Gezondheid. Dat betekent:
-- Andere apps kunnen je cafeïne-inname zien
-- Je arts kan het bekijken (als je je Gezondheid-gegevens met hem of haar deelt)
-- Cafeïne maakt deel uit van je algehele gezondheidsbeeld
 
 **Wat er wordt gelezen:**
 
@@ -810,18 +823,6 @@ Elk drankje dat je logt, maakt een item met tijdstempel aan in Apple Gezondheid.
 | Rusthartslag | Voedt de functie voor de correlatie met je rusthartslag (Pro) |
 | Cafeïne (uit andere apps) | Importeert cafeïne die andere apps hebben gelogd (optioneel) |
 | Workouts | Stelt cafeïnetiming rond je trainingen voor |
-
-**De kracht van het ecosysteem:**
-
-Omdat Mindful Coffee naar Apple Gezondheid schrijft, kun je:
-- Cafeïne zien in de complicaties op je Apple Watch
-- Cafeïne in de Gezondheid-app bekijken naast andere waarden
-- Exporteren via de ingebouwde exportfunctie van Apple Gezondheid
-- Automatiseringen in Opdrachten toegang geven tot je cafeïnegegevens
-
-**Privacy-architectuur:**
-
-Gegevens van Apple Gezondheid blijven in Apples versleutelde opslag op je apparaat. Mindful Coffee heeft alleen toegang tot wat jij uitdrukkelijk toestaat, en Apple bewaakt die grenzen op het niveau van het besturingssysteem. Ook als we zouden willen, konden we je hartslag niet uitlezen: daar heb je geen toestemming voor gegeven.
 
 ### Kan ik een stemmingscheck-in toevoegen aan drankjes uit Apple Gezondheid?
 
@@ -1219,34 +1220,13 @@ Als je bedrijf, universiteit of team Organisatietoegang aanbiedt, open je het ta
 
 ### Hoe respecteert deze app mijn privacy?
 
-In een tijdperk van surveillancekapitalisme hebben wij voor een andere weg gekozen.
+Je apparaat berekent de prognose. Je geschiedenis blijft lokaal, tenzij je privésynchronisatie via iCloud inschakelt. Bij het ophalen van aanbiedingen en het controleren van organisatiecodes ontvangen we geen cafeïnelogboek of gezondheidsgegevens. Geen account, advertenties of tracking.
 
-**Privacy in de architectuur:**
-
-Mindful Coffee is zo ontworpen dat het verzamelen van je gegevens niet alleen tegen ons beleid ingaat, maar technisch onmogelijk is.
-
-| Gegevenstype | Waar het staat | Wie er toegang toe heeft |
-|-----------|----------------|----------------|
-| Je consumptielogs | Op je apparaat, of in je eigen iCloud als je synchronisatie aanzet (standaard uit) | Alleen jij |
-| Je instellingen | Alleen op je apparaat | Alleen jij |
-| Gegevens van Apple Gezondheid | Apples versleutelde opslag | Apps die jij toestemming geeft |
-| Analysegegevens | Bestaan niet | Niemand |
-| Gebruikersaccounts | Bestaan niet | n.v.t. |
-
-**Wat dit betekent:**
-
-- Zou iemand je gegevens bij ons opvorderen, dan hebben we niets om te geven
-- We kunnen niet verkopen wat we niet hebben
-- Een datalek kan niets blootleggen wat nooit is verzameld
-- Je kunt alles wissen door de app te verwijderen
+Als je de app verwijdert, blijven kopieën in iCloud en Apple Gezondheid bestaan. Beheer die apart in de iCloud-instellingen en de Gezondheid-app.
 
 **Details over Apple Gezondheid:**
 
 Als je toegang geeft tot Apple Gezondheid, geef je toegang tot Apples versleutelde gezondheidsdatabase op je apparaat. Deze gegevens worden door iOS op systeemniveau beschermd: gescheiden van gewone app-gegevens, versleuteld opgeslagen en onder jouw controle.
-
-**Exporteren = eigendom:**
-
-Je kunt al je gegevens op elk moment naar CSV exporteren. Het zijn JOUW gegevens. Neem ze overal mee naartoe, analyseer ze, verwijder ze, deel ze met een arts: wat je maar wilt.
 
 **Nooit advertenties:**
 
@@ -1255,3 +1235,5 @@ Apps die op advertenties draaien, hebben er belang bij je te volgen (meer gegeve
 **Onze privacybelofte:**
 
 Je cafeïnegebruik is persoonlijke gezondheidsinformatie. Dat hoort privé te blijven. We hebben de app zo gebouwd dat het dat ook is.
+
+[Privacybeleid](https://mindfulcoffee.alexloth.com/privacy.html)

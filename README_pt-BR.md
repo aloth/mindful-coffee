@@ -20,8 +20,14 @@ O Mindful Coffee reúne um **Diário de Preparo** completo, modelagem pessoal de
 
 ## Destaques
 
-### ☕ Diário de Preparo
-Espresso, V60, AeroPress, Chemex, French press, moka, cold brew, além de chá, matcha e Gong Fu. Anote moagem, dose, proporção, tempo, temperatura e avaliação em um fluxo limpo, ou pese grãos de café e chá em folhas em gramas para estimar a cafeína na hora de registrar. Receitas integradas, sugestões inteligentes baseadas nos seus preparos anteriores, cálculo automático de dose/proporção/rendimento e cronômetro ao vivo para salvar o bloom com um toque.
+### Smart Pour
+Quer mais uma xícara? Ajuste a quantidade na escala e veja a estimativa de cafeína mudar. O Smart Pour leva em conta o que resta do limite diário e sua meta de cafeína na hora de dormir. Informe se você toma tudo de uma vez, em 20 minutos ou em 60 para ajustar a previsão.
+
+### Favoritos e histórico
+Salve sua porção habitual para cada favorito e arraste as bebidas para mudar a ordem. Registre um favorito com um toque ou repita uma bebida do histórico com a mesma porção e duração. Compare 7 ou 30 dias, ou 90 com o Pro, e toque em um dia para ver o que bebeu.
+
+### ☕ Diário de Preparo (Pro)
+Salve o moedor e o ajuste em cada preparo de café e nas receitas para repetir aquela xícara que ficou do seu jeito. Espresso, V60, AeroPress, Chemex, French press, moka, cold brew, além de chá, matcha e Gong Fu. Anote moagem, dose, proporção, tempo, temperatura e avaliação em um fluxo limpo, ou pese grãos de café e chá em folhas em gramas para estimar a cafeína na hora de registrar. Receitas integradas, sugestões inteligentes baseadas nos seus preparos anteriores, cálculo automático de dose/proporção/rendimento e cronômetro ao vivo para salvar o bloom com um toque.
 
 ### 🧬 Modelo de cortisol e cafeína
 Um modelo pessoal de meia-vida prevê quando a cafeína vai sair do organismo e quando você estará pronto para um sono reparador. A calibração de metabolismo inclui um fator opcional de nicotina e uma recomendação personalizada de limite diário que você aplica com um toque. Seu horário habitual de acordar é calculado automaticamente dos dados de sono do Apple Saúde (mediana de até 14 noites), ajustando as recomendações ao seu ritmo real sem configuração.
@@ -33,7 +39,7 @@ Compare seus hábitos de cafeína com como seu corpo realmente se sente e descan
 Complicações Cafeína agora e Previsão de sono em todos os mostradores modernos. Toque em uma complicação para registrar sua bebida padrão em uma única tela. "E aí Siri, log a coffee" funciona sem abrir o app. Os alertas da janela de cortisol avisam você nos momentos certos. A partir do iOS 18, o controle Registrar Café na Central de Controle registra sua bebida padrão com um toque.
 
 ### 🤖 Insights de IA, totalmente no dispositivo
-O Apple Intelligence gera comentários personalizados sobre a sua cafeína, que se adaptam aos seus níveis de energia, ao horário do dia e aos seus padrões de sono. A base de pesquisa em IA é o [projeto JudgeGPT](https://github.com/aloth/JudgeGPT). Nada sai do seu dispositivo.
+O Apple Intelligence gera comentários personalizados sobre a sua cafeína, que se adaptam aos seus níveis de energia, ao horário do dia e aos seus padrões de sono. A base de pesquisa em IA é o [projeto JudgeGPT](https://github.com/aloth/JudgeGPT).
 
 ### 🖥️ Layouts adaptativos para iPhone Duo, iPad e Mac
 Painéis em várias colunas pensados para iPhone Duo, iPad e Mac com Apple Silicon em Hoje, Corpo, Registro, Diário de Preparo, Histórico e Ajustes. Em telas amplas, Hoje traz o impacto no sono e um gráfico de consistência de 7 dias abaixo da curva, enquanto Corpo e Sono combina a correlação do sono com a frequência cardíaca em repouso em visualização dividida.
@@ -50,9 +56,10 @@ A sincronização com o Apple Saúde grava a cafeína no Apple Saúde e lê sono
 | Insights de IA (Apple Intelligence) | Pro |
 | Personalização do Widget | Pro |
 | Sincronização bidirecional com Apple Saúde, check-ins de humor e importação/exportação CSV | Pro |
-| Monitoramento de cafeína e cortisol, previsão de sono, correlação com o sono, widgets, complicações do Apple Watch, Siri | Grátis |
+| Tendências de 90 dias, curva de cortisol e calibração pessoal do metabolismo | Pro |
+| Monitoramento de cafeína, Smart Pour, favoritos, tendências de 7 e 30 dias, previsão e correlação do sono, widgets, complicações do Apple Watch e Siri | Grátis |
 
-*Os Insights de IA exigem iPhone 15 Pro ou linha 16, iPad Air/Pro com M1+, iPad mini com A17 Pro ou Mac com Apple Silicon, com iOS 18.1+ / iPadOS 18.1+ / macOS 15.1+.*
+*Os insights de IA exigem um dispositivo compatível com o Apple Intelligence ativado e o modelo local disponível.*
 
 ## Capturas de tela
 
@@ -115,7 +122,7 @@ Tela Hoje expandida com cartões de Impacto no Sono e Consistência de 7 Dias ab
 
 ## Privacidade em primeiro lugar
 
-Seus dados ficam no seu dispositivo ou são sincronizados com segurança pelo seu iCloud pessoal. Tudo é armazenado localmente no dispositivo, o acesso ao Apple Saúde exige sua permissão explícita e **todos os cálculos, análises e Insights de IA rodam inteiramente no dispositivo**, sem nenhum SDK de terceiros. Seu registro de cafeína e seus dados de saúde nunca são enviados para nós nem para terceiros.
+A previsão é calculada no dispositivo. O histórico fica nele, a menos que você ative a sincronização privada do iCloud. Não recebemos seu histórico de cafeína nem seus dados de saúde ao consultar ofertas ou verificar códigos de organizações. Sem conta, anúncios ou rastreamento.
 
 Leia a [Política de Privacidade](https://github.com/aloth/mindful-coffee/blob/main/privacy_policy.md) completa.
 
@@ -123,8 +130,8 @@ Leia a [Política de Privacidade](https://github.com/aloth/mindful-coffee/blob/m
 
 - 📖 [**FAQ**](./FAQ_pt-BR.md) - ciência da cafeína, recursos do app, solução de problemas · também em [English](./FAQ.md) · [Deutsch](./FAQ_de.md) · [Español](./FAQ_es.md) · [Français](./FAQ_fr.md) · [Italiano](./FAQ_it.md) · [Nederlands](./FAQ_nl.md) · [Svenska](./FAQ_sv.md) · [日本語](./FAQ_ja.md) · [한국어](./FAQ_ko.md) · [简体中文](./FAQ_zh-Hans.md) · [繁體中文](./FAQ_zh-Hant.md)
 - 🔬 [**Base científica**](./RESEARCH_BACKGROUND.md) - a ciência por trás da modelagem do cortisol
-- 🌍 **Idiomas** - totalmente localizado em inglês, alemão, espanhol, francês, italiano, português (Brasil), holandês, sueco, japonês, coreano, chinês simplificado e chinês tradicional
-- 🌐 [**Site oficial**](http://mindfulcoffee.alexloth.com)
+- 🌍 **Idiomas** - totalmente localizado em inglês, alemão, espanhol, francês, italiano, português (Brasil), holandês, norueguês (bokmål), sueco, japonês, coreano, chinês simplificado e chinês tradicional
+- 🌐 [**Site oficial**](https://mindfulcoffee.alexloth.com/)
 - 🧘 **Relacionados** - [Mindful Body](https://github.com/aloth/mindful-body) · [Trackless Links](https://github.com/aloth/trackless-links)
 
 ## Colaboração em pesquisa

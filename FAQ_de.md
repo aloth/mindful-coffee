@@ -38,6 +38,10 @@ Die **Brüh-Anleitung** ist eine eingebaute Bibliothek mit Startrezepten für je
 
 Nach ein paar Brews derselben Methode analysiert Mindful Coffee deine bisherigen Versuche und schlägt Anpassungen für **Mahlgrad, Brühzeit und Wassertemperatur** vor - basierend darauf, welche Brews du am höchsten bewertet hast. Je mehr du loggst, desto schlauer werden die Vorschläge.
 
+### Wie merke ich mir die Einstellung meiner Mühle?
+
+Trage im Brühjournal (Pro) unter **Mühle** das Modell und unter **Einstellung** die Position am Einstellrad oder die Anzahl der Klicks ein. Du kannst beides mit der Zubereitung oder dem Rezept speichern, zum Beispiel „24 Klicks“.
+
 ### Wie genau ist die Koffein-Schätzung für Tee und Matcha?
 
 Die App schätzt Koffein pro Tasse anhand von:
@@ -51,11 +55,11 @@ Matcha ist besonders, weil du das ganze Blatt konsumierst - 1g Matcha kann es mi
 
 ### Synct das Brüh-Tagebuch über meine Geräte?
 
-Ja - Brew-Einträge und gespeicherte Rezepte syncen via **iCloud** zusammen mit deinem Koffein-Log. Auf dem iPhone starten, auf dem iPad fertig eintragen, auf dem Mac analysieren.
+Wenn du die Synchronisierung über **iCloud** aktivierst, werden gespeicherte Zubereitungen, Rezepte und Koffeineinträge über deine private iCloud abgeglichen. Standardmäßig ist die Synchronisierung aus.
 
 ### Ist das Brüh-Tagebuch kostenlos?
 
-Brüh-Tagebuch, Brüh-Anleitung, Smarte Vorschläge und Brüh-Analyse sind **Pro-Features**. Die UI kannst du kostenlos ansehen; Loggen und Analysieren erfordern ein Pro-Abo. (Koffein-Tracking, Schlafvorhersage und Basis-Logging bleiben gratis.)
+Brüh-Tagebuch, Brüh-Anleitung, Smarte Vorschläge und Brüh-Analyse sind **Pro-Features**.
 
 ---
 
@@ -292,7 +296,19 @@ Der Einstieg dauert nur ein paar Sekunden:
 
 **Das war’s.** Die App berechnet sofort deinen aktuellen Koffeinspiegel, aktualisiert die Abbaukurve und schätzt, wann du voraussichtlich schlaffertig bist.
 
-**Tipp:** Die App lernt mit. Häufig genutzte Getränke rutschen automatisch nach oben – sortiert nach „Zuletzt verwendet“ oder „Am häufigsten verwendet“.
+Tippe auf einen Favoriten, um deine übliche Menge direkt zu erfassen. Halte ihn gedrückt, um die Menge vorher anzupassen. Falls die Favoriten fehlen, leere das Suchfeld für Getränke.
+
+### Kann ich vor dem Erfassen eine kleinere Portion ausprobieren?
+
+Wähle ein Getränk und passe die Menge auf der Skala an. Smart Pour prüft dein verbleibendes Tageslimit und dein Koffeinziel zur Schlafenszeit. Passt eine kleinere Portion zu beiden, tippe auf **Kleinere Portion wählen**. Das ändert nur die Vorschau und erfasst noch kein Getränk.
+
+### Was ist, wenn ich eine Stunde lang an meinem Kaffee trinke?
+
+Gib die Uhrzeit des ersten Schlucks an. Wähle unter **Trinkdauer** zwischen **Auf einmal**, 20 und 60 Minuten. Die Prognose verteilt die Aufnahme über diesen Zeitraum. Die Koffeinmenge in der Tasse bleibt gleich.
+
+### Wie erfasse ich mein übliches Getränk oder wiederhole eine frühere Portion?
+
+Öffne unter **Erfassen** die **Favoriten**, speichere deine übliche Menge und ziehe die Getränke in die gewünschte Reihenfolge. Tippe zum Erfassen auf einen Favoriten. Für eine bestimmte Tasse halte den Eintrag im **Verlauf** gedrückt und wähle **Getränk wiederholen**. Prüfe Menge und Trinkdauer, bevor du den neuen Eintrag bestätigst.
 
 ### Kann ich Koffein anhand von Gramm Kaffeebohnen oder losem Tee berechnen?
 
@@ -343,8 +359,6 @@ Tippe im **Verlauf** auf **+** (oder öffne den Tab **Erfassen**), wähle das Ge
 
 **Variante 3: Bewusst ignorieren (Ausnahmefälle)**  
 Einzelne vergessene Getränke zerstören deine Auswertung nicht. Entscheidend ist die Regelmäßigkeit über Wochen.
-
-**Für maximale Genauigkeit:** Versuche, innerhalb von 30 Minuten nach Konsum zu loggen. Die App nimmt an, dass Koffein relativ schnell aufgenommen wird – je genauer die Zeit, desto präziser die Kurve.
 
 ### Wie bearbeite oder widerrufe ich ein eingetragenes Getränk?
 
@@ -497,6 +511,10 @@ Die Sleep-Insights-Karte schließt diese Lücke. Du siehst zum Beispiel:
 3. Passe den heutigen Koffeinkonsum entsprechend an.
 
 So wird aus Koffein von einem Automatismus eine bewusste Stellschraube.
+
+### Wie vergleiche ich meinen Koffeinkonsum über mehrere Wochen?
+
+Wähle im **Verlauf** kostenlos 7 oder 30 Tage, mit Pro auch 90 Tage. Vergleiche Zeiträume mit den Pfeilen und tippe im Diagramm auf einen Tag, um die Getränke zu sehen. Tage ohne Eintrag zählen beim Durchschnitt nicht mit, ausdrücklich koffeinfreie Tage dagegen mit 0 mg.
 
 ### Wo finde ich meinen Fortschrittsbericht? (Pro)
 
@@ -760,19 +778,17 @@ Der aktive Puls springt aus hundert Gründen (Sport, Treppe, Stress). Die Ruhehe
 
 **Pro-Funktion:** Die Resting-HR-Korrelation ist eine Pro-Funktion. Die Sleep-Correlation ist für alle dabei.
 
-### Wie funktioniert die Apple Health-Integration? (Pro)
+### Wie funktioniert die Apple Health-Integration?
 
-Apple Health bündelt deine Gesundheitsdaten zentral auf dem iPhone. Mindful Coffee verbindet sich in beide Richtungen damit.
+Mit deiner Erlaubnis liest Mindful Coffee Schlafdaten für die Schlafkorrelation. Mit Pro kannst du auch deinen Ruhepuls auswerten. Mit Pro oder einem bestehenden Plus-Zugang kannst du das Importieren und Schreiben von Koffeindaten getrennt aktivieren. Nur Apps mit deiner Erlaubnis können diese Daten lesen.
 
 **Alle Erfassungswege laufen im selben Bild zusammen.** Getränke aus der App, aus dem Brew Log, von der Apple Watch, importiert aus Apple Health oder per CSV eingelesen landen alle in einem Datensatz. Diagramme, Widgets, Komplikationen und Korrelationen lesen aus dieser einen Quelle - wo du etwas erfasst hast, spielt also keine Rolle.
 
-**Was die App in Health schreibt:**
+**Koffein in Apple Health schreiben (optional)**
 
 | Datentyp | Inhalt |
 |----------|--------|
 | Koffein | Menge in mg pro Getränk |
-
-Jeder Eintrag in Mindful Coffee erzeugt einen passenden Datensatz in Apple Health. So können auch andere Apps (oder dein Arzt, falls du Daten teilst) deine Koffeinwerte sehen.
 
 **Was die App aus Health liest:**
 
@@ -782,14 +798,6 @@ Jeder Eintrag in Mindful Coffee erzeugt einen passenden Datensatz in Apple Healt
 | Ruheherzfrequenz | Grundlage für die Resting-HR-Korrelation (Pro) |
 | Koffein anderer Apps | Import von Koffein, das andere Apps erfasst haben (optional) |
 | Workouts | Koffein-Timing rund um dein Training |
-
-**Warum das spannend ist:**
-- Du siehst Koffein zusammen mit Puls, Schlaf und anderen Metriken.
-- Apple Watch und Komplikationen können auf deine Koffeindaten zugreifen.
-- Du kannst Health-Daten als Gesamtpaket exportieren.
-
-**Datenschutzarchitektur:**  
-Apple Health-Daten liegen verschlüsselt auf deinem Gerät in einem eigenen, von iOS geschützten Bereich. Mindful Coffee sieht nur, wozu du explizit Zugriff erlaubst – und selbst dann bleiben die Daten lokal.
 
 ### Kann ich für Getränke aus Apple Health einen Stimmungs-Check-in ergänzen?
 
@@ -1134,34 +1142,13 @@ Wenn dein Unternehmen, deine Universität oder dein Team einen Organisationszuga
 
 ### Wie schützt die App meine Privatsphäre?
 
-Wir leben in einer Zeit, in der viele Apps aus Daten Geld machen. Mindful Coffee geht bewusst den anderen Weg.
+Die Prognose entsteht auf deinem Gerät. Dein Verlauf bleibt lokal, sofern du die private iCloud-Synchronisierung nicht aktivierst. Bei der Abfrage von Angeboten und der Prüfung von Organisationscodes erhalten wir weder deinen Koffeinverlauf noch Gesundheitsdaten. Kein Konto, keine Werbung, kein Tracking.
 
-**Architektur mit eingebautem Datenschutz:**
-
-Mindful Coffee ist so gebaut, dass wir deine Daten technisch gar nicht erst sammeln können.
-
-| Datentyp | Speicherort | Zugriff |
-|---------|-------------|---------|
-| Konsumhistorie | auf deinem Gerät oder, wenn du die Synchronisierung einschaltest (standardmäßig aus), in deiner eigenen iCloud | nur du |
-| Einstellungen | nur lokal auf deinem Gerät | nur du |
-| Apple Health-Daten | verschlüsselter Apple Health-Speicher | nur Apps, denen du explizit Zugriff gibst |
-| Analytics/Tracking | existiert nicht | niemand |
-| Benutzerkonten | existieren nicht | entfällt |
-
-**Was das konkret bedeutet:**
-
-- Selbst wenn uns jemand rechtlich zwingen würde, Daten herauszugeben: Wir haben keine.
-- Wir können nichts verkaufen, was wir nicht besitzen.
-- Ein etwaiger Server-Hack könnte deine Koffeindaten nicht kompromittieren – sie liegen gar nicht auf einem Server.
-- Du kannst deine kompletten Daten löschen, indem du die App entfernst.
+Wenn du die App löschst, bleiben Kopien in iCloud und Apple Health erhalten. Verwalte sie separat in den iCloud-Einstellungen und in der Health-App.
 
 **Apple Health im Detail:**
 
 Wenn du Mindful Coffee Zugriff auf Apple Health gibst, erlaubst du damit den Zugriff auf einen *von iOS geschützten, verschlüsselten Bereich* auf deinem Gerät. Diese Daten sind getrennt von anderen App-Daten und zusätzlich abgesichert.
-
-**Export = Dateneigentum:**
-
-Über den CSV-Export kannst du deine Daten jederzeit mitnehmen, analysieren, sichern oder löschen – ganz wie du möchtest. Die Daten gehören dir, nicht uns.
 
 **Keine Werbung, kein Tracking:**
 
@@ -1170,3 +1157,5 @@ Wir finanzieren Pro-Funktionen über einen klassischen Kauf – nicht über Werb
 **Kurz gesagt:**
 
 Dein Koffeinkonsum ist Gesundheitsinformation. Sie gehört dir – und Mindful Coffee ist so gebaut, dass das so bleibt.
+
+[Datenschutzerklärung](https://mindfulcoffee.alexloth.com/privacy.html)

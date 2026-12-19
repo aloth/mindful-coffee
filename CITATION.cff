@@ -6,17 +6,18 @@ authors:
     given-names: Alexander
     orcid: "https://orcid.org/0009-0003-9327-6865"
 type: software
-version: "6.5.1"
-date-released: "2026-12-07"
+version: "6.6"
+date-released: "2026-12-17"
 url: "https://mindfulcoffee.alexloth.com/"
 repository-code: "https://github.com/aloth/mindful-coffee"
 abstract: >
-  Mindful Coffee is an iOS caffeine tracker and brew journal with on-device
-  cortisol-rhythm modeling, sleep prediction, and Apple Health correlation
-  analyses (sleep, resting heart rate). All calculations run locally on the
-  user's device.
+  Mindful Coffee is a caffeine tracker and brew journal. Smart Pour estimates
+  how serving size and drinking time affect caffeine levels at bedtime. The
+  app models caffeine and cortisol rhythms on device and compares intake
+  trends with sleep and resting heart rate data from Apple Health.
 keywords:
   - caffeine
+  - brew-journal
   - cortisol
   - circadian-rhythm
   - sleep-prediction

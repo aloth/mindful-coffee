@@ -20,8 +20,14 @@ Mindful Coffee förenar en komplett **Bryggdagbok**, personlig koffeinmodellerin
 
 ## Höjdpunkter
 
-### ☕ Bryggdagbok
-Espresso, V60, AeroPress, Chemex, French press, moka-kanna, cold brew samt te, matcha och Gong Fu. Registrera malningsgrad, dos, ratio, tid, temperatur och betyg i ett lugnt flöde, eller väg kaffebönor och lösviktste i gram för att beräkna koffein direkt vid loggning. Inbyggda recept, smarta förslag från dina tidigare bryggningar, automatisk dos-/ratioberäkning och ett live-stoppur som sparar bloom-tiden med ett tryck.
+### Smart Pour
+En kopp till? Justera mängden på skalan och se hur den uppskattade koffeinmängden ändras. Smart Pour tar hänsyn till hur mycket du har kvar av dagsgränsen och ditt koffeinmål vid läggdags. Ange om du dricker allt på en gång, under 20 minuter eller under 60 minuter så anpassas prognosen.
+
+### Favoriter och historik
+Spara din vanliga mängd för varje favorit och dra dryckerna till önskad ordning. Logga en favorit med ett tryck eller upprepa en dryck från historiken med samma mängd och dricktid. Jämför 7 eller 30 dagar, eller 90 med Pro, och tryck på en dag för att se vad du drack.
+
+### ☕ Bryggdagbok (Pro)
+Spara kvarnen och dess inställning med varje kaffebryggning och recept så att du kan brygga en lika god kopp igen. Espresso, V60, AeroPress, Chemex, French press, moka-kanna, cold brew samt te, matcha och Gong Fu. Registrera malningsgrad, dos, ratio, tid, temperatur och betyg i ett lugnt flöde, eller väg kaffebönor och lösviktste i gram för att beräkna koffein direkt vid loggning. Inbyggda recept, smarta förslag från dina tidigare bryggningar, automatisk dos-/ratioberäkning och ett live-stoppur som sparar bloom-tiden med ett tryck.
 
 ### 🧬 Kortisol- och koffeinmodell
 En personlig halveringstidsmodell förutsäger när koffeinet lämnar kroppen och när du är redo för god sömn. Ämnesomsättningskalibreringen innehåller en valfri nikotinfaktor och en personlig rekommendation för daglig koffeingräns som du tillämpar med ett tryck. Din vanliga vakningstid beräknas automatiskt ur sömndata i Apple Hälsa (median över upp till 14 nätter), så tajmingråden stämmer med din verkliga rytm utan inställningar.
@@ -33,7 +39,7 @@ Se hur dina koffeinvanor hänger ihop med hur kroppen faktiskt mår och vilar. S
 Komplikationerna Koffein nu och Läggtidsprognos på alla moderna urtavlor. Tryck på en komplikation för att logga din standarddryck på en enda skärm. ”Hej Siri, log a coffee” fungerar utan att du öppnar appen. Kortisolfönster-aviseringar påminner dig vid rätt tillfällen. Från iOS 18 loggar reglaget Logga kaffe i Kontrollcenter din standarddryck med ett tryck.
 
 ### 🤖 AI-insikter, helt på enheten
-Apple Intelligence står bakom personliga koffeinkommentarer som anpassas efter din energinivå, tid på dygnet och dina sömnmönster. Den AI-forskning som ligger till grund är [JudgeGPT-projektet](https://github.com/aloth/JudgeGPT). Ingenting lämnar din enhet.
+Apple Intelligence står bakom personliga koffeinkommentarer som anpassas efter din energinivå, tid på dygnet och dina sömnmönster. Den AI-forskning som ligger till grund är [JudgeGPT-projektet](https://github.com/aloth/JudgeGPT).
 
 ### 🖥️ Adaptiva layouter för iPhone Duo, iPad och Mac
 Omsorgsfullt anpassade flerspaltiga paneler för iPhone Duo, iPad och Apple Silicon Mac i Idag, Kropp, Logg, Bryggjournal, Historik och Inställningar. På breda skärmar lägger Idag till en Sömnpåverkan-översikt och ett 7-dagars konsekvensdiagram under kurvan, medan Kropp & Sömn visar sömnkorrelation och vilopuls sida vid sida i delad vy.
@@ -50,9 +56,10 @@ Synk med Apple Hälsa skriver koffein till Apple Hälsa och läser sömn och vil
 | AI-insikter (Apple Intelligence) | Pro |
 | Widget-anpassning | Pro |
 | Tvåvägssynk med Apple Hälsa, humörincheckningar och CSV-import/-export | Pro |
-| Koffein- och kortisolspårning, sömnprognos, sömnkorrelation, widgets, klockkomplikationer, Siri | Gratis |
+| Trender för 90 dagar, kortisolkurva och personlig kalibrering av ämnesomsättningen | Pro |
+| Koffeinspårning, Smart Pour, favoriter, trender för 7 och 30 dagar, sömnprognos och sömnkorrelation, widgetar, klockkomplikationer och Siri | Gratis |
 
-*AI-insikter kräver iPhone 15 Pro eller 16-serien, iPad Air/Pro med M1+, iPad mini med A17 Pro eller Mac med Apple Silicon, med iOS 18.1+ / iPadOS 18.1+ / macOS 15.1+.*
+*AI-insikter kräver en enhet som stöds där Apple Intelligence är aktiverat och den lokala modellen är tillgänglig.*
 
 ## Skärmbilder
 
@@ -115,7 +122,7 @@ Utökad Idag-vy med kort för Sömnpåverkan och 7-dagars konsekvens direkt unde
 
 ## Integritet först
 
-Dina data stannar på din enhet eller synkas säkert via ditt personliga iCloud. Allt lagras lokalt på din enhet, åtkomst till Apple Hälsa kräver ditt uttryckliga tillstånd och **alla beräkningar, analyser och AI-insikter körs helt på enheten** utan tredjeparts-SDK:er. Din koffeinlogg och dina hälsodata skickas aldrig till oss eller till tredje part.
+Prognosen beräknas på enheten. Historiken lagras lokalt om du inte aktiverar privat iCloud-synkronisering. Vi får varken koffeinloggen eller hälsodata när appen hämtar erbjudanden eller kontrollerar organisationskoder. Inget konto, ingen reklam och ingen spårning.
 
 Läs hela [integritetspolicyn](https://github.com/aloth/mindful-coffee/blob/main/privacy_policy.md).
 
@@ -123,8 +130,8 @@ Läs hela [integritetspolicyn](https://github.com/aloth/mindful-coffee/blob/main
 
 - 📖 [**FAQ**](./FAQ_sv.md) - koffeinvetenskap, appens funktioner, felsökning · finns även på [English](./FAQ.md) · [Deutsch](./FAQ_de.md) · [Español](./FAQ_es.md) · [Français](./FAQ_fr.md) · [Italiano](./FAQ_it.md) · [Português](./FAQ_pt-BR.md) · [Nederlands](./FAQ_nl.md) · [日本語](./FAQ_ja.md) · [한국어](./FAQ_ko.md) · [简体中文](./FAQ_zh-Hans.md) · [繁體中文](./FAQ_zh-Hant.md)
 - 🔬 [**Forskningsbakgrund**](./RESEARCH_BACKGROUND.md) - vetenskapen bakom kortisolmodelleringen
-- 🌍 **Språk** - helt lokaliserad till engelska, tyska, spanska, franska, italienska, portugisiska (Brasilien), nederländska, svenska, japanska, koreanska, förenklad kinesiska och traditionell kinesiska
-- 🌐 [**Officiell webbplats**](http://mindfulcoffee.alexloth.com)
+- 🌍 **Språk** - helt lokaliserad till engelska, tyska, spanska, franska, italienska, portugisiska (Brasilien), nederländska, norska (bokmål), svenska, japanska, koreanska, förenklad kinesiska och traditionell kinesiska
+- 🌐 [**Officiell webbplats**](https://mindfulcoffee.alexloth.com/)
 - 🧘 **Relaterat** - [Mindful Body](https://github.com/aloth/mindful-body) · [Trackless Links](https://github.com/aloth/trackless-links)
 
 ## Forskningssamarbete

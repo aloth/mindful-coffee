@@ -38,6 +38,10 @@ The **Brew Guide** is a library of starting-point recipes for every supported me
 
 After you've logged a few brews of the same method, Mindful Coffee analyzes your past attempts and suggests adjustments to **grind, brew time, and water temperature** based on which brews you rated highest. The more you log, the smarter the suggestions get - it's a personalized feedback loop for dialing in your equipment.
 
+### How do I remember the setting on my grinder?
+
+In the Pro Brew Journal, enter the model under **Grinder** and the dial position or number of clicks under **Grind setting**. Save both with a coffee brew or recipe. For example, you can record “24 clicks” without converting it to a grind size.
+
 ### How accurate is the caffeine estimate for tea and matcha?
 
 The app estimates caffeine per cup based on:
@@ -51,11 +55,11 @@ Matcha is special because you consume the whole leaf, not just an infusion - so 
 
 ### Does the Brew Journal sync across my devices?
 
-Yes - brew entries and saved recipes sync via **iCloud** alongside your caffeine log. Start a brew on your iPhone, finish entering it on your iPad, and review analytics on your Mac.
+If you turn on **iCloud** sync, your saved brews and recipes sync with your caffeine log through your private iCloud account. Sync is off by default.
 
 ### Is the Brew Journal free?
 
-The Brew Journal, Brew Guide, Smart Suggestions, and Brew Analytics are **Pro features**. You can preview the UI for free; logging and analyzing brews requires a Pro subscription. (Caffeine tracking, sleep prediction, and basic logging remain free.)
+The Brew Journal, Brew Guide, Smart Suggestions, and Brew Analytics are **Pro features**.
 
 ---
 
@@ -293,7 +297,19 @@ Getting started takes just seconds:
 
 **That's it!** The app instantly calculates your caffeine levels, updates your decay curve, and predicts when you'll be sleep-ready.
 
-**Pro tip:** The app learns from your habits. Drinks are automatically sorted by "Last Used" or "Most Used," so your favorites rise to the top over time.
+Tap a favorite to log your usual serving immediately. Press and hold it to adjust the serving first. If you do not see your favorites, clear the drink search.
+
+### Can I try a smaller cup before logging it?
+
+Choose a drink and adjust the serving on the scale. Smart Pour checks both your remaining daily allowance and your caffeine goal at bedtime. If a smaller serving fits, tap **Use smaller pour** to update the preview. This does not log the drink.
+
+### What if I take an hour to finish a coffee?
+
+Set the time of your first sip. In **Sip Mode**, choose **All at once**, 20 minutes, or 60 minutes. The forecast spreads the intake over that time without changing the total caffeine in the cup.
+
+### How do I log my usual drink or repeat a previous one?
+
+In **Log**, open **Favorites**, save your usual serving, and drag favorites to reorder them. Tap a favorite to log it. To repeat a specific cup, press and hold it in **History** and choose **Repeat drink**. Review the saved serving size and drinking duration before confirming the new entry.
 
 ### Can I calculate caffeine from grams of coffee beans or loose-leaf tea?
 
@@ -347,8 +363,6 @@ Tap **+** in **History** (or open the **Log** tab), pick the drink and set the t
 
 **Option 3: Let it go (occasional)**
 If you occasionally miss a drink, it's not the end of the world. One missing data point won't ruin your overall patterns. Just try to be consistent going forward.
-
-**For best accuracy:** Log within 30 minutes of consumption. The app assumes immediate absorption, so timing matters for the decay curve.
 
 ### How do I edit or undo a logged drink?
 
@@ -502,6 +516,10 @@ The Sleep Insights Card closes this feedback loop. Every morning, you see:
 3. Adjust today's intake based on what you learned
 
 This transforms caffeine from "mindless habit" to "informed choice."
+
+### How can I compare my caffeine habits over time?
+
+In **History**, choose 7 or 30 days for free, or 90 days with Pro. Use the arrows to compare periods and tap a day on the chart to see its drinks. The average excludes days without entries. A day marked caffeine-free counts as 0 mg.
 
 ### Where do I find my Progress Report? (Pro)
 
@@ -783,22 +801,17 @@ Active heart rate jumps for a hundred reasons (workout, stairs, stress). Resting
 
 **Pro feature:** Resting HR Correlation Analysis is a Pro feature. Sleep Correlation is included for everyone.
 
-### How does Apple Health integration work? (Pro)
+### How does Apple Health integration work?
 
-Apple Health brings all your wellness data together on iPhone. Mindful Coffee connects with it in both directions.
+With your permission, Mindful Coffee reads sleep data for sleep correlation. Pro adds resting heart rate insights. With Pro, or if you already have Plus, you can choose independently whether to import caffeine from Apple Health and whether to save new drinks there. Only apps you authorize can read the caffeine samples you share.
 
 **Every logging surface feeds the same picture.** Drinks logged in the app, from the Brew Log, on Apple Watch, imported from Apple Health, or brought in via CSV all land in one dataset. Your charts, widgets, complications and correlations read from that single source, so it does not matter where you logged something.
 
-**What gets written (automatically):**
+**Writing caffeine to Apple Health (optional)**
 
 | Data Type | Details |
 |-----------|---------|
 | Caffeine | Amount in mg per drink |
-
-Every drink you log creates a timestamped entry in Apple Health. This means:
-- Other apps can see your caffeine intake
-- Your doctor could review it (if you share Health data with them)
-- Caffeine appears in your overall health picture
 
 **What gets read:**
 
@@ -808,18 +821,6 @@ Every drink you log creates a timestamped entry in Apple Health. This means:
 | Resting Heart Rate | Powers the Resting HR Correlation feature (Pro) |
 | Caffeine (from other apps) | Imports caffeine logged by other apps (optional setting) |
 | Workouts | Suggests caffeine timing around your training |
-
-**The magic of the ecosystem:**
-
-Because Mindful Coffee writes to Apple Health, you can:
-- See caffeine on your Apple Watch complications
-- Review caffeine in the Health app alongside other metrics
-- Export via Apple Health's built-in export feature
-- Let Shortcuts automations access your caffeine data
-
-**Privacy architecture:**
-
-Apple Health data stays in Apple's encrypted storage on your device. Mindful Coffee can only access what you explicitly permit, and Apple enforces these boundaries at the OS level. We couldn't read your heart rate even if we wanted to - you haven't granted that permission.
 
 ### Can I add a mood check-in to drinks imported from Apple Health?
 
@@ -1217,34 +1218,13 @@ If your company, university or team participates in Organization Access, open th
 
 ### How does this app respect my privacy?
 
-In an era of surveillance capitalism, we took a different path.
+Your forecast is calculated on your device. Your log stays local unless you turn on private iCloud sync. When the app checks for offers or verifies an organization code, it never sends us your caffeine log or health data. No account, ads, or tracking.
 
-**Architectural privacy:**
-
-Mindful Coffee is designed so that collecting your data isn't just against our policy - it's technically impossible.
-
-| Data Type | Where It Lives | Who Can Access |
-|-----------|----------------|----------------|
-| Your consumption logs | On your device, or in your own iCloud if you turn on sync (off by default) | Only you |
-| Your settings | On your device only | Only you |
-| Apple Health data | Apple's encrypted storage | Apps you permit |
-| Analytics | Doesn't exist | Nobody |
-| User accounts | Don't exist | N/A |
-
-**What this means:**
-
-- If someone subpoenaed us for your data, we'd have nothing to give
-- We can't sell what we don't have
-- A data breach can't expose what was never collected
-- You can delete everything by deleting the app
+Deleting the app does not delete copies in iCloud or Apple Health. Manage those separately in iCloud settings and the Health app.
 
 **Apple Health specifics:**
 
 When you grant Apple Health access, you're granting access to Apple's encrypted health database on your device. This data is protected by iOS at a system level - separate from regular app data, encrypted at rest, and controlled by you.
-
-**Export = ownership:**
-
-You can export all your data to CSV anytime. This is YOUR data. Take it anywhere, analyze it, delete it, share it with a doctor - whatever you want.
 
 **No ads, ever:**
 
@@ -1253,3 +1233,5 @@ Ad-supported apps are incentivized to track you (more data = better ad targeting
 **Our privacy promise:**
 
 Your caffeine consumption is personal health data. It should be private. We built the app to make sure it is.
+
+[Privacy Policy](https://mindfulcoffee.alexloth.com/privacy.html)

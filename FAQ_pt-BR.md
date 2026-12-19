@@ -40,6 +40,10 @@ O **Guia de Preparo** é uma biblioteca de receitas de partida para cada método
 
 Depois que você registra alguns preparos com o mesmo método, o Mindful Coffee analisa suas tentativas anteriores e sugere ajustes de **moagem, tempo de preparo e temperatura da água** com base nos preparos que você avaliou melhor. Quanto mais você registra, mais inteligentes ficam as sugestões: é um ciclo de feedback personalizado para calibrar o seu equipamento.
 
+### Como guardo o ajuste do moedor?
+
+No Diário de Preparo (Pro), informe o modelo em **Moedor** e a posição do seletor ou o número de cliques em **Ajuste**. Salve os dois dados com o preparo ou a receita. Por exemplo, você pode escrever “24 cliques”.
+
 ### Qual é a precisão da estimativa de cafeína para chá e matcha?
 
 O app estima a cafeína por xícara com base em:
@@ -53,11 +57,11 @@ O matcha é especial porque você consome a folha inteira, não apenas uma infus
 
 ### O Diário de Preparo sincroniza entre os meus dispositivos?
 
-Sim. Os registros de preparo e as receitas salvas são sincronizados pelo **iCloud** junto com o seu registro de cafeína. Comece um preparo no iPhone, termine de preenchê-lo no iPad e confira as análises no Mac.
+Se ativar a sincronização do **iCloud**, seus preparos, receitas e registros de cafeína serão sincronizados pela sua conta privada do iCloud. A opção vem desativada por padrão.
 
 ### O Diário de Preparo é gratuito?
 
-O Diário de Preparo, o Guia de Preparo, as Sugestões Inteligentes e as Análises de Preparo são **recursos Pro**. Você pode conhecer a interface de graça; registrar e analisar preparos exige uma assinatura Pro. (O monitoramento de cafeína, a previsão de sono e o registro básico continuam gratuitos.)
+O Diário de Preparo, o Guia de Preparo, as Sugestões Inteligentes e as Análises de Preparo são **recursos Pro**.
 
 ---
 
@@ -295,7 +299,19 @@ Começar leva só alguns segundos:
 
 **Pronto!** O app calcula na hora os seus níveis de cafeína, atualiza a sua curva de eliminação e prevê quando você estará pronto para dormir.
 
-**Dica:** o app aprende com os seus hábitos. As bebidas são ordenadas automaticamente por "Último uso" ou "Mais usado", então as suas favoritas sobem para o topo com o tempo.
+Toque em um favorito para registrar a porção habitual. Mantenha o favorito pressionado para ajustar a porção antes de registrá-la. Se os favoritos não aparecerem, limpe o campo de busca de bebidas.
+
+### Posso experimentar uma porção menor antes de registrar a bebida?
+
+Escolha uma bebida e ajuste a quantidade na escala. O Smart Pour verifica quanto resta do limite diário e sua meta de cafeína na hora de dormir. Se uma porção menor atender aos dois critérios, toque em **Usar porção menor**. Isso só altera a prévia, sem registrar a bebida.
+
+### E se eu levar uma hora para tomar o café?
+
+Informe a hora do primeiro gole. Em **Tempo para beber**, escolha **De uma vez**, 20 minutos ou 60 minutos. A previsão distribui o consumo ao longo desse período sem alterar a quantidade total de cafeína da xícara.
+
+### Como registro a bebida de sempre ou repito uma anterior?
+
+Em **Registrar**, abra **Favoritos**, salve a porção habitual e arraste as bebidas para mudar a ordem. Toque em um favorito para registrá-lo. Para repetir uma bebida específica, mantenha a entrada pressionada no **Histórico** e escolha **Repetir bebida**. Confira a porção e a duração antes de confirmar o novo registro.
 
 ### Posso calcular a cafeína a partir de gramas de grãos de café ou chá em folhas?
 
@@ -349,8 +365,6 @@ Toque em **+** no **Histórico** (ou abra a aba **Registrar**), escolha a bebida
 
 **Opção 3: deixar para lá (de vez em quando)**
 Se você esquece uma bebida de vez em quando, não é o fim do mundo. Um dado faltando não vai estragar os seus padrões gerais. Só tente manter a consistência daqui para frente.
-
-**Para máxima precisão:** registre até 30 minutos depois de consumir. O app considera que a absorção é imediata, então o horário importa para a curva de eliminação.
 
 ### Como edito ou desfaço uma bebida registrada?
 
@@ -504,6 +518,10 @@ O cartão Insights de Sono fecha esse ciclo de feedback. Toda manhã você vê:
 3. Ajuste a ingestão de hoje com base no que você aprendeu
 
 Isso transforma a cafeína de "hábito automático" em "escolha consciente".
+
+### Como comparo meu consumo de cafeína ao longo do tempo?
+
+No **Histórico**, escolha 7 ou 30 dias de graça, ou 90 dias com o Pro. Use as setas para comparar períodos e toque em um dia no gráfico para ver as bebidas. A média exclui os dias sem registros e conta os dias marcados como sem cafeína como 0 mg.
 
 ### Onde encontro o meu Relatório de progresso? (Pro)
 
@@ -785,22 +803,17 @@ A frequência cardíaca em atividade sobe por cem motivos diferentes (treino, es
 
 **Recurso Pro:** a Análise de correlação com a FC em repouso é um recurso Pro. A Correlação com o Sono está incluída para todos.
 
-### Como funciona a integração com o Apple Saúde? (Pro)
+### Como funciona a integração com o Apple Saúde?
 
-O Apple Saúde centraliza os seus dados de saúde no iPhone. O Mindful Coffee se conecta a ele nos dois sentidos.
+Com sua permissão, o Mindful Coffee lê os dados de sono para compará-los com o consumo de cafeína. O Pro também analisa a frequência cardíaca em repouso. Com o Pro ou se você já tem o Plus, é possível ativar separadamente a importação e a gravação de dados de cafeína. Só os apps autorizados podem ler esses dados.
 
 **Todas as formas de registro alimentam o mesmo quadro.** Bebidas registradas no app, pelo Registro de Preparo, no Apple Watch, importadas do app Saúde ou trazidas por CSV vão todas para um único conjunto de dados. Os seus gráficos, widgets, complicações e correlações leem dessa fonte única, então não importa onde você registrou algo.
 
-**O que é gravado (automaticamente):**
+**Gravação de cafeína no Apple Saúde (opcional)**
 
 | Tipo de dado | Detalhes |
 |-----------|---------|
 | Cafeína | Quantidade em mg por bebida |
-
-Cada bebida que você registra cria uma entrada com data e hora no app Saúde. Isso significa que:
-- Outros apps podem ver a sua ingestão de cafeína
-- O seu médico pode analisá-la (se você compartilhar os dados do app Saúde com ele)
-- A cafeína aparece no panorama geral da sua saúde
 
 **O que é lido:**
 
@@ -810,18 +823,6 @@ Cada bebida que você registra cria uma entrada com data e hora no app Saúde. I
 | Frequência Cardíaca em Repouso | Alimenta o recurso de Correlação com a FC em repouso (Pro) |
 | Cafeína (de outros apps) | Importa a cafeína registrada por outros apps (opcional) |
 | Treinos | Sugere o melhor horário para a cafeína em torno dos seus treinos |
-
-**A mágica do ecossistema:**
-
-Como o Mindful Coffee grava no Apple Saúde, você pode:
-- Ver a cafeína nas complicações do Apple Watch
-- Analisar a cafeína no app Saúde junto com outras métricas
-- Exportar pelo recurso de exportação integrado do app Saúde
-- Permitir que automações do app Atalhos acessem os seus dados de cafeína
-
-**Arquitetura de privacidade:**
-
-Os dados do Apple Saúde ficam no compartimento criptografado da Apple, no seu dispositivo. O Mindful Coffee só pode acessar o que você autorizar explicitamente, e a Apple impõe esses limites no nível do sistema operacional. Não conseguiríamos ler a sua frequência cardíaca nem se quiséssemos, porque você não concedeu essa permissão.
 
 ### Posso adicionar um check-in de humor às bebidas importadas do Apple Saúde?
 
@@ -1219,34 +1220,13 @@ Se a sua empresa, universidade ou equipe participa do Acesso para organizações
 
 ### Como este app respeita a minha privacidade?
 
-Em uma era de capitalismo de vigilância, nós escolhemos um caminho diferente.
+A previsão é calculada no dispositivo. O histórico fica nele, a menos que você ative a sincronização privada do iCloud. Não recebemos seu histórico de cafeína nem seus dados de saúde ao consultar ofertas ou verificar códigos de organizações. Sem conta, anúncios ou rastreamento.
 
-**Privacidade na arquitetura:**
-
-O Mindful Coffee foi projetado para que coletar os seus dados não seja apenas contra a nossa política: é tecnicamente impossível.
-
-| Tipo de dado | Onde fica | Quem pode acessar |
-|-----------|----------------|----------------|
-| Seus registros de consumo | No seu dispositivo, ou no seu próprio iCloud se você ativar a sincronização (desativada por padrão) | Só você |
-| Suas configurações | Somente no seu dispositivo | Só você |
-| Dados do Apple Saúde | Compartimento criptografado da Apple | Apps que você autorizar |
-| Dados analíticos | Não existem | Ninguém |
-| Contas de usuário | Não existem | N/A |
-
-**O que isso significa:**
-
-- Se alguém nos intimasse judicialmente a entregar os seus dados, não teríamos nada para entregar
-- Não podemos vender o que não temos
-- Um vazamento de dados não pode expor o que nunca foi coletado
-- Você pode apagar tudo excluindo o app
+Apagar o app não remove as cópias do iCloud nem do Apple Saúde. Gerencie essas cópias separadamente nos ajustes do iCloud e no app Saúde.
 
 **Detalhes sobre o Apple Saúde:**
 
 Quando você concede acesso ao Apple Saúde, está concedendo acesso ao banco de dados de saúde criptografado da Apple no seu dispositivo. Esses dados são protegidos pelo iOS no nível do sistema: ficam separados dos dados comuns dos apps, são criptografados quando armazenados e são controlados por você.
-
-**Exportar = ser dono:**
-
-Você pode exportar todos os seus dados para CSV a qualquer momento. Os dados são SEUS. Leve-os para onde quiser, analise, apague, compartilhe com um médico: o que você preferir.
 
 **Sem anúncios, nunca:**
 
@@ -1255,3 +1235,5 @@ Apps sustentados por anúncios têm incentivo para rastrear você (mais dados = 
 **A nossa promessa de privacidade:**
 
 O seu consumo de cafeína é um dado pessoal de saúde. Ele deve ser privado. Criamos o app para garantir que seja.
+
+[Política de Privacidade](https://mindfulcoffee.alexloth.com/privacy.html)

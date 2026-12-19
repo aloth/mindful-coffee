@@ -40,6 +40,10 @@ Varje metod visar bara de parametrar som är relevanta för just den, så att fo
 
 När du har loggat några bryggningar med samma metod analyserar Mindful Coffee dina tidigare försök och föreslår justeringar av **malning, bryggtid och vattentemperatur** utifrån vilka bryggningar du gav högst betyg. Ju mer du loggar, desto smartare blir förslagen. Det blir en personlig återkopplingsloop som hjälper dig att ställa in din utrustning.
 
+### Hur kommer jag ihåg kvarninställningen?
+
+Ange modellen under **Kvarn** och läget på vredet eller antalet klick under **Kvarninställning** i bryggdagboken (Pro). Spara båda uppgifterna med bryggningen eller receptet. Du kan till exempel skriva ”24 klick”.
+
 ### Hur exakt är koffeinuppskattningen för te och matcha?
 
 Appen uppskattar koffeinet per kopp utifrån:
@@ -53,11 +57,11 @@ Matcha är speciellt eftersom du får i dig hela bladet och inte bara en infusio
 
 ### Synkas Bryggdagboken mellan mina enheter?
 
-Ja. Bryggningar och sparade recept synkas via **iCloud** tillsammans med din koffeinlogg. Påbörja en bryggning på din iPhone, fyll i resten på din iPad och gå igenom analysen på din Mac.
+Om du aktiverar synkronisering med **iCloud** synkas dina sparade bryggningar och recept tillsammans med koffeinloggen via ditt privata iCloud-konto. Synkronisering är avstängd som standard.
 
 ### Är Bryggdagboken gratis?
 
-Bryggdagbok, Bryggguide, smarta förslag och brygganalys är **Pro-funktioner**. Du kan förhandsgranska gränssnittet gratis, men för att logga och analysera bryggningar krävs en Pro-prenumeration. (Koffeinspårning, sömnprognos och grundläggande loggning är fortfarande gratis.)
+Bryggdagbok, Bryggguide, smarta förslag och brygganalys är **Pro-funktioner**.
 
 ---
 
@@ -295,7 +299,19 @@ Att komma igång tar bara några sekunder:
 
 **Klart!** Appen räknar direkt ut dina koffeinnivåer, uppdaterar nedbrytningskurvan och förutsäger när du är redo att sova.
 
-**Proffstips:** Appen lär sig av dina vanor. Dryckerna sorteras automatiskt efter ”Senast använd” eller ”Mest använd”, så att dina favoriter hamnar högst upp med tiden.
+Tryck på en favorit för att logga din vanliga mängd direkt. Håll ned favoriten om du vill justera mängden först. Om favoriterna inte syns kan du rensa sökfältet för drycker.
+
+### Kan jag prova en mindre kopp innan jag loggar?
+
+Välj en dryck och justera mängden på skalan. Smart Pour jämför med det som återstår av dagsgränsen och ditt koffeinmål vid läggdags. Om en mindre mängd passar båda kan du trycka på **Välj mindre portion**. Då ändras bara förhandsvisningen. Ingen dryck loggas.
+
+### Vad händer om jag tar en timme på mig att dricka kaffet?
+
+Ange tiden för första klunken. Under **Dricktid** väljer du **Allt på en gång**, 20 minuter eller 60 minuter. Prognosen fördelar intaget över den tiden utan att ändra den totala koffeinmängden i koppen.
+
+### Hur loggar jag min vanliga dryck eller upprepar en tidigare kopp?
+
+Öppna **Favoriter** under **Logga**, spara din vanliga mängd och dra favoriterna för att ändra ordningen. Tryck på en favorit för att logga den. Om du vill upprepa en viss kopp håller du ned posten i **Historik** och väljer **Upprepa dryck**. Kontrollera mängd och dricktid innan du bekräftar den nya posten.
 
 ### Kan jag beräkna koffein utifrån gram kaffebönor eller lösviktste?
 
@@ -349,8 +365,6 @@ Tryck på **+** i **Historik** (eller öppna fliken **Logga**), välj drycken oc
 
 **Alternativ 3: Låt det vara (ibland)**
 Missar du en dryck någon gång är det inte hela världen. En enda saknad datapunkt förstör inte dina övergripande mönster. Försök bara vara konsekvent framöver.
-
-**För bästa exakthet:** Logga inom 30 minuter efter att du druckit. Appen förutsätter omedelbart upptag, så tidpunkten spelar roll för nedbrytningskurvan.
 
 ### Hur redigerar eller ångrar jag en loggad dryck?
 
@@ -504,6 +518,10 @@ Kortet Sömninsikter sluter den här återkopplingsloopen. Varje morgon ser du:
 3. Justera dagens intag utifrån vad du har lärt dig
 
 Så förvandlas koffein från en ”tanklös vana” till ett ”välgrundat val”.
+
+### Hur jämför jag mitt koffeinintag över tid?
+
+Välj 7 eller 30 dagar gratis under **Historik**, eller 90 dagar med Pro. Jämför perioder med pilarna och tryck på en dag i diagrammet för att se dryckerna. Dagar utan poster räknas inte in i snittet. Dagar du markerar som koffeinfria räknas som 0 mg.
 
 ### Var hittar jag min framstegsrapport? (Pro)
 
@@ -785,22 +803,17 @@ Den aktiva pulsen går upp av hundra olika skäl (träning, trappor, stress). Vi
 
 **Pro-funktion:** Korrelationsanalysen för vilopuls är en Pro-funktion. Sömnkorrelation ingår för alla.
 
-### Hur fungerar integrationen med Apple Hälsa? (Pro)
+### Hur fungerar integrationen med Apple Hälsa?
 
-Apple Hälsa samlar dina hälsodata på iPhone. Mindful Coffee ansluter i båda riktningarna.
+Med ditt tillstånd läser Mindful Coffee sömndata för att jämföra dem med ditt koffeinintag. Med Pro kan du även analysera vilopulsen. Med Pro eller befintlig Plus-åtkomst kan du aktivera import och skrivning av koffeindata separat. Bara appar du ger tillstånd får läsa dessa uppgifter.
 
 **Alla sätt att logga bidrar till samma helhetsbild.** Drycker som loggas i appen, i Bryggdagboken, på Apple Watch, importeras från Apple Hälsa eller läses in via CSV hamnar alla i en och samma datamängd. Dina diagram, widgets, komplikationer och korrelationer läser från den enda källan, så det spelar ingen roll var du loggade något.
 
-**Vad som skrivs (automatiskt):**
+**Skriva koffeindata till Apple Hälsa (valfritt)**
 
 | Datatyp | Detaljer |
 |-----------|---------|
 | Koffein | Mängd i mg per dryck |
-
-Varje dryck du loggar skapar en post med tidsstämpel i Apple Hälsa. Det innebär att:
-- Andra appar kan se ditt koffeinintag
-- Din läkare kan granska det (om du delar Hälsa-data med hen)
-- Koffein syns i din övergripande hälsobild
 
 **Vad som läses:**
 
@@ -810,18 +823,6 @@ Varje dryck du loggar skapar en post med tidsstämpel i Apple Hälsa. Det inneb�
 | Vilopuls | Driver funktionen Vilopulskorrelation (Pro) |
 | Koffein (från andra appar) | Importerar koffein som andra appar har loggat (valfritt) |
 | Träningspass | Föreslår koffeintajming kring din träning |
-
-**Ekosystemets magi:**
-
-Eftersom Mindful Coffee skriver till Apple Hälsa kan du:
-- Se koffeinet i dina komplikationer på Apple Watch
-- Granska koffeinet i Hälsa-appen tillsammans med andra mätvärden
-- Exportera via den inbyggda exportfunktionen i Apple Hälsa
-- Låta automatiseringar i Genvägar komma åt dina koffeindata
-
-**Integritetsarkitektur:**
-
-Data från Apple Hälsa stannar i Apples krypterade lagring på din enhet. Mindful Coffee kommer bara åt det du uttryckligen tillåter, och Apple upprätthåller de här gränserna på operativsystemsnivå. Vi skulle inte kunna läsa din puls ens om vi ville, eftersom du inte har gett den behörigheten.
 
 ### Kan jag lägga till en humörincheckning på drycker importerade från Apple Hälsa?
 
@@ -1219,34 +1220,13 @@ Om ditt företag, universitet eller team erbjuder Organisationsåtkomst öppnar 
 
 ### Hur respekterar appen min integritet?
 
-I övervakningskapitalismens tidevarv valde vi en annan väg.
+Prognosen beräknas på enheten. Historiken lagras lokalt om du inte aktiverar privat iCloud-synkronisering. Vi får varken koffeinloggen eller hälsodata när appen hämtar erbjudanden eller kontrollerar organisationskoder. Inget konto, ingen reklam och ingen spårning.
 
-**Integritet genom arkitekturen:**
-
-Mindful Coffee är utformad så att det inte bara strider mot vår policy att samla in dina data, det är tekniskt omöjligt.
-
-| Datatyp | Var den finns | Vem som har åtkomst |
-|-----------|----------------|----------------|
-| Dina konsumtionsloggar | På din enhet, eller i ditt eget iCloud om du slår på synkning (av som standard) | Bara du |
-| Dina inställningar | Bara på din enhet | Bara du |
-| Apple Hälsa-data | Apples krypterade lagring | Appar som du ger tillåtelse |
-| Analysdata | Finns inte | Ingen |
-| Användarkonton | Finns inte | Ej tillämpligt |
-
-**Vad det innebär:**
-
-- Om någon krävde ut dina data från oss med rättsliga medel skulle vi inte ha något att lämna ut
-- Vi kan inte sälja något vi inte har
-- Ett dataintrång kan inte avslöja något som aldrig samlats in
-- Du kan radera allt genom att radera appen
+Om du tar bort appen finns kopior kvar i iCloud och Apple Hälsa. Hantera dem separat i iCloud-inställningarna och appen Hälsa.
 
 **Mer om Apple Hälsa:**
 
 När du ger åtkomst till Apple Hälsa ger du åtkomst till Apples krypterade hälsodatabas på din enhet. Den här datan skyddas av iOS på systemnivå: den är skild från vanlig appdata, krypterad i vila och kontrolleras av dig.
-
-**Export = ägande:**
-
-Du kan exportera all din data till CSV när som helst. Det är DIN data. Ta med den vart du vill, analysera den, radera den, dela den med en läkare, precis som du vill.
 
 **Aldrig några annonser:**
 
@@ -1255,3 +1235,5 @@ Annonsfinansierade appar har incitament att spåra dig (mer data = bättre annon
 **Vårt integritetslöfte:**
 
 Din koffeinkonsumtion är personlig hälsodata. Den ska vara privat. Vi byggde appen för att se till att den är det.
+
+[Integritetspolicy](https://mindfulcoffee.alexloth.com/privacy.html)

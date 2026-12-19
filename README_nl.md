@@ -20,8 +20,14 @@ Mindful Coffee brengt een volledig **Brouwjournaal**, persoonlijke cafeïnemodel
 
 ## Hoogtepunten
 
-### ☕ Brouwjournaal
-Espresso, V60, AeroPress, Chemex, French press, moka, cold brew, plus thee, matcha en Gong Fu. Leg maalgrootte, dosis, verhouding, tijd, temperatuur en beoordeling vast in één rustige flow, of weeg koffiebonen en losse thee direct tijdens het loggen in grammen voor een cafeïneschatting. Ingebouwde recepten, slimme suggesties op basis van je eerdere brouwsels, automatische dosis-/verhoudingsberekening en een live stopwatch die de bloeitijd met één tik opslaat.
+### Smart Pour
+Nog een kopje? Pas de hoeveelheid aan op de schaal en zie meteen hoe de geschatte hoeveelheid cafeïne verandert. Smart Pour houdt rekening met je resterende daglimiet en je cafeïnedoel voor bedtijd. Geef aan of je alles in één keer, in 20 minuten of in 60 minuten drinkt om de prognose aan te passen.
+
+### Favorieten en geschiedenis
+Bewaar je gebruikelijke portie per favoriet en sleep je drankjes in de gewenste volgorde. Log een favoriet met één tik of herhaal een drankje uit je geschiedenis met dezelfde portie en drinkduur. Vergelijk 7 of 30 dagen, of 90 met Pro, en tik op een dag om je drankjes te zien.
+
+### ☕ Brouwjournaal (Pro)
+Sla je koffiemolen en de stand ervan op bij elke zetbeurt en elk recept. Zo zet je dat lekkere kopje nog eens. Espresso, V60, AeroPress, Chemex, French press, moka, cold brew, plus thee, matcha en Gong Fu. Leg maalgrootte, dosis, verhouding, tijd, temperatuur en beoordeling vast in één rustige flow, of weeg koffiebonen en losse thee direct tijdens het loggen in grammen voor een cafeïneschatting. Ingebouwde recepten, slimme suggesties op basis van je eerdere brouwsels, automatische dosis-/verhoudingsberekening en een live stopwatch die de bloeitijd met één tik opslaat.
 
 ### 🧬 Cortisol- en cafeïnemodel
 Een persoonlijk halfwaardetijdmodel voorspelt wanneer cafeïne uit je lichaam verdwijnt en wanneer je klaar bent voor een goede nachtrust. De stofwisselingskalibratie bevat een optionele nicotinefactor en een persoonlijk advies voor je dagelijkse limiet dat je met één tik toepast. Je gebruikelijke opstaantijd wordt automatisch afgeleid uit slaapgegevens in Apple Gezondheid (mediaan over maximaal 14 nachten) voor advies op maat zonder instelwerk.
@@ -33,7 +39,7 @@ Verbind je cafeïnegewoonten met hoe je lichaam zich echt voelt en herstelt. Sla
 Complicaties voor Cafeïne nu en Bedtijdprognose op elke moderne wijzerplaat. Tik op een complicatie om je standaarddrankje op één scherm te loggen. "Hé Siri, log a coffee" werkt zonder de app te openen. Meldingen voor het cortisolvenster geven je op het juiste moment een seintje. Vanaf iOS 18 logt de regelaar Koffie loggen in het bedieningspaneel je standaarddrankje met één tik.
 
 ### 🤖 AI-inzichten, volledig op je apparaat
-Apple Intelligence levert persoonlijk commentaar op je cafeïnegebruik dat zich aanpast aan je energieniveau, het tijdstip van de dag en je slaappatroon. De onderzoeksbasis voor de AI is het [JudgeGPT-project](https://github.com/aloth/JudgeGPT). Niets verlaat je apparaat.
+Apple Intelligence levert persoonlijk commentaar op je cafeïnegebruik dat zich aanpast aan je energieniveau, het tijdstip van de dag en je slaappatroon. De onderzoeksbasis voor de AI is het [JudgeGPT-project](https://github.com/aloth/JudgeGPT).
 
 ### 🖥️ Adaptieve indelingen voor iPhone Duo, iPad en Mac
 Zorgvuldig afgestemde meerkoloms dashboards voor iPhone Duo, iPad en Apple Silicon Mac in Vandaag, Lichaam, Log, Zetschrift, Geschiedenis en Instellingen. Op brede schermen voegt Vandaag een Slaapimpact-overzicht en een 7-daagse consistentiegrafiek toe onder de curve, terwijl Lichaam & Slaap de slaapcorrelatie naast de rusthartslag in gesplitste weergave toont.
@@ -50,9 +56,10 @@ Synchronisatie met Apple Gezondheid schrijft cafeïne naar Apple Gezondheid en l
 | AI-inzichten (Apple Intelligence) | Pro |
 | Widget-aanpassing | Pro |
 | Synchronisatie in twee richtingen met Apple Gezondheid, stemmingscheck-ins en CSV-import/-export | Pro |
-| Cafeïne- en cortisoltracking, slaapvoorspelling, slaapcorrelatie, widgets, complicaties voor de Watch, Siri | Gratis |
+| Trends over 90 dagen, cortisolcurve en persoonlijke kalibratie van je stofwisseling | Pro |
+| Cafeïnetracking, Smart Pour, favorieten, trends over 7 en 30 dagen, slaapvoorspelling en -correlatie, widgets, Watch-complicaties en Siri | Gratis |
 
-*AI-inzichten vereisen een iPhone 15 Pro of 16-serie, iPad Air/Pro met M1+, iPad mini met A17 Pro of Mac met Apple Silicon, met iOS 18.1+ / iPadOS 18.1+ / macOS 15.1+.*
+*Voor AI-inzichten heb je een geschikt apparaat nodig waarop Apple Intelligence is ingeschakeld en het lokale model beschikbaar is.*
 
 ## Schermafbeeldingen
 
@@ -115,7 +122,7 @@ Uitgebreide Vandaag-weergave met Slaapimpact- en 7-daagse consistentiekaarten on
 
 ## Privacy voorop
 
-Je gegevens blijven op je apparaat of worden veilig gesynchroniseerd via je persoonlijke iCloud. Alles wordt lokaal op je apparaat opgeslagen, voor toegang tot Apple Gezondheid is je uitdrukkelijke toestemming nodig en **alle berekeningen, analyses en AI-inzichten worden volledig op je apparaat uitgevoerd** zonder SDK's van derden. Je cafeïnelog en gezondheidsgegevens worden nooit naar ons of naar derden gestuurd.
+Je apparaat berekent de prognose. Je geschiedenis blijft lokaal, tenzij je privésynchronisatie via iCloud inschakelt. Bij het ophalen van aanbiedingen en het controleren van organisatiecodes ontvangen we geen cafeïnelogboek of gezondheidsgegevens. Geen account, advertenties of tracking.
 
 Lees het volledige [privacybeleid](https://github.com/aloth/mindful-coffee/blob/main/privacy_policy.md).
 
@@ -123,8 +130,8 @@ Lees het volledige [privacybeleid](https://github.com/aloth/mindful-coffee/blob/
 
 - 📖 [**FAQ**](./FAQ_nl.md) - cafeïnewetenschap, functies van de app, probleemoplossing · ook beschikbaar in [English](./FAQ.md) · [Deutsch](./FAQ_de.md) · [Español](./FAQ_es.md) · [Français](./FAQ_fr.md) · [Italiano](./FAQ_it.md) · [Português](./FAQ_pt-BR.md) · [Svenska](./FAQ_sv.md) · [日本語](./FAQ_ja.md) · [한국어](./FAQ_ko.md) · [简体中文](./FAQ_zh-Hans.md) · [繁體中文](./FAQ_zh-Hant.md)
 - 🔬 [**Wetenschappelijke achtergrond**](./RESEARCH_BACKGROUND.md) - de wetenschap achter het cortisolmodel
-- 🌍 **Talen** - volledig gelokaliseerd in het Engels, Duits, Spaans, Frans, Italiaans, Portugees (Brazilië), Nederlands, Zweeds, Japans, Koreaans, Vereenvoudigd Chinees en Traditioneel Chinees
-- 🌐 [**Officiële website**](http://mindfulcoffee.alexloth.com)
+- 🌍 **Talen** - volledig gelokaliseerd in het Engels, Duits, Spaans, Frans, Italiaans, Portugees (Brazilië), Nederlands, Noors (Bokmål), Zweeds, Japans, Koreaans, Vereenvoudigd Chinees en Traditioneel Chinees
+- 🌐 [**Officiële website**](https://mindfulcoffee.alexloth.com/)
 - 🧘 **Gerelateerd** - [Mindful Body](https://github.com/aloth/mindful-body) · [Trackless Links](https://github.com/aloth/trackless-links)
 
 ## Onderzoekssamenwerking

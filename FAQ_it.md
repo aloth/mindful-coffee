@@ -40,6 +40,10 @@ La **Guida alla preparazione** è una raccolta di ricette di partenza per ogni m
 
 Dopo aver registrato qualche preparazione con lo stesso metodo, Mindful Coffee analizza i tuoi tentativi precedenti e suggerisce modifiche a **macinatura, tempo di estrazione e temperatura dell'acqua** in base alle preparazioni a cui hai dato il voto più alto. Più registri, più i suggerimenti diventano precisi: è un ciclo di feedback personalizzato per mettere a punto la tua attrezzatura.
 
+### Come ricordo la regolazione del macinacaffè?
+
+Nel diario di preparazione (Pro), indica il modello in **Macinacaffè** e la posizione della ghiera o il numero di scatti in **Regolazione**. Salva entrambi con la preparazione o la ricetta. Ad esempio, puoi scrivere «24 scatti».
+
 ### Quanto è precisa la stima della caffeina per tè e matcha?
 
 L'app stima la caffeina per tazza in base a:
@@ -53,11 +57,11 @@ Il matcha è un caso speciale perché consumi l'intera foglia, non solo un'infus
 
 ### Il Diario di preparazione si sincronizza tra i miei dispositivi?
 
-Sì: le preparazioni e le ricette salvate si sincronizzano tramite **iCloud** insieme al registro della caffeina. Inizia una preparazione su iPhone, completala su iPad e rivedi le analisi sul Mac.
+Se attivi la sincronizzazione con **iCloud**, le preparazioni, le ricette e le registrazioni della caffeina si sincronizzano tramite il tuo account iCloud privato. La sincronizzazione è disattivata per impostazione predefinita.
 
 ### Il Diario di preparazione è gratuito?
 
-Il Diario di preparazione, la Guida alla preparazione, i Suggerimenti intelligenti e le analisi delle preparazioni sono **funzioni Pro**. Puoi vedere l'interfaccia gratuitamente, ma per registrare e analizzare le preparazioni serve un abbonamento Pro. (Il monitoraggio della caffeina, la previsione del sonno e la registrazione di base restano gratuiti.)
+Il Diario di preparazione, la Guida alla preparazione, i Suggerimenti intelligenti e le analisi delle preparazioni sono **funzioni Pro**.
 
 ---
 
@@ -295,7 +299,19 @@ Per iniziare bastano pochi secondi:
 
 **Tutto qui!** L'app calcola subito i tuoi livelli di caffeina, aggiorna la curva di decadimento e prevede quando sarai pronto per dormire.
 
-**Consiglio:** l'app impara dalle tue abitudini. Le bevande vengono ordinate automaticamente per «Usato di recente» o «Più usato», così con il tempo le tue preferite salgono in cima.
+Tocca un preferito per registrare subito la quantità abituale. Tienilo premuto per regolare prima la quantità. Se non vedi i preferiti, cancella il testo nel campo di ricerca delle bevande.
+
+### Posso provare una tazza più piccola prima di registrarla?
+
+Scegli una bevanda e regola la quantità sulla scala. Smart Pour verifica il margine giornaliero e l’obiettivo di caffeina all’ora di coricarti. Se una quantità inferiore rispetta entrambi, tocca **Usa la porzione ridotta**. Cambia solo l’anteprima, senza registrare la bevanda.
+
+### E se impiego un’ora a bere il caffè?
+
+Indica l’ora del primo sorso. In **Tempo per bere** scegli **Tutto in una volta**, 20 minuti o 60 minuti. La previsione distribuisce l’assunzione in questo intervallo senza cambiare la quantità totale di caffeina nella tazza.
+
+### Come registro la solita bevanda o ne ripeto una precedente?
+
+In **Registra**, apri **Preferiti**, salva la quantità abituale e trascina le bevande per riordinarle. Tocca un preferito per registrarlo. Per ripetere una tazza specifica, tieni premuta la voce in **Cronologia** e scegli **Ripeti bevanda**. Verifica la quantità e la durata prima di confermare la nuova voce.
 
 ### Posso calcolare la caffeina dai grammi di chicchi di caffè o tè in foglie?
 
@@ -349,8 +365,6 @@ Tocca **+** in **Cronologia** (oppure apri la scheda **Registra**), scegli la be
 
 **Opzione 3: lascia perdere (ogni tanto)**
 Se salti una bevanda ogni tanto, non è la fine del mondo. Un singolo dato mancante non rovinerà i tuoi schemi complessivi. Cerca solo di essere costante d'ora in poi.
-
-**Per la massima precisione:** registra entro 30 minuti dal consumo. L'app presuppone un assorbimento immediato, quindi l'orario conta per la curva di decadimento.
 
 ### Come modifico o annullo una bevanda registrata?
 
@@ -504,6 +518,10 @@ La scheda Insight sul sonno chiude questo ciclo di feedback. Ogni mattina vedi:
 3. Regola l'assunzione di oggi in base a ciò che hai imparato
 
 Così la caffeina passa da «abitudine automatica» a «scelta consapevole».
+
+### Come confronto il consumo di caffeina nel tempo?
+
+In **Cronologia** scegli 7 o 30 giorni gratis, oppure 90 con Pro. Usa le frecce per confrontare i periodi e tocca un giorno sul grafico per vedere le bevande. La media esclude i giorni senza registrazioni e conta come 0 mg quelli segnati come privi di caffeina.
 
 ### Dove trovo il mio Report dei progressi? (Pro)
 
@@ -785,22 +803,17 @@ La frequenza cardiaca durante l'attività sale per mille motivi (allenamento, sc
 
 **Funzione Pro:** l'analisi della correlazione con la FC a riposo è una funzione Pro. La Correlazione con il sonno è inclusa per tutti.
 
-### Come funziona l'integrazione con Apple Salute? (Pro)
+### Come funziona l'integrazione con Apple Salute?
 
-Apple Salute raccoglie i tuoi dati di benessere su iPhone. Mindful Coffee vi si collega per uno scambio bidirezionale.
+Con il tuo consenso, Mindful Coffee legge i dati del sonno per confrontarli con il consumo di caffeina. Pro aggiunge l’analisi della frequenza cardiaca a riposo. Con Pro o un accesso Plus già attivo, puoi abilitare separatamente l’importazione e la scrittura dei dati sulla caffeina. Solo le app autorizzate possono leggerli.
 
 **Ogni punto di registrazione alimenta lo stesso quadro.** Le bevande registrate nell'app, dal Registro preparazioni, su Apple Watch, importate da Apple Salute o caricate tramite CSV confluiscono tutte in un unico insieme di dati. Grafici, widget, complicazioni e correlazioni leggono da questa unica fonte, quindi non importa dove hai registrato qualcosa.
 
-**Cosa viene scritto (automaticamente):**
+**Scrittura della caffeina in Apple Salute (facoltativa)**
 
 | Tipo di dato | Dettagli |
 |-----------|---------|
 | Caffeina | Quantità in mg per bevanda |
-
-Ogni bevanda che registri crea una voce con data e ora in Apple Salute. Questo significa che:
-- Altre app possono vedere la caffeina che assumi
-- Il tuo medico potrebbe consultarla (se condividi con lui i dati di Salute)
-- La caffeina entra a far parte del quadro complessivo della tua salute
 
 **Cosa viene letto:**
 
@@ -810,18 +823,6 @@ Ogni bevanda che registri crea una voce con data e ora in Apple Salute. Questo s
 | Frequenza cardiaca a riposo | Alimenta la funzione Correlazione con la FC a riposo (Pro) |
 | Caffeina (da altre app) | Importa la caffeina registrata da altre app (opzionale) |
 | Allenamenti | Suggerisce quando assumere caffeina in base ai tuoi allenamenti |
-
-**La magia dell'ecosistema:**
-
-Poiché Mindful Coffee scrive in Apple Salute, puoi:
-- Vedere la caffeina nelle complicazioni di Apple Watch
-- Consultare la caffeina nell'app Salute insieme ad altri parametri
-- Esportarla tramite la funzione di esportazione integrata di Apple Salute
-- Far accedere ai tuoi dati sulla caffeina le automazioni di Comandi Rapidi
-
-**Architettura della privacy:**
-
-I dati di Apple Salute restano nell'archivio crittografato di Apple sul tuo dispositivo. Mindful Coffee può accedere solo a ciò che autorizzi esplicitamente, e Apple fa rispettare questi limiti a livello di sistema operativo. Non potremmo leggere la tua frequenza cardiaca nemmeno se volessimo, se non ci hai concesso quel permesso.
 
 ### Posso aggiungere un check-in dell'umore alle bevande importate da Apple Salute?
 
@@ -1219,34 +1220,13 @@ Se la tua azienda, università o team partecipa ad Accesso organizzazione, apri 
 
 ### In che modo questa app rispetta la mia privacy?
 
-In un'epoca di capitalismo della sorveglianza, abbiamo scelto una strada diversa.
+La previsione viene calcolata sul dispositivo. La cronologia resta in locale a meno che tu non attivi la sincronizzazione privata con iCloud. La verifica delle offerte e dei codici dell’organizzazione non ci trasmette la cronologia della caffeina né i dati sanitari. Nessun account, pubblicità o tracciamento.
 
-**Privacy integrata nell'architettura:**
-
-Mindful Coffee è progettata in modo che raccogliere i tuoi dati non sia solo contrario alle nostre regole, ma tecnicamente impossibile.
-
-| Tipo di dato | Dove si trova | Chi può accedervi |
-|-----------|----------------|----------------|
-| I tuoi registri di consumo | Sul tuo dispositivo, o nel tuo iCloud se attivi la sincronizzazione (disattivata per impostazione predefinita) | Solo tu |
-| Le tue impostazioni | Solo sul tuo dispositivo | Solo tu |
-| Dati di Apple Salute | Archivio crittografato di Apple | Le app che autorizzi |
-| Dati analitici | Non esistono | Nessuno |
-| Account utente | Non esistono | N/D |
-
-**Cosa significa:**
-
-- Se qualcuno ci chiedesse i tuoi dati con un ordine del tribunale, non avremmo nulla da consegnare
-- Non possiamo vendere ciò che non abbiamo
-- Una violazione dei dati non può esporre ciò che non è mai stato raccolto
-- Puoi cancellare tutto eliminando l'app
+Eliminare l’app non rimuove le copie in iCloud o in Apple Salute. Gestiscile separatamente nelle impostazioni di iCloud e nell’app Salute.
 
 **Dettagli su Apple Salute:**
 
 Quando concedi l'accesso ad Apple Salute, autorizzi l'accesso al database sanitario crittografato di Apple sul tuo dispositivo. Questi dati sono protetti da iOS a livello di sistema: sono separati dai normali dati delle app, crittografati quando sono archiviati e sotto il tuo controllo.
-
-**Esportazione = proprietà:**
-
-Puoi esportare tutti i tuoi dati in CSV in qualsiasi momento. Sono i TUOI dati. Portali dove vuoi, analizzali, cancellali, condividili con un medico: fai come preferisci.
 
 **Niente pubblicità, mai:**
 
@@ -1255,3 +1235,5 @@ Le app finanziate dalla pubblicità hanno un incentivo a tracciarti (più dati =
 **La nostra promessa sulla privacy:**
 
 Il tuo consumo di caffeina è un dato sanitario personale. Deve restare privato. Abbiamo creato l'app per garantire che lo sia.
+
+[Informativa sulla privacy](https://mindfulcoffee.alexloth.com/privacy.html)
